@@ -1,0 +1,1054 @@
+{
+"coupe_lip_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb4rr", -0.69000, -1.87945, 0.26837],
+         ["fb4r", -0.35000, -1.98945, 0.27337],
+         ["fb4", 0.00000, -2.02945, 0.27337],
+         ["fb4l", 0.35000, -1.98945, 0.27337],
+         ["fb4ll", 0.69000, -1.87945, 0.26837],
+         ["fb5rr", -0.72000, -1.53945, 0.23837],
+         ["fb5ll", 0.72000, -1.53945, 0.23837],
+         {"group":""},
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Lip_Corolla", ["coupe_bumper_F"]],
+		    ],
+	}
+	
+	
+	"foglights": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Foglights",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_12", ["coupe_bumper_F"]],
+		["_12b", ["coupe_bumper_F"]],
+		{"deformGroup":"bumpersignal_R_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02b", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.3}],
+         {"deformGroup":"bumpersignal_L_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.3}],
+         {"deformGroup":""},
+			
+			
+			
+			
+			    ],
+}
+"coupe_lip_F2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb4rr", -0.69000, -1.87945, 0.26837],
+         ["fb4r", -0.35000, -1.98945, 0.27337],
+         ["fb4", 0.00000, -2.02945, 0.27337],
+         ["fb4l", 0.35000, -1.98945, 0.27337],
+         ["fb4ll", 0.69000, -1.87945, 0.26837],
+         ["fb5rr", -0.72000, -1.53945, 0.23837],
+         ["fb5ll", 0.72000, -1.53945, 0.23837],
+         {"group":""},
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Lip_Corolla_paintable", ["coupe_bumper_F"]],
+		    ],
+	}
+	
+	
+	"foglights": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Foglights",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_12", ["coupe_bumper_F"]],
+		["_12b", ["coupe_bumper_F"]],
+		{"deformGroup":"bumpersignal_R_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02b", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.3}],
+         {"deformGroup":"bumpersignal_L_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.3}],
+         {"deformGroup":""},
+			
+			
+			
+			
+			    ],
+}
+"coupe_lip_F_paint": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Big Front Lip",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb4rr", -0.69000, -1.87945, 0.26837],
+         ["fb4r", -0.35000, -1.98945, 0.27337],
+         ["fb4", 0.00000, -2.02945, 0.27337],
+         ["fb4l", 0.35000, -1.98945, 0.27337],
+         ["fb4ll", 0.69000, -1.87945, 0.26837],
+         ["fb5rr", -0.72000, -1.53945, 0.23837],
+         ["fb5ll", 0.72000, -1.53945, 0.23837],
+         {"group":""},
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Big_Lip_Corolla", ["coupe_bumper_F"]],
+			
+			
+			
+			
+			    ],
+}
+"coupe_lip_F_paintable": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Big Front Lip Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb4rr", -0.69000, -1.87945, 0.26837],
+         ["fb4r", -0.35000, -1.98945, 0.27337],
+         ["fb4", 0.00000, -2.02945, 0.27337],
+         ["fb4l", 0.35000, -1.98945, 0.27337],
+         ["fb4ll", 0.69000, -1.87945, 0.26837],
+         ["fb5rr", -0.72000, -1.53945, 0.23837],
+         ["fb5ll", 0.72000, -1.53945, 0.23837],
+         {"group":""},
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Big_Lip_Corolla_paint", ["coupe_bumper_F"]],
+		    ],
+	}
+	
+	
+	"foglights": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Foglights",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_12", ["coupe_bumper_F"]],
+		["_12b", ["coupe_bumper_F"]],
+		{"deformGroup":"bumpersignal_R_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02b", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.3}],
+         {"deformGroup":"bumpersignal_L_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.3}],
+         {"deformGroup":""},
+ 
+    ],
+}
+
+"coupe_lip_F_modern": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Kouki",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Lip_Corolla_Modern", ["coupe_bumper_F"]],
+		    ],
+	}
+
+"coupe_lip_F_modern_paint": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Kouki Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Lip_Corolla_Modern_Paintable", ["coupe_bumper_F"]],
+		    ],
+	}
+
+"coupe_lip_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb4rr", -0.69000, -1.87945, 0.26837],
+         ["fb4r", -0.35000, -1.98945, 0.27337],
+         ["fb4", 0.00000, -2.02945, 0.27337],
+         ["fb4l", 0.35000, -1.98945, 0.27337],
+         ["fb4ll", 0.69000, -1.87945, 0.26837],
+         ["fb5rr", -0.72000, -1.53945, 0.23837],
+         ["fb5ll", 0.72000, -1.53945, 0.23837],
+         {"group":""},
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Lip_Corolla", ["coupe_bumper_F"]],
+		    ],
+	}	
+	
+	"foglights": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Foglights",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_12", ["coupe_bumper_F"]],
+		["_12b", ["coupe_bumper_F"]],
+		{"deformGroup":"bumpersignal_R_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02b", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.3}],
+         {"deformGroup":"bumpersignal_L_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_02", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.3}],
+         {"deformGroup":""},
+		    ],
+	}
+"coupe_lip_Levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Levin Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["levin_lip", ["coupe_bumper_F"]],
+		    ],
+	}
+"coupe_lip_Levin_black": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Levin",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["levin_lip_black", ["coupe_bumper_F"]],
+		    ],
+	}
+"coupe_lip_Levin_2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Levin 2 Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["ae86_levin_lip_a", ["coupe_bumper_F"]],
+		    ],
+	}
+"coupe_lip_Levin_2_black": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Levin 2",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["ae86_levin_lip_a_black", ["coupe_bumper_F"]],
+		    ],
+	}
+"coupe_lip_levin_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Levin N2",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "slots": [
+        ["type", "default", "description"]
+        ["Timeattack_lip_f_levin","Timeattack_lip_f_levin", "Time Attack Front Splitter"],
+     ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_METAL"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb7rr", -0.757708, -1.79278, 0.293007],
+         ["fb4rr", -0.717838, -1.91104, 0.298376],
+         ["fb4r", -0.383918, -1.97265, 0.299097],
+         ["fb4", 0.00055, -1.987, 0.299329],
+         ["fb4l", 0.385018, -1.97265, 0.299097],
+         ["fb4ll", 0.718938, -1.91104, 0.298376],
+         ["fb7ll", 0.750105, -1.79266, 0.293076],
+
+         ["fb9rr", -0.824354, -1.83363, 0.166111],
+         ["fb8rr", -0.783953, -1.99732, 0.166111],
+         ["fb8r", -0.387681, -2.07353, 0.166111],
+         ["fb8", 0.00055, -2.09298, 0.166111],
+         ["fb8l", 0.388781, -2.07353, 0.166111],
+         ["fb8ll", 0.785054, -1.99732, 0.166111],
+         ["fb9ll", 0.825455, -1.83363, 0.166111],
+         {"group":""},
+
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--FRONT BUMPER--
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":148378.58,"beamDamp":38.43},
+          {"beamDeform":28950,"beamStrength":80000},
+          //front bumper main shape
+          {"deformationTriggerRatio":0.03},
+          {"deformGroup":""},
+          ["fb7rr","fb9rr"],
+          ["fb4rr","fb8rr"],
+          ["fb4r","fb8r"],
+          ["fb4","fb8"],
+          ["fb4l","fb8l"],
+          ["fb4ll","fb8ll"],
+          ["fb7ll","fb9ll"],
+
+          ["fb9rr","fb4rr"],
+          ["fb4rr","fb8r"],
+          ["fb8r","fb4"],
+          ["fb4","fb8l"],
+          ["fb8l","fb4ll"],
+          ["fb4ll","fb9ll"],
+
+          ["fb7rr","fb4rr"],
+          ["fb4rr","fb4r"],
+          ["fb4r","fb4"],
+          ["fb4","fb4l"],
+          ["fb4l","fb4ll"],
+          ["fb4ll","fb7ll"],
+
+          ["fb9rr","fb8rr"],
+          ["fb8rr","fb8r"],
+          ["fb8r","fb8"],
+          ["fb8","fb8l"],
+          ["fb8l","fb8ll"],
+          ["fb8ll","fb9ll"],
+
+          ["fb8rr","fb2rr"],
+          ["fb8r","fb3r"],
+          ["fb8","fb3"],
+          ["fb8l","fb3l"],
+          ["fb8ll","fb2ll"],
+
+          ["fb7rr","fb6rr"],
+          ["fb9rr","fb5rr"],
+          ["fb7ll","fb6ll"],
+          ["fb9ll","fb5ll"],
+
+          ["fb7rr","fb2rr"],
+          ["fb9rr","fb2rr"],
+          ["fb7ll","fb2ll"],
+          ["fb9ll","fb2ll"],
+
+          ["fb9ll","fb5"],
+          ["fb8ll","fb5"],
+          ["fb8l","fb5"],
+          ["fb8","fb5"],
+          ["fb8r","fb5"],
+          ["fb8rr","fb5"],
+          ["fb9rr","fb5"],
+
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //front bumper
+            {"groundModel":"metal"},
+            {"group":"coupe_bumper_F"},
+            {"dragCoef":6},
+            ["fb7rr","fb9rr","fb4rr",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb9rr","fb8rr","fb4rr",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4rr","fb8rr","fb8r",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8r","fb4r","fb4rr",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4","fb4r","fb8r",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8r","fb8","fb4",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4","fb8","fb8l",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8l","fb4l","fb4",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4ll","fb4l","fb8l",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8l","fb8ll","fb4ll",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4ll","fb8ll","fb9ll",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb7ll","fb4ll","fb9ll",{"liftCoef":140, "stallAngle":0.55}],
+
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_lip", ["coupe_bumper_F"]], 
+		    ],
+	}
+"coupe_lip_trueno_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip Trueno N2",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "slots": [
+        ["type", "default", "description"]
+        ["Timeattack_lip_f_Trueno","Timeattack_lip_f_Trueno", "Time Attack Front Splitter"],
+     ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_METAL"},
+         {"group":"coupe_bumper_F"},
+         {"nodeWeight":0.38},
+         ["fb7rr", -0.757708, -1.79278, 0.293007],
+         ["fb4rr", -0.717838, -1.91104, 0.298376],
+         ["fb4r", -0.383918, -1.97265, 0.299097],
+         ["fb4", 0.00055, -1.987, 0.299329],
+         ["fb4l", 0.385018, -1.97265, 0.299097],
+         ["fb4ll", 0.718938, -1.91104, 0.298376],
+         ["fb7ll", 0.750105, -1.79266, 0.293076],
+
+         ["fb9rr", -0.824354, -1.83363, 0.166111],
+         ["fb8rr", -0.640154, -1.99732, 0.166111],
+         ["fb8r", -0.318868, -2.07353, 0.166111],
+         ["fb8", 0.00055, -2.09298, 0.166111],
+         ["fb8l", 0.318868, -2.07353, 0.166111],
+         ["fb8ll", 0.640154, -1.99732, 0.166111],
+         ["fb9ll", 0.825455, -1.83363, 0.166111],
+         {"group":""},
+
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--FRONT BUMPER--
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":148378.58,"beamDamp":38.43},
+          {"beamDeform":28950,"beamStrength":80000},
+          //front bumper main shape
+          {"deformationTriggerRatio":0.03},
+          {"deformGroup":""},
+          ["fb7rr","fb9rr"],
+          ["fb4rr","fb8rr"],
+          ["fb4r","fb8r"],
+          ["fb4","fb8"],
+          ["fb4l","fb8l"],
+          ["fb4ll","fb8ll"],
+          ["fb7ll","fb9ll"],
+
+          ["fb9rr","fb4rr"],
+          ["fb4rr","fb8r"],
+          ["fb8r","fb4"],
+          ["fb4","fb8l"],
+          ["fb8l","fb4ll"],
+          ["fb4ll","fb9ll"],
+
+          ["fb7rr","fb4rr"],
+          ["fb4rr","fb4r"],
+          ["fb4r","fb4"],
+          ["fb4","fb4l"],
+          ["fb4l","fb4ll"],
+          ["fb4ll","fb7ll"],
+
+          ["fb9rr","fb8rr"],
+          ["fb8rr","fb8r"],
+          ["fb8r","fb8"],
+          ["fb8","fb8l"],
+          ["fb8l","fb8ll"],
+          ["fb8ll","fb9ll"],
+
+          ["fb8rr","fb2rr"],
+          ["fb8r","fb3r"],
+          ["fb8","fb3"],
+          ["fb8l","fb3l"],
+          ["fb8ll","fb2ll"],
+
+          ["fb7rr","fb6rr"],
+          ["fb9rr","fb5rr"],
+          ["fb7ll","fb6ll"],
+          ["fb9ll","fb5ll"],
+
+          ["fb7rr","fb2rr"],
+          ["fb9rr","fb2rr"],
+          ["fb7ll","fb2ll"],
+          ["fb9ll","fb2ll"],
+
+          ["fb9ll","fb5"],
+          ["fb8ll","fb5"],
+          ["fb8l","fb5"],
+          ["fb8","fb5"],
+          ["fb8r","fb5"],
+          ["fb8rr","fb5"],
+          ["fb9rr","fb5"],
+
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //front bumper
+            {"groundModel":"metal"},
+            {"group":"coupe_bumper_F"},
+            {"dragCoef":6},
+            ["fb7rr","fb9rr","fb4rr",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb9rr","fb8rr","fb4rr",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4rr","fb8rr","fb8r",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8r","fb4r","fb4rr",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4","fb4r","fb8r",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8r","fb8","fb4",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4","fb8","fb8l",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8l","fb4l","fb4",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4ll","fb4l","fb8l",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb8l","fb8ll","fb4ll",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb4ll","fb8ll","fb9ll",{"liftCoef":140, "stallAngle":0.55}],
+            ["fb7ll","fb4ll","fb9ll",{"liftCoef":140, "stallAngle":0.55}],
+
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_lip_trueno", ["coupe_bumper_F"]], 
+            ],
+	}	
+	"foglights_kouki": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Foglights Kouki",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["kouki_12", ["coupe_bumper_F"]],
+		["kouki_12b", ["coupe_bumper_F"]],
+		{"deformGroup":"bumpersignal_R_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["kouki_02b", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.3}],
+         {"deformGroup":"bumpersignal_L_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["kouki_02", ["coupe_bumper_F"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.3}],
+         {"deformGroup":""},
+		    ],
+	}	
+	"foglights_covered": {
+    "information":{
+        "authors":"cooper",
+        "name":"Foglights Covered",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_12", ["coupe_bumper_F"]],
+		["_12b", ["coupe_bumper_F"]],
+         ["_02b_covered", ["coupe_bumper_F"]],
+         ["_02_covered", ["coupe_bumper_F"]],
+            ],
+	}	
+	"foglights_kouki_covered": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Foglights Kouki Covered",
+        "value":180,
+    }
+    "slotType" : "Foglights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["kouki_12", ["coupe_bumper_F"]],
+		["kouki_12b", ["coupe_bumper_F"]],
+         ["kouki_02b_covered", ["coupe_bumper_F"]],
+         ["kouki_02_covered", ["coupe_bumper_F"]],
+            ],
+	}	
+	"timeattack_front_splitter_levin": {
+    "information":{
+        "authors":"cooper",
+        "name":"Time Attack Front Splitter",
+        "value":200,
+    }
+    "slotType" : "Timeattack_lip_f_levin",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["Timeattack_lip_f_levin", ["ae86_splitter"]],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        //["$splitter_angle_F", "range", "", "Chassis", 1.0, 1.0, 1.04, "Front Splitter Angle", "Adjust the angle of the front splitter", {"minDis":0}]
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--splitter--
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"group":"ae86_splitter"},
+         {"collision":true},
+         {"nodeWeight":0.40},
+         {"selfCollision":true},
+         ["spl1rr",-0.87, -1.645, 0.185],
+         ["spl1r",-0.43, -1.935, 0.185],
+         ["spl1", 0.0, -1.965, 0.185],
+         ["spl1l", 0.43, -1.935, 0.185],
+         ["spl1ll", 0.87, -1.645, 0.185],
+
+         ["spl2rr",-0.87, -2.135, 0.175],
+         ["spl2r",-0.43, -2.17686, 0.175],
+         ["spl2", 0.0, -2.19805, 0.175],
+         ["spl2l", 0.43, -2.17686, 0.175],
+         ["spl2ll", 0.87, -2.135, 0.175],
+
+         //rigidifier
+         {"collision":false},
+         {"selfCollision":false},
+         ["spl3r",-0.30, -2.185, 0.315],
+         ["spl3l", 0.30, -2.185, 0.315],
+         {"group":""},
+    ],
+     "beams": [
+          ["id1:", "id2:"],
+           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //main shape
+          {"beamSpring":401000,"beamDamp":50},
+          {"beamDeform":14000,"beamStrength":18000},
+          {"deformLimitExpansion":1.1},
+          ["spl1rr","spl1r"],
+          ["spl1r","spl1"],
+          ["spl1l","spl1"],
+          ["spl1ll","spl1l"],
+
+          ["spl2rr","spl2r"],
+          ["spl2r","spl2"],
+          ["spl2l","spl2"],
+          ["spl2ll","spl2l"],
+
+          ["spl1rr","spl2rr"],
+          ["spl1r","spl2r"],
+          ["spl1","spl2"],
+          ["spl1l","spl2l"],
+          ["spl1ll","spl2ll"],
+
+          //cross
+          {"deformLimitExpansion":""},
+          ["spl1rr","spl2r"],
+          ["spl1r","spl2rr"],
+          ["spl1r","spl2"],
+
+          ["spl1","spl2r"],
+          ["spl1","spl2l"],
+
+          ["spl1ll","spl2l"],
+          ["spl1l","spl2ll"],
+          ["spl1l","spl2"],
+
+          //rigids
+          {"beamSpring":301000,"beamDamp":50},
+          ["spl1rr","spl1"],
+          ["spl1r","spl1l"],
+          ["spl1ll","spl1"],
+
+          ["spl2rr","spl2"],
+          ["spl2r","spl2l"],
+          ["spl2ll","spl2"],
+
+          //rigidifier
+          {"beamSpring":351000,"beamDamp":50},
+          {"beamDeform":3000,"beamStrength":18000},
+          ["spl1rr","spl3r"],
+          ["spl1r","spl3r"],
+          ["spl1","spl3r"],
+          ["spl1l","spl3r"],
+
+          ["spl2rr","spl3r"],
+          ["spl2r","spl3r"],
+          ["spl2","spl3r"],
+          ["spl2l","spl3r"],
+
+          ["spl1ll","spl3l"],
+          ["spl1l","spl3l"],
+          ["spl1","spl3l"],
+          ["spl1r","spl3l"],
+
+          ["spl2ll","spl3l"],
+          ["spl2l","spl3l"],
+          ["spl2","spl3l"],
+          ["spl2r","spl3l"],
+
+          ["spl3r","spl3l"],
+
+          //attach
+          {"beamSpring":301000,"beamDamp":50},
+          {"beamDeform":3000,"beamStrength":4000},
+          {"breakGroup":"splitter_R"},
+          ["spl1rr","fb5rr"],
+          ["spl2rr","fb5rr"],
+          ["spl1rr","fb3rr"],
+          ["spl2rr","fb3rr"],
+          ["spl1rr","fb4rr"],
+          ["spl2rr","fb2rr"],
+          {"breakGroup":"splitter_L"},
+          ["spl1ll","fb5ll"],
+          ["spl2ll","fb5ll"],
+          ["spl1ll","fb3ll"],
+          ["spl2ll","fb3ll"],
+          ["spl1ll","fb4ll"],
+          ["spl2ll","fb2ll"],
+          {"breakGroup":""},
+          //middle
+          ["spl3r","fb2r"],
+          ["spl3l","fb2l"],
+          ["spl3r","fb2"],
+          ["spl3l","fb2"],
+
+          //to body
+          {"beamSpring":301000,"beamDamp":50},
+          ["spl2r","f15r"],
+          ["spl2l","f15l"],
+          ["spl2r","f15"],
+          ["spl2l","f15"],
+          ["spl2l","f18l"],
+          ["spl2r","f18"],
+          ["spl2l","f18"],
+          ["spl2r","f18r"],
+          {"breakGroup":""},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+        ["id1:","id2:","id3:"],
+        {"dragCoef":0},
+        {"groundModel":"plastic"},
+        //bottom
+        //r
+        ["spl2rr","spl1rr","spl2r"],
+        ["spl2r", "spl1rr","spl1r"],
+        ["spl2r", "spl1r",  "spl2"],
+        ["spl2",  "spl1r", "spl1"],
+        //l
+        ["spl1ll","spl2ll","spl2l"],
+        ["spl1l", "spl1ll","spl2l"],
+        ["spl1l", "spl2l",  "spl2"],
+        ["spl1",  "spl1l",  "spl2"],
+        //top
+        {"dragCoef":25},
+        {"breakGroup":"splitter_R"},
+        ["spl5r","spl7r","fb3rr", {"liftCoef":500, "stallAngle":2.2,"optional":true}],
+        ["fb3rr","spl2rr","spl2r", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3rr","spl2r","fb3r", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3r","spl2r","spl2", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3r","spl2","fb3", {"liftCoef":500, "stallAngle":2.2}],
+        {"breakGroup":"splitter_L"},
+        ["fb3ll","spl2l","spl2ll", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3l","spl2l","fb3ll", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3l","spl2","spl2l", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3","spl2","fb3l", {"liftCoef":500, "stallAngle":2.2}],
+        ["spl7l","spl5l","fb3ll", {"liftCoef":500, "stallAngle":2.2,"optional":true}],
+        {"breakGroup":"frontbumper_M"},
+        ["f15r", "fb1r", "fb1", {"liftCoef":250, "stallAngle":1.1}],
+        ["fb1", "f15", "f15r", {"liftCoef":250, "stallAngle":1.1}],
+        ["fb1l", "f15l", "fb1", {"liftCoef":250, "stallAngle":1.1}],
+        ["f15", "fb1", "f15l", {"liftCoef":250, "stallAngle":1.1}],
+        {"breakGroup":""},
+            ],
+	}	
+	"timeattack_front_splitter_trueno": {
+    "information":{
+        "authors":"cooper",
+        "name":"Time Attack Front Splitter",
+        "value":200,
+    }
+    "slotType" : "Timeattack_lip_f_Trueno",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["Timeattack_lip_f_trueno", ["ae86_splitter"]],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        //["$splitter_angle_F", "range", "", "Chassis", 1.0, 1.0, 1.04, "Front Splitter Angle", "Adjust the angle of the front splitter", {"minDis":0}]
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--splitter--
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"group":"ae86_splitter"},
+         {"collision":true},
+         {"nodeWeight":0.40},
+         {"selfCollision":true},
+         ["spl1rr",-0.87, -1.645, 0.185],
+         ["spl1r",-0.43, -1.935, 0.185],
+         ["spl1", 0.0, -1.965, 0.185],
+         ["spl1l", 0.43, -1.935, 0.185],
+         ["spl1ll", 0.87, -1.645, 0.185],
+
+         ["spl2rr",-0.87, -2.135, 0.175],
+         ["spl2r",-0.43, -2.17686, 0.175],
+         ["spl2", 0.0, -2.19805, 0.175],
+         ["spl2l", 0.43, -2.17686, 0.175],
+         ["spl2ll", 0.87, -2.135, 0.175],
+
+         //rigidifier
+         {"collision":false},
+         {"selfCollision":false},
+         ["spl3r",-0.30, -2.185, 0.315],
+         ["spl3l", 0.30, -2.185, 0.315],
+         {"group":""},
+    ],
+     "beams": [
+          ["id1:", "id2:"],
+           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //main shape
+          {"beamSpring":401000,"beamDamp":50},
+          {"beamDeform":14000,"beamStrength":18000},
+          {"deformLimitExpansion":1.1},
+          ["spl1rr","spl1r"],
+          ["spl1r","spl1"],
+          ["spl1l","spl1"],
+          ["spl1ll","spl1l"],
+
+          ["spl2rr","spl2r"],
+          ["spl2r","spl2"],
+          ["spl2l","spl2"],
+          ["spl2ll","spl2l"],
+
+          ["spl1rr","spl2rr"],
+          ["spl1r","spl2r"],
+          ["spl1","spl2"],
+          ["spl1l","spl2l"],
+          ["spl1ll","spl2ll"],
+
+          //cross
+          {"deformLimitExpansion":""},
+          ["spl1rr","spl2r"],
+          ["spl1r","spl2rr"],
+          ["spl1r","spl2"],
+
+          ["spl1","spl2r"],
+          ["spl1","spl2l"],
+
+          ["spl1ll","spl2l"],
+          ["spl1l","spl2ll"],
+          ["spl1l","spl2"],
+
+          //rigids
+          {"beamSpring":301000,"beamDamp":50},
+          ["spl1rr","spl1"],
+          ["spl1r","spl1l"],
+          ["spl1ll","spl1"],
+
+          ["spl2rr","spl2"],
+          ["spl2r","spl2l"],
+          ["spl2ll","spl2"],
+
+          //rigidifier
+          {"beamSpring":351000,"beamDamp":50},
+          {"beamDeform":3000,"beamStrength":18000},
+          ["spl1rr","spl3r"],
+          ["spl1r","spl3r"],
+          ["spl1","spl3r"],
+          ["spl1l","spl3r"],
+
+          ["spl2rr","spl3r"],
+          ["spl2r","spl3r"],
+          ["spl2","spl3r"],
+          ["spl2l","spl3r"],
+
+          ["spl1ll","spl3l"],
+          ["spl1l","spl3l"],
+          ["spl1","spl3l"],
+          ["spl1r","spl3l"],
+
+          ["spl2ll","spl3l"],
+          ["spl2l","spl3l"],
+          ["spl2","spl3l"],
+          ["spl2r","spl3l"],
+
+          ["spl3r","spl3l"],
+
+          //attach
+          {"beamSpring":301000,"beamDamp":50},
+          {"beamDeform":3000,"beamStrength":4000},
+          {"breakGroup":"splitter_R"},
+          ["spl1rr","fb5rr"],
+          ["spl2rr","fb5rr"],
+          ["spl1rr","fb3rr"],
+          ["spl2rr","fb3rr"],
+          ["spl1rr","fb4rr"],
+          ["spl2rr","fb2rr"],
+          {"breakGroup":"splitter_L"},
+          ["spl1ll","fb5ll"],
+          ["spl2ll","fb5ll"],
+          ["spl1ll","fb3ll"],
+          ["spl2ll","fb3ll"],
+          ["spl1ll","fb4ll"],
+          ["spl2ll","fb2ll"],
+          {"breakGroup":""},
+          //middle
+          ["spl3r","fb2r"],
+          ["spl3l","fb2l"],
+          ["spl3r","fb2"],
+          ["spl3l","fb2"],
+
+          //to body
+          {"beamSpring":301000,"beamDamp":50},
+          ["spl2r","f15r"],
+          ["spl2l","f15l"],
+          ["spl2r","f15"],
+          ["spl2l","f15"],
+          ["spl2l","f18l"],
+          ["spl2r","f18"],
+          ["spl2l","f18"],
+          ["spl2r","f18r"],
+          {"breakGroup":""},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+        ["id1:","id2:","id3:"],
+        {"dragCoef":0},
+        {"groundModel":"plastic"},
+        //bottom
+        //r
+        ["spl2rr","spl1rr","spl2r"],
+        ["spl2r", "spl1rr","spl1r"],
+        ["spl2r", "spl1r",  "spl2"],
+        ["spl2",  "spl1r", "spl1"],
+        //l
+        ["spl1ll","spl2ll","spl2l"],
+        ["spl1l", "spl1ll","spl2l"],
+        ["spl1l", "spl2l",  "spl2"],
+        ["spl1",  "spl1l",  "spl2"],
+        //top
+        {"dragCoef":25},
+        {"breakGroup":"splitter_R"},
+        ["spl5r","spl7r","fb3rr", {"liftCoef":500, "stallAngle":2.2,"optional":true}],
+        ["fb3rr","spl2rr","spl2r", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3rr","spl2r","fb3r", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3r","spl2r","spl2", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3r","spl2","fb3", {"liftCoef":500, "stallAngle":2.2}],
+        {"breakGroup":"splitter_L"},
+        ["fb3ll","spl2l","spl2ll", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3l","spl2l","fb3ll", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3l","spl2","spl2l", {"liftCoef":500, "stallAngle":2.2}],
+        ["fb3","spl2","fb3l", {"liftCoef":500, "stallAngle":2.2}],
+        ["spl7l","spl5l","fb3ll", {"liftCoef":500, "stallAngle":2.2,"optional":true}],
+        {"breakGroup":"frontbumper_M"},
+        ["f15r", "fb1r", "fb1", {"liftCoef":250, "stallAngle":1.1}],
+        ["fb1", "f15", "f15r", {"liftCoef":250, "stallAngle":1.1}],
+        ["fb1l", "f15l", "fb1", {"liftCoef":250, "stallAngle":1.1}],
+        ["f15", "fb1", "f15l", {"liftCoef":250, "stallAngle":1.1}],
+        {"breakGroup":""},
+		    ],
+	}
+
+"coupe_lip_F_kouki_2": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Lip Kouki 2 Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["soos_lip", ["coupe_bumper_F"]],
+		    ],
+	}
+
+"coupe_lip_F_kouki_3": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Lip Kouki 3 Paintable",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["soos_lip2", ["coupe_bumper_F"]],
+		    ],
+	}
+
+"coupe_lip_F_kouki_2_black": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Lip Kouki 2",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["soos_lip_black", ["coupe_bumper_F"]],
+		    ],
+	}
+
+"coupe_lip_F_kouki_3_black": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Lip Kouki 3",
+        "value":30,
+    }
+    "slotType" : "coupe_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["soos_lip2_black", ["coupe_bumper_F"]],
+    ],
+}
+}

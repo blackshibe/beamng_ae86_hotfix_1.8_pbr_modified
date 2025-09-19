@@ -1,0 +1,56 @@
+{
+"front_brake_light_levin_1": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Brake Light Levin 1",
+        "value":180,
+    }
+    "slotType" : "front_brake_light",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["front_brake_light_levin", ["coupe_bumper_F"]],
+         {"deformGroup":""},
+   ],	
+}
+"front_brake_light_trueno_1": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Brake Light Trueno 1",
+        "value":180,
+    }
+    "slotType" : "front_brake_light",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["front_brake_light_trueno", ["coupe_bumper_F"]],
+         {"deformGroup":""},
+   ],	
+}
+"front_brake_light_levin_2": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Brake Light Levin 2",
+        "value":180,
+    }
+    "slotType" : "front_brake_light",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["front_brake_light_2_lens_levin", ["coupe_bumper_F"]],
+                 ["front_brake_light_2_levin", ["coupe_bumper_F"]],
+                 {"deformGroup":""},
+   ],	
+}
+"front_brake_light_trueno_2": {
+    "information":{
+        "authors":"cooper",
+        "name":"Front Brake Light Trueno 2",
+        "value":180,
+    }
+    "slotType" : "front_brake_light",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["front_brake_light_2_lens_trueno", ["coupe_bumper_F"]],
+                 ["front_brake_light_2_trueno", ["coupe_bumper_F"]],
+                 {"deformGroup":""},
+   ],	
+}
+}

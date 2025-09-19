@@ -1,0 +1,1048 @@
+{
+  "Color_000": {
+    "name": "Color_000",
+    "mapTo": "Color_000",
+    "class": "Material",
+    "persistentId": "af2fb964-154e-4b7d-a833-052f7c84d261",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_001": {
+    "name": "Color_001",
+    "mapTo": "Color_001",
+    "class": "Material",
+    "persistentId": "893fe06f-5cc7-471e-a9e9-71cd4056a638",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.886274517,
+          0.886274517,
+          0.886274517,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_002": {
+    "name": "Color_002",
+    "mapTo": "Color_002",
+    "class": "Material",
+    "persistentId": "f4d20405-5d10-4878-ad2e-8f8dc6799fb3",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.776470602,
+          0.776470602,
+          0.776470602,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_003": {
+    "name": "Color_003",
+    "mapTo": "Color_003",
+    "class": "Material",
+    "persistentId": "d9d764b6-ac17-4eed-a9c2-cdfaf93eae89",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.666666687,
+          0.666666687,
+          0.666666687,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_004": {
+    "name": "Color_004",
+    "mapTo": "Color_004",
+    "class": "Material",
+    "persistentId": "4c909cd8-5d76-469b-a1fb-f6c2d3cc486e",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.556862712,
+          0.556862712,
+          0.556862712,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_005": {
+    "name": "Color_005",
+    "mapTo": "Color_005",
+    "class": "Material",
+    "persistentId": "8cf141ab-b31d-4f55-adf9-c2d3b5e85b03",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.447058797,
+          0.447058797,
+          0.447058797,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_006": {
+    "name": "Color_006",
+    "mapTo": "Color_006",
+    "class": "Material",
+    "persistentId": "1c9d9359-f9b8-4372-bf74-7f3a72011034",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.337254912,
+          0.337254912,
+          0.337254912,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_007": {
+    "name": "Color_007",
+    "mapTo": "Color_007",
+    "class": "Material",
+    "persistentId": "5e3df424-e968-4bb7-96c7-c1036657ac2a",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.227450997,
+          0.227450997,
+          0.227450997,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_007_1": {
+    "name": "Color_007_1",
+    "mapTo": "Color_007_1",
+    "class": "Material",
+    "persistentId": "04506ae6-b64e-4cb8-9026-89ea83a53eba",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.227450997,
+          0.227450997,
+          0.227450997,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_008": {
+    "name": "Color_008",
+    "mapTo": "Color_008",
+    "class": "Material",
+    "persistentId": "a4fd4fb7-0f30-469d-ac4a-322ac535dde9",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.117647097,
+          0.117647097,
+          0.117647097,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_009": {
+    "name": "Color_009",
+    "mapTo": "Color_009",
+    "class": "Material",
+    "persistentId": "60a2907d-e60a-415b-948b-bb2b3aacbec0",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_A01": {
+    "name": "Color_A01",
+    "mapTo": "Color_A01",
+    "class": "Material",
+    "persistentId": "90171dc8-3cfe-40dc-91f8-61b0bb0d6e99",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_A02": {
+    "name": "Color_A02",
+    "mapTo": "Color_A02",
+    "class": "Material",
+    "persistentId": "1ba9cf20-e9b5-4a0c-99ae-28929cff0d9e",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          0.196078405,
+          0.196078405,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_A08": {
+    "name": "Color_A08",
+    "mapTo": "Color_A08",
+    "class": "Material",
+    "persistentId": "d9a2eca1-7a6d-4541-a5a6-325e3571f546",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.317647099,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_B15": {
+    "name": "Color_B15",
+    "mapTo": "Color_B15",
+    "class": "Material",
+    "persistentId": "dbc60e7b-4361-495e-8014-335c11673d22",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.600000024,
+          0.509803891,
+          0.478431404,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_B17": {
+    "name": "Color_B17",
+    "mapTo": "Color_B17",
+    "class": "Material",
+    "persistentId": "fb040abf-0494-4b34-96c3-44a1a455f97f",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.156862706,
+          0.0784313679,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_B19": {
+    "name": "Color_B19",
+    "mapTo": "Color_B19",
+    "class": "Material",
+    "persistentId": "489ec543-36e9-412a-92a3-d39a26996c11",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.278431386,
+          0.239215702,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_B20": {
+    "name": "Color_B20",
+    "mapTo": "Color_B20",
+    "class": "Material",
+    "persistentId": "03a974a4-f1f2-47fc-a114-4c8780289052",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.337254912,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_B24": {
+    "name": "Color_B24",
+    "mapTo": "Color_B24",
+    "class": "Material",
+    "persistentId": "093cc878-f4c8-4ac7-916e-8e804625b226",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.200000003,
+          0.137254894,
+          0.117647097,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_B25": {
+    "name": "Color_B25",
+    "mapTo": "Color_B25",
+    "class": "Material",
+    "persistentId": "4a0bb3fe-8876-410a-b9b2-be77766f900d",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.200000003,
+          0.168627501,
+          0.156862706,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_C05": {
+    "name": "Color_C05",
+    "mapTo": "Color_C05",
+    "class": "Material",
+    "persistentId": "5ad3e108-0001-4c0d-b1ba-917a81b01bc6",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          0.898039222,
+          0.800000012,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_C16": {
+    "name": "Color_C16",
+    "mapTo": "Color_C16",
+    "class": "Material",
+    "persistentId": "f1a8ed12-8ba3-411c-8f14-84db6e05e170",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.200000003,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_C20": {
+    "name": "Color_C20",
+    "mapTo": "Color_C20",
+    "class": "Material",
+    "persistentId": "9072b20e-0bff-4caf-a767-c5eb8965884d",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.356862694,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_C21": {
+    "name": "Color_C21",
+    "mapTo": "Color_C21",
+    "class": "Material",
+    "persistentId": "eb5603a4-f525-451b-8f5e-82f26306e8be",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.200000003,
+          0.0980392173,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_C23": {
+    "name": "Color_C23",
+    "mapTo": "Color_C23",
+    "class": "Material",
+    "persistentId": "9456f996-b1ce-46cb-8c3d-c6f315c3dd49",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.200000003,
+          0.137254894,
+          0.0784313679,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_C24": {
+    "name": "Color_C24",
+    "mapTo": "Color_C24",
+    "class": "Material",
+    "persistentId": "e02763e4-42cf-4c4a-b84a-3f3a95c2c222",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.200000003,
+          0.156862706,
+          0.117647097,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D07": {
+    "name": "Color_D07",
+    "mapTo": "Color_D07",
+    "class": "Material",
+    "persistentId": "da4db2bb-bc82-4a1f-b619-3abdad9e5a67",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.639215708,
+          0.156862706,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D08": {
+    "name": "Color_D08",
+    "mapTo": "Color_D08",
+    "class": "Material",
+    "persistentId": "1a70b128-8f83-4be6-88ed-6d7cadf3c8c2",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.678431392,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D12": {
+    "name": "Color_D12",
+    "mapTo": "Color_D12",
+    "class": "Material",
+    "persistentId": "f6b43e99-7e0a-42be-8228-fe841f789377",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.600000024,
+          0.478431404,
+          0.117647097,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D13": {
+    "name": "Color_D13",
+    "mapTo": "Color_D13",
+    "class": "Material",
+    "persistentId": "3bfad0d0-23ea-4aa7-b415-e2ea382a13fc",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.600000024,
+          0.509803891,
+          0.239215702,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D15": {
+    "name": "Color_D15",
+    "mapTo": "Color_D15",
+    "class": "Material",
+    "persistentId": "8fb58761-6ddf-4062-8cea-774ede2f6c19",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.600000024,
+          0.568627477,
+          0.478431404,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D19": {
+    "name": "Color_D19",
+    "mapTo": "Color_D19",
+    "class": "Material",
+    "persistentId": "79adbeea-445d-4762-94f8-9c3a8a5c5339",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.356862694,
+          0.239215702,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D20": {
+    "name": "Color_D20",
+    "mapTo": "Color_D20",
+    "class": "Material",
+    "persistentId": "36993c38-19d9-4520-a8e3-5f1381b06643",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.376470596,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_D23": {
+    "name": "Color_D23",
+    "mapTo": "Color_D23",
+    "class": "Material",
+    "persistentId": "6bbf86b9-e295-43f6-a044-237c7d659bd0",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.200000003,
+          0.168627501,
+          0.0784313679,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E01": {
+    "name": "Color_E01",
+    "mapTo": "Color_E01",
+    "class": "Material",
+    "persistentId": "8a06156a-77b3-43bb-9e14-5966e1fe95d7",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E03": {
+    "name": "Color_E03",
+    "mapTo": "Color_E03",
+    "class": "Material",
+    "persistentId": "67dbc824-e955-45b1-922c-eb586c24b5fb",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          1,
+          0.396078408,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E06": {
+    "name": "Color_E06",
+    "mapTo": "Color_E06",
+    "class": "Material",
+    "persistentId": "cfc4a69a-796a-4ef3-bc85-c2bcf5182f14",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E08": {
+    "name": "Color_E08",
+    "mapTo": "Color_E08",
+    "class": "Material",
+    "persistentId": "f661720e-db5c-4462-9abd-0ebf437e471c",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E09": {
+    "name": "Color_E09",
+    "mapTo": "Color_E09",
+    "class": "Material",
+    "persistentId": "9c2925c7-a310-4b29-b669-df020c7ad326",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.478431404,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E13": {
+    "name": "Color_E13",
+    "mapTo": "Color_E13",
+    "class": "Material",
+    "persistentId": "bc63b2ba-21c3-4315-99c8-c5209ce9ebd2",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.600000024,
+          0.600000024,
+          0.239215702,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E14": {
+    "name": "Color_E14",
+    "mapTo": "Color_E14",
+    "class": "Material",
+    "persistentId": "62ee8b43-96f9-41df-9cdd-db6aef7c832c",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.600000024,
+          0.600000024,
+          0.356862694,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E18": {
+    "name": "Color_E18",
+    "mapTo": "Color_E18",
+    "class": "Material",
+    "persistentId": "ac6b5561-dc5f-4e01-b80e-c2bf492051bf",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.400000006,
+          0.156862706,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E19": {
+    "name": "Color_E19",
+    "mapTo": "Color_E19",
+    "class": "Material",
+    "persistentId": "983877c2-16aa-4b0f-b384-f85d16c2a5f8",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.400000006,
+          0.239215702,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_E20": {
+    "name": "Color_E20",
+    "mapTo": "Color_E20",
+    "class": "Material",
+    "persistentId": "ba5bab25-5d00-4477-97e5-aaf77bf88886",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.400000006,
+          0.400000006,
+          0.317647099,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_G01": {
+    "name": "Color_G01",
+    "mapTo": "Color_G01",
+    "class": "Material",
+    "persistentId": "ff4b71dd-d181-40ef-9e4c-6891b73b5a37",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_I03": {
+    "name": "Color_I03",
+    "mapTo": "Color_I03",
+    "class": "Material",
+    "persistentId": "78dc3c17-1464-48f0-905e-52980e29b3e3",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.141176507,
+          0.149019599,
+          0.149019599,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_I08": {
+    "name": "Color_I08",
+    "mapTo": "Color_I08",
+    "class": "Material",
+    "persistentId": "09ab69a5-83f4-404e-ad8c-238c0b848347",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.317647099,
+          0.317647099,
+          0.800000012,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Color_J08": {
+    "name": "Color_J08",
+    "mapTo": "Color_J08",
+    "class": "Material",
+    "persistentId": "246982ff-0612-4992-b131-f7dc5fe3cbce",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.556862712,
+          0.317647099,
+          0.800000012,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "Translucent_Glass_Gray": {
+    "name": "Translucent_Glass_Gray",
+    "mapTo": "Translucent_Glass_Gray",
+    "class": "Material",
+    "persistentId": "0bc6864e-8cf1-4670-8040-3d072c681e22",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.501960814,
+          0.501960814,
+          0.501960814,
+          0.498039186
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucent": true
+  },
+  "material_0": {
+    "name": "material_0",
+    "mapTo": "material_0",
+    "class": "Material",
+    "persistentId": "16f13c8a-e94a-4f72-add0-5bec24d06002",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "material_3": {
+    "name": "material_3",
+    "mapTo": "material_3",
+    "class": "Material",
+    "persistentId": "a024f3c7-0c2d-4c26-a711-db669547bf0d",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.176470593,
+          0.200000003,
+          0.156862706,
+          0.529411793
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucent": true
+  },
+  "material_4": {
+    "name": "material_4",
+    "mapTo": "material_4",
+    "class": "Material",
+    "persistentId": "649f503c-ce71-4c44-90cc-fb73866adbbd",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0,
+          0.568627477
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucent": true
+  },
+  "material_5": {
+    "name": "material_5",
+    "mapTo": "material_5",
+    "class": "Material",
+    "persistentId": "5d68811c-08e8-4254-8566-9b55598dedf7",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          1,
+          0,
+          0.541176498
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucent": true
+  }
+}

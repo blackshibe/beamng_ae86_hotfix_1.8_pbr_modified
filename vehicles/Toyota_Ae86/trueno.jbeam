@@ -1,0 +1,719 @@
+{
+	"coupe": {
+		"information": {
+			"authors": "schumacher",
+			"name": "Toyota AE86"
+		},
+		"slotType": "main",
+		"slots": [
+			[
+				"type",
+				"default",
+				"description"
+			],
+			[
+				"corolla_body",
+				"corolla_body",
+				"Body",
+				{
+					"coreSlot": true
+				}
+			],
+			[
+				"paint_design",
+				"",
+				"Paint Design"
+			],
+			[
+				"licenseplate_design_2_1",
+				"",
+				"License Plate Design"
+			],
+			[
+				"coupe_mod",
+				"",
+				"Additional Modification"
+			],
+			[
+				"soundscape",
+				"soundscape_2",
+				"Soundscape"
+			],
+			[
+				"speedchime",
+				"speedchime",
+				"Speed Chime"
+			]
+		],
+		"scaledragCoef": 1.1,
+		"controller": [
+			[
+				"fileName"
+			],
+			[
+				"vehicleController",
+				{}
+			]
+		],
+		"glowMap": {
+			"corolla_signal_l": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "Corollalights",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"corolla_signal_r": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "Corollalights",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"corolla_taillight_l": {
+				"simpleFunction": {
+					"brake": 0.49,
+					"lowhighbeam": 0.49
+				},
+				"off": "misc2__spec_",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"corolla_taillight_r": {
+				"simpleFunction": {
+					"brake": 0.49,
+					"lowhighbeam": 0.49
+				},
+				"off": "misc2__spec_",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"lightback__spec_trans_": {
+				"simpleFunction": {
+					"brake": 0.49,
+					"lowhighbeam": 0.49
+				},
+				"off": "Sciroccolights",
+				"on": "Sciroccolights_on",
+				"on_intense": "Sciroccolights_on_intense"
+			},
+			"hatch_chmsl": {
+				"simpleFunction": {
+					"brake": 100
+				},
+				"off": "hatch_lights",
+				"on": "hatch_lights_on",
+				"on_intense": "hatch_lights_on_intense"
+			},
+			"headlight": {
+				"simpleFunction": {
+					"lowbeam": 0.49,
+					"highbeam": 0.49
+				},
+				"off": "Corollalights",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"headlight_fix": {
+				"simpleFunction": {
+					"highbeam": 0.49
+				},
+				"off": "headlight_fix",
+				"on": "headlight_fix_on",
+				"on_intense": "headlight_fix_on_intense"
+			},
+			"headlowlight_fix": {
+				"simpleFunction": {
+					"lowbeam": 0.49,
+					"highbeam": 0.49
+				},
+				"off": "headlight_fix",
+				"on": "headlight_fix_on",
+				"on_intense": "headlight_fix_on_intense"
+			},
+			"headlamp": {
+				"simpleFunction": {
+					"lowbeam": 0.49,
+					"highbeam": 1
+				},
+				"off": "headlamp",
+				"on": "headlamp_on",
+				"on_intense": "headlamp_on_intense"
+			},
+			"headlight_bulb": {
+				"simpleFunction": {
+					"lowbeam": 0.49,
+					"highbeam": 1
+				},
+				"off": "headlight_bulb",
+				"on": "headlight_bulb_on",
+				"on_intense": "headlight_bulb_on_intense"
+			},
+			"headlamp_highbeam": {
+				"simpleFunction": {
+					"highbeam": 1
+				},
+				"off": "headlamp_highbeam",
+				"on": "headlamp_on",
+				"on_intense": "headlamp_on_intense"
+			},
+			"headlight_lens": {
+				"simpleFunction": {
+					"lowbeam": 0.49,
+					"highbeam": 0.49
+				},
+				"off": "headlight_lens",
+				"on": "headlight_lens_on",
+				"on_intense": "headlight_lens_on_intense"
+			},
+			"hatch_parkinglight": {
+				"simpleFunction": {
+					"highbeam": 1
+				},
+				"off": "hatch_lights",
+				"on": "hatch_lights_on",
+				"on_intense": "hatch_lights_on_intense"
+			},
+			"corolla_reverselight_l": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "Corollalights",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"corolla_reverselight_r": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "Corollalights",
+				"on": "Corollalights_on",
+				"on_intense": "Corollalights_on_intense"
+			},
+			"corolla_signal_l_old": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "Zenkilights",
+				"on": "Zenkilights_on",
+				"on_intense": "Zenkilights_on_intense"
+			},
+			"corolla_signal_r_old": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "Zenkilights",
+				"on": "Zenkilights_on",
+				"on_intense": "Zenkilights_on_intense"
+			},
+			"corolla_taillight_r_old_brake": {
+				"simpleFunction": {
+					"brake": 0.49
+				},
+				"off": "Zenkilights",
+				"on": "Zenkilights_on",
+				"on_intense": "Zenkilights_on_intense"
+			},
+			"corolla_taillight_r_old": {
+				"simpleFunction": {
+					"lowhighbeam": 0.49
+				},
+				"off": "Zenkilights",
+				"on": "Zenkilights_on",
+				"on_intense": "Zenkilights_on_intense"
+			},
+			"corolla_reverselight_r_old": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "Zenkilights",
+				"on": "Zenkilights_on",
+				"on_intense": "Zenkilights_on_intense"
+			},
+			"front_brake_light": {
+				"simpleFunction": {
+					"brakelights": 0.49
+				},
+				"off": "front_brake_light",
+				"on": "front_brake_light_on",
+				"on_intense": "front_brake_light_on_intense"
+			},
+			"corolla_signal_l_white": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_signal_r_white": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_taillight_r_white_brake": {
+				"simpleFunction": {
+					"brake": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_taillight_r_white": {
+				"simpleFunction": {
+					"lowhighbeam": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_reverselight_r_white": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_signal_l_zenki": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_signal_r_zenki": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_taillight_r_zenki_brake": {
+				"simpleFunction": {
+					"brake": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_taillight_r_zenki": {
+				"simpleFunction": {
+					"lowhighbeam": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"corolla_reverselight_r_zenki": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "whitelinelights",
+				"on": "whitelinelights_on",
+				"on_intense": "whitelinelights_on_intense"
+			},
+			"levin_signal_l": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "Levinlights",
+				"on": "Levinlights_on",
+				"on_intense": "Levinlights_on_intense"
+			},
+			"levin_signal_r": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "Levinlights",
+				"on": "Levinlights_on",
+				"on_intense": "Levinlights_on_intense"
+			},
+			"levin_signal_r3": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "taillights_levin",
+				"on": "taillights_levin_on",
+				"on_intense": "taillights_levin_on_intense"
+			},
+			"levin_signal_r2": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "taillights_levin",
+				"on": "taillights_levin_on",
+				"on_intense": "taillights_levin_on_intense"
+			},
+			"taillights_levin": {
+				"simpleFunction": {
+					"brake": 0.49,
+					"lowhighbeam": 0.49
+				},
+				"off": "taillights_levin",
+				"on": "taillights_levin_on",
+				"on_intense": "taillights_levin_on_intense"
+			},
+			"levin_headlights": {
+				"simpleFunction": {
+					"lowbeam": 0.49,
+					"highbeam": 0.49
+				},
+				"off": "Levinlights",
+				"on": "Levinlights_on",
+				"on_intense": "Levinlights_on_intense"
+			},
+			"levin_reverselight": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "taillights_levin",
+				"on": "taillights_levin_on",
+				"on_intense": "taillights_levin_on_intense"
+			},
+			"signal_l_lol": {
+				"simpleFunction": {
+					"signal_L": 0.49
+				},
+				"off": "moar_lights",
+				"on": "moar_lights_on",
+				"on_intense": "moar_lights_on_intense"
+			},
+			"signal_r_lol": {
+				"simpleFunction": {
+					"signal_R": 0.49
+				},
+				"off": "moar_lights",
+				"on": "moar_lights_on",
+				"on_intense": "moar_lights_on_on_intense"
+			},
+			"normallight": {
+				"simpleFunction": {
+					"brake": 0.49,
+					"lowhighbeam": 0.49
+				},
+				"off": "moar_lights",
+				"on": "moar_lights_on",
+				"on_intense": "moar_lights_on_intense"
+			},
+			"reverse_lev": {
+				"simpleFunction": {
+					"reverse": 0.49
+				},
+				"off": "moar_lights",
+				"on": "moar_lights_on",
+				"on_intense": "moar_lights_on_intense"
+			},
+			"taillights_levin2_brake": {
+				"simpleFunction": {
+					"brake": 0.49,
+					"lowhighbeam": 0.49
+				},
+				"off": "moar_lights",
+				"on": "moar_lights_on",
+				"on_intense": "moar_lights_on_intense"
+			},
+			"coupe_gauges": {
+				"simpleFunction": "lowhighbeam",
+				"off": "coupe_gauges",
+				"on": "coupe_gauges_on"
+			},
+			"Signal_L": {
+				"simpleFunction": "signal_L",
+				"off": "green",
+				"on": "emergency_lights_corolla_on"
+			},
+			"Signal_R": {
+				"simpleFunction": "signal_R",
+				"off": "green",
+				"on": "emergency_lights_corolla_on"
+			},
+			"checkengine": {
+				"simpleFunction": "checkengine",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"hazard": {
+				"simpleFunction": "hazard",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"oil": {
+				"simpleFunction": "oilwarn",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"battery": {
+				"simpleFunction": "checkengine",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"highbeam": {
+				"simpleFunction": "highbeam",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"parkingbrake": {
+				"simpleFunction": "parkingbrake",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"lowfuel": {
+				"simpleFunction": "lowfuel",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"lowpressure": {
+				"simpleFunction": "lowpressure",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"watertemp": {
+				"simpleFunction": "waterwarn",
+				"off": "buttons",
+				"on": "emergency_lights_corolla_on"
+			},
+			"leuchte": {
+				"simpleFunction": "lowhighbeam",
+				"off": "leuchte",
+				"on": "leuchte_on"
+			},
+			"Dashboard_Corolla_digital": {
+				"simpleFunction": "lowhighbeam",
+				"off": "Dashboard_Corolla_digital",
+				"on": "Dashboard_Corolla_digital_on"
+			},
+			"gtslights_good": {
+				"simpleFunction": "lowhighbeam",
+				"off": "gtslights_good",
+				"on": "gtslights_good_on"
+			},
+			"leuchte_bl": {
+				"simpleFunction": "lowhighbeam",
+				"off": "leuchte_bl",
+				"on": "leuchte_bl_on"
+			},
+			"poop": {
+				"simpleFunction": "lowhighbeam",
+				"off": "poop",
+				"on": "poop_on"
+			},
+			"YotaDigiClock": {
+				"simpleFunction": "ignition",
+				"off": "YotaDigiClock",
+				"on": "YotaDigiClock_on"
+			},
+			"YotaDigiClock": {
+				"simpleFunction": "lowhighbeam",
+				"off": "YotaDigiClock",
+				"on": "YotaDigiClock"
+			},
+			"turbo_pressure": {
+				"simpleFunction": "ignition",
+				"off": "turbo_pressure",
+				"on": "turbo_pressure_on"
+			},
+			"watertemperature": {
+				"simpleFunction": "ignition",
+				"off": "watertemperature",
+				"on": "watertemperature_on"
+			}
+		}
+	},
+	"coupe_skin_old_paint": {
+		"information": {
+			"authors": "blackshibe",
+			"name": "Old Paint",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "old_paint"
+	},
+	"coupe_skin_Tofu_Delivery": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Tofu Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "Tofu_Delivery"
+	},
+	"coupe_skin_limited": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Black Limited Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "limited"
+	},
+	"coupe_skin_police": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Trueno Police Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "police"
+	},
+	"coupe_skin_rally": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Trueno/Levin Rally Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "rally"
+	},
+	"coupe_skin_race": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Trueno Race Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "race"
+	},
+	"coupe_skin_gura": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Gawr Gura Itasha",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "gawrgura"
+	},
+	"coupe_skin_elma": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Elma Itasha",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "elma_itasha"
+	},
+	"coupe_skin_inidr": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Rally Livery Initial D",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "Rally3"
+	},
+	"coupe_skin_sus": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Sus Itasha",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "sussy"
+	},
+	"coupe_skin_speedstar": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Speedstars Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "itsuki_livery"
+	},
+	"coupe_skin_drift": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Trueno Drift Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "drift"
+	},
+	"coupe_skin_rally2": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Levin Rally Livery",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "rally2"
+	},
+	"coupe_skin_Trim_hatch": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Black Trim",
+			"value": 250
+		},
+		"slotType": "paint_design",
+		"skinName": "black_trim_hatch"
+	},
+	"skin_interior_blue": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Blue Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "Blue"
+	},
+	"skin_interior_bluebeige": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Blue/Beige Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "Bluebeige"
+	},
+	"skin_interior_darkredbrown": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Dark Red/Brown Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "darkredbrown"
+	},
+	"skin_interior_darkred": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Dark Red Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "darkred"
+	},
+	"skin_interior_blackred": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Black/Red Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "Blackred"
+	},
+	"skin_interior_black": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Black Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "Black"
+	},
+	"skin_interior_red": {
+		"information": {
+			"authors": "BeamNG",
+			"name": "Red Interior",
+			"value": 50
+		},
+		"slotType": "skin_interior",
+		"skinName": "Red"
+	}
+}

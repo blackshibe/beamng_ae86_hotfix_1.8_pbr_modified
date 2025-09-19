@@ -1,0 +1,182 @@
+{
+"coupe_licenseplate_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.00, "y":-1.98092, "z":0.35406}, "rot":{"x":12.1146, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+"coupe_licenseplate_F_modern": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Modern",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.00, "y":-2.02972, "z":0.37076}, "rot":{"x":8.00825, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		    ],
+}
+"coupe_licenseplate_F_gts": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate GTS",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.00, "y":-2.07345, "z":0.345}, "rot":{"x":7, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+"coupe_licenseplate_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear License Plate",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["corolla_body"],[],{"pos":{"x":0, "y":2.11075, "z":0.714}, "rot":{"x":10, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Levin",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_Fr",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.01, "z":0.338}, "rot":{"x":5.2, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+"coupe_licenseplate_R_levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear License Plate Levin",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_R_levin",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["corolla_body"],[],{"pos":{"x":0.0, "y":2.09, "z":0.712}, "rot":{"x":6, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+"coupe_licenseplate_F_tuning": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Tuning",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.00, "y":-2.07289, "z":0.3465}, "rot":{"x":4, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+"coupe_licenseplate_F_tilt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Tilted",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.025, "y":-2.02, "z":0.338}, "rot":{"x":-20, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+"coupe_licenseplate_F_modern_tilt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Modern Tilted",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.00, "y":-2.015, "z":0.345}, "rot":{"x":-20, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_levin_tilt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Levin Tilted",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_Fr",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.04, "z":0.338}, "rot":{"x":-20, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_levin_cut": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Levin Cut",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_cut",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.0088, "z":0.453338}, "rot":{"x":10.1483, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_trueno_cut": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Trueno Cut",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_cut",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.00084, "z":0.359829}, "rot":{"x":5, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_trueno_cut_tilt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Trueno Cut Tilted",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_cut",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.02934, "z":0.361284}, "rot":{"x":-11.3837, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_levin_tuning": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Levin Tuning",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_Fr",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.00374, "z":0.368346}, "rot":{"x":12.884, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+		     ],
+}
+"coupe_licenseplate_F_levin_tuning2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate Levin Tuning 2",
+        "value":0,
+    }
+    "slotType" : "coupe_licenseplate_Fr",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["coupe_bumper_F"],[],{"pos":{"x":-0.0, "y":-2.02376, "z":0.358871}, "rot":{"x":12.884, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+}
+}

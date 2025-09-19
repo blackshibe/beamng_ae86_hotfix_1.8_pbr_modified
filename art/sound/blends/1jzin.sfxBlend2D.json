@@ -1,0 +1,33 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" : 
+    [
+        [
+			//["art/sound/engine/1jzex/1.5jz lumpy idle, straight pipes, 272 cams.wav", 1000],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3070.wav", 3070],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3416.wav", 3416],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3623.wav", 3623],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3994.wav", 3994],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 4033.wav", 4033],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 4479.wav", 4479],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 5528.wav", 5528],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 6575.wav", 6575],
+			//["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 6964.wav", 6964]
+        ],
+        [
+			//["art/sound/engine/1jzex/1.5jz lumpy idle, straight pipes, 272 cams.wav", 1000],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3070.wav", 3070],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3416.wav", 3416],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3623.wav", 3623],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 3994.wav", 3994],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 4033.wav", 4033],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 4479.wav", 4479],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 5528.wav", 5528],
+			["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 6575.wav", 6575],
+			//["art/sound/engine/1jzin/TOYOTA 1.5JZ-GTE on 6964.wav", 6964]
+        ]
+    ]
+}

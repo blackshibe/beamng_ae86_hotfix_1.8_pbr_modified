@@ -1,0 +1,57 @@
+{
+"Gauge_turbo": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Turbo Gauge",
+        "value":180,
+    }
+    "slotType" : "gauges",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Gauge_Turbo", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		
+		
+		
+		],
+    "slots": [
+        ["type", "default", "description"]
+        ["gauges2","", "Temperature Gauge"],
+		    ],
+	}
+	
+	
+	"Gauge_temp": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Temperature Gauge",
+        "value":180,
+    }
+    "slotType" : "gauges2",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Gauge_temp", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		    ],
+	}	
+ 
+	
+"Gauge_smiths": {
+    "information":{
+        "authors":"schumacher",
+        "name":"RPM Gauge",
+        "value":200,
+    }
+    "slotType" : "rpm_gauges",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["gauge_smiths", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+    ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        //needles
+        ["rpm",        "smith",  "f1l","f1r","f6l", {"x":103.797, "y":0, "z":180}, {"x":0, "y":0, "z":0.0275}     , {"x":0, "y":0, "z":0}, 0, 12000, -8080, 0.82],	
+   ],	
+}
+}

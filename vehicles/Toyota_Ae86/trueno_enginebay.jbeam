@@ -1,0 +1,83 @@
+{
+"enginebay_trueno": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Trueno engine bay",
+        "value":180,
+    }
+    "slotType" : "eb",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Chassis_Corolla_eb", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		],
+    "slots": [
+        ["type", "default", "description"]
+        ["headlightcrap_tr","", "Headlightcrap"],
+		    ],
+	}
+	
+	
+	"enginebay_levin": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Levin engine bay",
+        "value":180,
+    }
+    "slotType" : "eb",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Chassis_Corolla_eb_lev", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		],
+    "slots": [
+        ["type", "default", "description"]
+		    ],
+	}
+	
+	
+	"enginebay_trueno_2": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Trueno Headlightcrap",
+        "value":180,
+    }
+    "slotType" : "headlightcrap_tr",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Chassis_Corolla_eb_2", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+			    ],
+	}
+	
+	
+	"enginebaycrap_4age": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Enginebay Wires",
+        "value":180,
+    }
+    "slotType" : "enginebaycrap",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Pipe2_Corolla", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+					    ],
+	}
+	
+	
+	"enginebaycrap_4age_silvertop": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Enginebay Wires Silvertop",
+        "value":180,
+    }
+    "slotType" : "enginebaycrap",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Pipe2_Corolla_silvertop", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+		["tank", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+   ],	
+}
+}

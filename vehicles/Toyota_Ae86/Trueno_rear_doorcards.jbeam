@@ -1,0 +1,136 @@
+{
+"Rear_doorcards": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards",
+        "value":180,
+    }
+    "slotType" : "hatch_rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Rear_Doorcard", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		   ],	
+}
+		"Rear_doorcards_beige": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards Beige",
+        "value":180,
+    }
+    "slotType" : "hatch_rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Rear_Doorcard_beige", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		   ],	
+}
+		"Rear_doorcards_blue": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards Blue",
+        "value":180,
+    }
+    "slotType" : "hatch_rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Rear_Doorcard_blue", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],	
+}
+		"Rear_doorcards_red": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards light Red",
+        "value":180,
+    }
+    "slotType" : "hatch_rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Rear_Doorcard_red", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],	
+}
+		"Rear_doorcards_redder": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards Red",
+        "value":180,
+    }
+    "slotType" : "hatch_rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Rear_Doorcard_redder", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+						   ],	
+}
+		
+		
+		
+		
+		"Rear_doorcards_lev": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards",
+        "value":180,
+    }
+    "slotType" : "rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_0", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		   ],	
+}
+		"Rear_doorcards_beige_lev": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards Beige",
+        "value":180,
+    }
+    "slotType" : "rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_0_beige", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		   ],	
+}
+		"Rear_doorcards_blue_lev": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards Blue",
+        "value":180,
+    }
+    "slotType" : "rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+       ["_0_blue", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],	
+}
+		"Rear_doorcards_red_lev": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards light Red",
+        "value":180,
+    }
+    "slotType" : "rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_0_red", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],	
+}
+		"Rear_doorcards_redder_lev": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Rear Doorcards Red",
+        "value":180,
+    }
+    "slotType" : "rear_doorcards",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["_0_redder", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+   ],	
+}
+}

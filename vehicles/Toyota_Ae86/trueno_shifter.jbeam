@@ -1,0 +1,673 @@
+{
+"ae86_shifter_M": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Manual Shifter",
+        "value":280,
+    },
+    "slotType" : "ae86_shifter",
+    "controller": [
+        ["fileName"],
+        ["propAnimation/hPattern", {"name":"hPattern"}],
+
+    ]
+    "hPattern": {
+        "gearCoordinates": [
+            ["gearIndex",   "x",      "y"]
+            [-1,            1,       -1]
+            [0,             0,    0]
+            [1,             -1,   1]
+            [2,             -1,   -1]
+            [3,             0,    1]
+            [4,             0,    -1]
+            [5,             1,        1]
+        ]
+        "shiftSoundNode:":["sh_b5"]
+        "shiftSoundEventHPatternGearIn": "event:>Vehicle>Interior>Gearshift>manual_modern_03_in",
+        "shiftSoundEventHPatternGearOut": "event:>Vehicle>Interior>Gearshift>manual_modern_03_out",
+        "shiftSoundVolumeHPatternGearIn": 1,
+        "shiftSoundVolumeHPatternGearOut": 1,
+    },
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Shifter_Corolla2", ["corolla_body","ae86_shifterbase_M"]],
+         ["Shifter_Corolla", ["ae86_shifter_boot_M","corolla_body","ae86_shifterbase_M"]],
+         ["lollo", ["ae86_shifter_M"]],
+
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         {"collision":true},
+         {"selfCollision":false},
+
+         //--SHIFTER---  has to be jbeamed to allow for realistic movement
+         {"group":"ae86_shifterbase_M"},
+         {"nodeWeight":0.45}
+         ["sh_b1", 0.071482, -0.314435, 0.489495],
+         ["sh_b2", -0.060448, -0.314435, 0.489495],
+         ["sh_b3", 0.071497, -0.167156, 0.489413],
+         ["sh_b4", -0.060448, -0.167179, 0.489413],
+
+         ["sh_b5", 0.00526, -0.243421, 0.45269],
+         {"selfCollision":true},
+         {"group":"ae86_shifter_boot_M"},
+         {"nodeWeight":0.5}
+         ["sh_l1", 0.00526, -0.243421, 0.707563],
+         {"selfCollision":false},
+         {"nodeWeight":0.30}
+         {"group":["ae86_shifter_M"]},
+         ["sh_l2", 0.050188, -0.284091, 0.578571],
+         ["sh_l3", -0.03915, -0.283951, 0.578583],
+         ["sh_l4", 0.050143, -0.198089, 0.578582],
+         ["sh_l5", -0.038756, -0.198428, 0.578578],
+         {"nodeWeight":0.45}
+         {"group":""},
+         {"selfCollision":true},
+         {"group":""},
+         {"nodeWeight":0.30}
+
+
+
+         {"group":""},
+    ],
+     "beams":[
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //main shape
+        {"beamSpring":401000,"beamDamp":55},
+        {"beamDeform":259000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":1.1},
+        ["sh_b1", "sh_b2"],
+        ["sh_b1", "sh_b3"],
+        ["sh_b1", "sh_b4"],
+        ["sh_b2", "sh_b3"],
+        ["sh_b2", "sh_b4"],
+        ["sh_b3", "sh_b4"],
+
+        ["sh_b1", "sh_b5"],
+        ["sh_b2", "sh_b5"],
+        ["sh_b3", "sh_b5"],
+        ["sh_b4", "sh_b5"],
+        //lever
+        {"beamSpring":121000,"beamDamp":35},
+        ["sh_l1", "sh_l2"],
+        ["sh_l1", "sh_l3"],
+        ["sh_l1", "sh_l4"],
+        ["sh_l1", "sh_l5"],
+
+        ["sh_l2", "sh_l3"],
+        ["sh_l2", "sh_l4"],
+        ["sh_l2", "sh_l5"],
+
+        ["sh_l3", "sh_l4"],
+        ["sh_l3", "sh_l5"],
+        ["sh_l4", "sh_l5"],
+        //hinge
+        {"beamSpring":121000,"beamDamp":25},
+        ["sh_b5", "sh_l1"],
+        ["sh_b5", "sh_l2"],
+        ["sh_b5", "sh_l3"],
+        ["sh_b5", "sh_l4"],
+        ["sh_b5", "sh_l5"],
+
+        //stabilize the shifter
+        {"beamSpring":0,"beamDamp":175},
+        ["sh_b1", "sh_l1"],
+        ["sh_b2", "sh_l1"],
+        ["sh_b3", "sh_l1"],
+        ["sh_b4", "sh_l1"],
+        {"breakGroup":""},
+        //attach to body
+        {"beamSpring":300000,"beamDamp":70},
+        {"beamDeform":1000,"beamStrength":"FLT_MAX"},
+        ["sh_b1", "f7r"],
+        ["sh_b2", "f7r"],
+        ["sh_b3", "f7r"],
+        ["sh_b4", "f7r"],
+        ["sh_b5", "f7r"],
+
+        ["sh_b1", "f7l"],
+        ["sh_b2", "f7l"],
+        ["sh_b3", "f7l"],
+        ["sh_b4", "f7l"],
+        ["sh_b5", "f7l"],
+
+        ["sh_b1", "f2r"],
+        ["sh_b2", "f2r"],
+        ["sh_b3", "f2r"],
+        ["sh_b4", "f2r"],
+        ["sh_b5", "f2r"],
+
+        ["sh_b1", "f2l"],
+        ["sh_b2", "f2l"],
+        ["sh_b3", "f2l"],
+        ["sh_b4", "f2l"],
+        ["sh_b5", "f2l"],
+
+        ["sh_b1", "f1r"],
+        ["sh_b2", "f1r"],
+        ["sh_b3", "f1r"],
+        ["sh_b4", "f1r"],
+        ["sh_b5", "f1r"],
+
+        ["sh_b1", "f1l"],
+        ["sh_b2", "f1l"],
+        ["sh_b3", "f1l"],
+        ["sh_b4", "f1l"],
+        ["sh_b5", "f1l"],
+        {"beamSpring":200000,"beamDamp":20},
+        ["sh_b1", "dsh"],
+        ["sh_b2", "dsh"],
+        ["sh_b3", "dsh"],
+        ["sh_b4", "dsh"],
+        ["sh_b5", "dsh"],
+        //support beams
+        {"beamType":"|SUPPORT","beamPrecompression":0.83,"beamLongBound":2},
+        {"beamSpring":201000,"beamDamp":50},
+        {"beamDeform":16000,"beamStrength":"FLT_MAX"},
+        ["sh_l3", "sh_b3"],
+        ["sh_l5", "sh_b1"],
+        ["sh_l4", "sh_b2"],
+        ["sh_l2", "sh_b4"],
+        {"beamPrecompression":0.82}
+        ["sh_l1", "sh_b1"],
+        ["sh_l1", "sh_b2"],
+        ["sh_l1", "sh_b3"],
+        ["sh_l1", "sh_b4"],
+        {"beamPrecompression":1,"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"deformLimitExpansion":""},
+    ],
+    "torsionHydros": [
+        ["id1:","id2:","id3:","id4:"],
+        {"spring":200, "damp":1, "deform":"FLT_MAX", "strength":1000},
+        ["sh_b3","sh_b1","sh_b2","sh_l1",  {"inputSource":"hPatternAxisY","factor":-0.25}],
+        ["sh_b2","sh_b1","sh_b3","sh_l1",  {"inputSource":"hPatternAxisX","factor":-0.30}],
+        ["sh_b2","sh_b4","sh_b3","sh_l1",  {"inputSource":"hPatternAxisY","factor":0.25}],
+        ["sh_b3","sh_b4","sh_b2","sh_l1",  {"inputSource":"hPatternAxisX","factor":0.30}],
+    ],
+    "torsionbars": [
+        ["id1:", "id2:", "id3:", "id4:"],
+        {"spring":100, "damp":0.2, "deform":30000, "strength":1000},
+        ["sh_b2", "sh_b5", "sh_l1", "sh_l3"],
+        ["sh_b4", "sh_b5", "sh_l1", "sh_l5"],
+        ["sh_b3", "sh_b5", "sh_l1", "sh_l4"],
+        ["sh_b1", "sh_b5", "sh_l1", "sh_l2"],
+    ],
+},
+"ae86_shifter_bl_M": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Manual Shifter Black Limited",
+        "value":280,
+    },
+    "slotType" : "ae86_shifter",
+    "controller": [
+        ["fileName"],
+        ["propAnimation/hPattern", {"name":"hPattern"}],
+
+    ]
+    "hPattern": {
+        "gearCoordinates": [
+            ["gearIndex",   "x",      "y"]
+            [-1,            1,       -1]
+            [0,             0,    0]
+            [1,             -1,   1]
+            [2,             -1,   -1]
+            [3,             0,    1]
+            [4,             0,    -1]
+            [5,             1,        1]
+        ]
+        "shiftSoundNode:":["sh_b5"]
+        "shiftSoundEventHPatternGearIn": "event:>Vehicle>Interior>Gearshift>manual_modern_03_in",
+        "shiftSoundEventHPatternGearOut": "event:>Vehicle>Interior>Gearshift>manual_modern_03_out",
+        "shiftSoundVolumeHPatternGearIn": 1,
+        "shiftSoundVolumeHPatternGearOut": 1,
+    },
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Shifter_Corolla2", ["corolla_body","ae86_shifterbase_M"]],
+         ["Shifter_Corolla", ["ae86_shifter_boot_M","corolla_body","ae86_shifterbase_M"]],
+         ["bl", ["ae86_shifter_M"]],
+
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         {"collision":true},
+         {"selfCollision":false},
+
+         //--SHIFTER---  has to be jbeamed to allow for realistic movement
+         {"group":"ae86_shifterbase_M"},
+         {"nodeWeight":0.45}
+         ["sh_b1", 0.071482, -0.314435, 0.489495],
+         ["sh_b2", -0.060448, -0.314435, 0.489495],
+         ["sh_b3", 0.071497, -0.167156, 0.489413],
+         ["sh_b4", -0.060448, -0.167179, 0.489413],
+
+         ["sh_b5", 0.00526, -0.243421, 0.45269],
+         {"selfCollision":true},
+         {"group":"ae86_shifter_boot_M"},
+         {"nodeWeight":0.5}
+         ["sh_l1", 0.00526, -0.243421, 0.707563],
+         {"selfCollision":false},
+         {"nodeWeight":0.30}
+         {"group":["ae86_shifter_M"]},
+         ["sh_l2", 0.050188, -0.284091, 0.578571],
+         ["sh_l3", -0.03915, -0.283951, 0.578583],
+         ["sh_l4", 0.050143, -0.198089, 0.578582],
+         ["sh_l5", -0.038756, -0.198428, 0.578578],
+         {"nodeWeight":0.45}
+         {"group":""},
+         {"selfCollision":true},
+         {"group":""},
+         {"nodeWeight":0.30}
+
+
+
+         {"group":""},
+    ],
+     "beams":[
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //main shape
+        {"beamSpring":401000,"beamDamp":55},
+        {"beamDeform":259000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":1.1},
+        ["sh_b1", "sh_b2"],
+        ["sh_b1", "sh_b3"],
+        ["sh_b1", "sh_b4"],
+        ["sh_b2", "sh_b3"],
+        ["sh_b2", "sh_b4"],
+        ["sh_b3", "sh_b4"],
+
+        ["sh_b1", "sh_b5"],
+        ["sh_b2", "sh_b5"],
+        ["sh_b3", "sh_b5"],
+        ["sh_b4", "sh_b5"],
+        //lever
+        {"beamSpring":121000,"beamDamp":35},
+        ["sh_l1", "sh_l2"],
+        ["sh_l1", "sh_l3"],
+        ["sh_l1", "sh_l4"],
+        ["sh_l1", "sh_l5"],
+
+        ["sh_l2", "sh_l3"],
+        ["sh_l2", "sh_l4"],
+        ["sh_l2", "sh_l5"],
+
+        ["sh_l3", "sh_l4"],
+        ["sh_l3", "sh_l5"],
+        ["sh_l4", "sh_l5"],
+        //hinge
+        {"beamSpring":121000,"beamDamp":25},
+        ["sh_b5", "sh_l1"],
+        ["sh_b5", "sh_l2"],
+        ["sh_b5", "sh_l3"],
+        ["sh_b5", "sh_l4"],
+        ["sh_b5", "sh_l5"],
+
+        //stabilize the shifter
+        {"beamSpring":0,"beamDamp":175},
+        ["sh_b1", "sh_l1"],
+        ["sh_b2", "sh_l1"],
+        ["sh_b3", "sh_l1"],
+        ["sh_b4", "sh_l1"],
+        {"breakGroup":""},
+        //attach to body
+        {"beamSpring":300000,"beamDamp":70},
+        {"beamDeform":1000,"beamStrength":"FLT_MAX"},
+        ["sh_b1", "f7r"],
+        ["sh_b2", "f7r"],
+        ["sh_b3", "f7r"],
+        ["sh_b4", "f7r"],
+        ["sh_b5", "f7r"],
+
+        ["sh_b1", "f7l"],
+        ["sh_b2", "f7l"],
+        ["sh_b3", "f7l"],
+        ["sh_b4", "f7l"],
+        ["sh_b5", "f7l"],
+
+        ["sh_b1", "f2r"],
+        ["sh_b2", "f2r"],
+        ["sh_b3", "f2r"],
+        ["sh_b4", "f2r"],
+        ["sh_b5", "f2r"],
+
+        ["sh_b1", "f2l"],
+        ["sh_b2", "f2l"],
+        ["sh_b3", "f2l"],
+        ["sh_b4", "f2l"],
+        ["sh_b5", "f2l"],
+
+        ["sh_b1", "f1r"],
+        ["sh_b2", "f1r"],
+        ["sh_b3", "f1r"],
+        ["sh_b4", "f1r"],
+        ["sh_b5", "f1r"],
+
+        ["sh_b1", "f1l"],
+        ["sh_b2", "f1l"],
+        ["sh_b3", "f1l"],
+        ["sh_b4", "f1l"],
+        ["sh_b5", "f1l"],
+        {"beamSpring":200000,"beamDamp":20},
+        ["sh_b1", "dsh"],
+        ["sh_b2", "dsh"],
+        ["sh_b3", "dsh"],
+        ["sh_b4", "dsh"],
+        ["sh_b5", "dsh"],
+        //support beams
+        {"beamType":"|SUPPORT","beamPrecompression":0.83,"beamLongBound":2},
+        {"beamSpring":201000,"beamDamp":50},
+        {"beamDeform":16000,"beamStrength":"FLT_MAX"},
+        ["sh_l3", "sh_b3"],
+        ["sh_l5", "sh_b1"],
+        ["sh_l4", "sh_b2"],
+        ["sh_l2", "sh_b4"],
+        {"beamPrecompression":0.82}
+        ["sh_l1", "sh_b1"],
+        ["sh_l1", "sh_b2"],
+        ["sh_l1", "sh_b3"],
+        ["sh_l1", "sh_b4"],
+        {"beamPrecompression":1,"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"deformLimitExpansion":""},
+    ],
+    "torsionHydros": [
+        ["id1:","id2:","id3:","id4:"],
+        {"spring":200, "damp":1, "deform":"FLT_MAX", "strength":1000},
+        ["sh_b3","sh_b1","sh_b2","sh_l1",  {"inputSource":"hPatternAxisY","factor":-0.25}],
+        ["sh_b2","sh_b1","sh_b3","sh_l1",  {"inputSource":"hPatternAxisX","factor":-0.30}],
+        ["sh_b2","sh_b4","sh_b3","sh_l1",  {"inputSource":"hPatternAxisY","factor":0.25}],
+        ["sh_b3","sh_b4","sh_b2","sh_l1",  {"inputSource":"hPatternAxisX","factor":0.30}],
+    ],
+    "torsionbars": [
+        ["id1:", "id2:", "id3:", "id4:"],
+        {"spring":100, "damp":0.2, "deform":30000, "strength":1000},
+        ["sh_b2", "sh_b5", "sh_l1", "sh_l3"],
+        ["sh_b4", "sh_b5", "sh_l1", "sh_l5"],
+        ["sh_b3", "sh_b5", "sh_l1", "sh_l4"],
+        ["sh_b1", "sh_b5", "sh_l1", "sh_l2"],
+
+    ],
+},
+"ae86_shifter_race_sq": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Race Sequential Shifter",
+        "value":60,
+    },
+    "slotType" : "ae86_seq_shifter",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Seq_Corolla_Base", ["coupe_floor","ae86_stand"]],
+
+    ],
+    "controller": [
+        ["fileName"],
+        ["propAnimation/sequentialLever", {"name":"sequentialLever"}],
+    ]
+    "sequentialLever": {
+        "shiftSoundNode:":["st_1r"],
+        "shiftSoundEventSequentialGearUP": "event:>Vehicle>Interior>Gearshift>sequential_01_in",
+        "shiftSoundEventSequentialGearDown": "event:>Vehicle>Interior>Gearshift>sequential_01_out",
+        "shiftSoundVolumeSequentialGearUp": 1,
+        "shiftSoundVolumeSequentialGearDown": 1,
+    }
+    "props": [
+        ["func",       "mesh",               "idRef:", "idX:", "idY:",  "baseRotation",            "rotation",               "translation",          "min", "max", "offset", "multiplier"],
+        ["sequentialLeverY",  "Seq_Corolla_Lever",     "st_1r","st_1l","st_2r",   {"x":90, "y":180, "z":0}, {"x":-10, "y":0, "z":0}, {"x":0, "y":0.0, "z":0}, -1, 1, 0, 1, {"baseTranslation":{"x":0.060453, "y":0.139778, "z":-0.004916}}],
+    ],
+     "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         {"collision":true},
+         {"selfCollision":true},
+         {"group":"ae86_stand"},
+         {"nodeWeight":0.6},
+         ["st_1r", -0.060456, -0.351157, 0.549302],
+         ["st_1l", 0.060456, -0.351157, 0.549302],
+
+         ["st_2r", -0.060456, -0.153717, 0.549302],
+         {"group":""},
+    ],
+     "beams":[
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //stand main shape
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"beamSpring":282000,"beamDamp":50},
+        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        ["st_1r", "st_2r"],
+        ["st_1l", "st_1r"],
+        ["st_1l", "st_2r"],
+        //stand to floor
+        {"beamSpring":282000,"beamDamp":50},
+        {"beamDeform":2000,"beamStrength":40000,"deformLimit":1.5},
+        ["st_1l", "f2r"],
+        ["st_1r", "f2r"],
+        ["st_2r", "f2r"],
+        ["st_1l", "f2l"],
+        ["st_1r", "f2l"],
+        ["st_2r", "f2l"],
+
+        ["st_1l", "f1r"],
+        ["st_1r", "f1r"],
+        ["st_2r", "f1r"],
+        ["st_1l", "f1l"],
+        ["st_1r", "f1l"],
+        ["st_2r", "f1l"],
+
+        ["st_1l", "f5r"],
+        ["st_1r", "f5r"],
+        ["st_1l", "f5l"],
+        ["st_1r", "f5l"],
+
+
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"deformLimitExpansion":""},
+    ],
+},
+"ae86_shifter_race_M": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Race Manual Shifter",
+        "value":280,
+    },
+    "slotType" : "ae86_shifter_race",
+    "controller": [
+        ["fileName"],
+        ["propAnimation/hPattern", {"name":"hPattern"}],
+
+    ]
+    "hPattern": {
+        "gearCoordinates": [
+            ["gearIndex",   "x",      "y"]
+            [-1,            -1,       0.65]
+            [0,             0.0,    -0.25]
+            [1,             -0.65,   0.65]
+            [2,             -0.65,   -0.90]
+            [3,             0.0,    0.65]
+            [4,             0.0,    -0.90]
+            [5,             0.65,        0.65]
+            [6,             0.65,        -0.90]
+        ]
+        "shiftSoundNode:":["sh_b5"]
+        "shiftSoundEventHPatternGearIn":  "event:>Vehicle>Interior>Gearshift>manual_modern_01_in",
+        "shiftSoundEventHPatternGearOut": "event:>Vehicle>Interior>Gearshift>manual_modern_01_out",
+        "shiftSoundVolumeHPatternGearIn": 1,
+        "shiftSoundVolumeHPatternGearOut": 1,
+    },
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Shifter_Corolla2", ["corolla_body","ae86_shifterbase_M"]],
+         ["Shifter_Corolla", ["ae86_shifter_boot_M","corolla_body","ae86_shifterbase_M"]],
+         ["lollo_trd", ["ae86_shifter_M"]],
+
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         {"collision":true},
+         {"selfCollision":false},
+
+         //--SHIFTER---  has to be jbeamed to allow for realistic movement
+         {"group":"ae86_shifterbase_M"},
+         {"nodeWeight":0.45}
+         ["sh_b1", 0.071482, -0.314435, 0.489495],
+         ["sh_b2", -0.060448, -0.314435, 0.489495],
+         ["sh_b3", 0.071497, -0.167156, 0.489413],
+         ["sh_b4", -0.060448, -0.167179, 0.489413],
+
+         ["sh_b5", 0.00526, -0.243421, 0.45269],
+         {"selfCollision":true},
+         {"group":"ae86_shifter_boot_M"},
+         {"nodeWeight":0.5}
+         ["sh_l1", 0.00526, -0.243421, 0.707563],
+         {"selfCollision":false},
+         {"nodeWeight":0.30}
+         {"group":["ae86_shifter_M"]},
+         ["sh_l2", 0.050188, -0.284091, 0.578571],
+         ["sh_l3", -0.03915, -0.283951, 0.578583],
+         ["sh_l4", 0.050143, -0.198089, 0.578582],
+         ["sh_l5", -0.038756, -0.198428, 0.578578],
+         {"nodeWeight":0.45}
+         {"group":""},
+         {"selfCollision":true},
+         {"group":""},
+         {"nodeWeight":0.30}
+
+
+
+         {"group":""},
+    ],
+     "beams":[
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //main shape
+        {"beamSpring":401000,"beamDamp":55},
+        {"beamDeform":259000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":1.1},
+        ["sh_b1", "sh_b2"],
+        ["sh_b1", "sh_b3"],
+        ["sh_b1", "sh_b4"],
+        ["sh_b2", "sh_b3"],
+        ["sh_b2", "sh_b4"],
+        ["sh_b3", "sh_b4"],
+
+        ["sh_b1", "sh_b5"],
+        ["sh_b2", "sh_b5"],
+        ["sh_b3", "sh_b5"],
+        ["sh_b4", "sh_b5"],
+        //lever
+        {"beamSpring":121000,"beamDamp":35},
+        ["sh_l1", "sh_l2"],
+        ["sh_l1", "sh_l3"],
+        ["sh_l1", "sh_l4"],
+        ["sh_l1", "sh_l5"],
+
+        ["sh_l2", "sh_l3"],
+        ["sh_l2", "sh_l4"],
+        ["sh_l2", "sh_l5"],
+
+        ["sh_l3", "sh_l4"],
+        ["sh_l3", "sh_l5"],
+        ["sh_l4", "sh_l5"],
+        //hinge
+        {"beamSpring":121000,"beamDamp":25},
+        ["sh_b5", "sh_l1"],
+        ["sh_b5", "sh_l2"],
+        ["sh_b5", "sh_l3"],
+        ["sh_b5", "sh_l4"],
+        ["sh_b5", "sh_l5"],
+
+        //stabilize the shifter
+        {"beamSpring":0,"beamDamp":175},
+        ["sh_b1", "sh_l1"],
+        ["sh_b2", "sh_l1"],
+        ["sh_b3", "sh_l1"],
+        ["sh_b4", "sh_l1"],
+        {"breakGroup":""},
+        //attach to body
+        {"beamSpring":300000,"beamDamp":70},
+        {"beamDeform":1000,"beamStrength":"FLT_MAX"},
+        ["sh_b1", "f7r"],
+        ["sh_b2", "f7r"],
+        ["sh_b3", "f7r"],
+        ["sh_b4", "f7r"],
+        ["sh_b5", "f7r"],
+
+        ["sh_b1", "f7l"],
+        ["sh_b2", "f7l"],
+        ["sh_b3", "f7l"],
+        ["sh_b4", "f7l"],
+        ["sh_b5", "f7l"],
+
+        ["sh_b1", "f2r"],
+        ["sh_b2", "f2r"],
+        ["sh_b3", "f2r"],
+        ["sh_b4", "f2r"],
+        ["sh_b5", "f2r"],
+
+        ["sh_b1", "f2l"],
+        ["sh_b2", "f2l"],
+        ["sh_b3", "f2l"],
+        ["sh_b4", "f2l"],
+        ["sh_b5", "f2l"],
+
+        ["sh_b1", "f1r"],
+        ["sh_b2", "f1r"],
+        ["sh_b3", "f1r"],
+        ["sh_b4", "f1r"],
+        ["sh_b5", "f1r"],
+
+        ["sh_b1", "f1l"],
+        ["sh_b2", "f1l"],
+        ["sh_b3", "f1l"],
+        ["sh_b4", "f1l"],
+        ["sh_b5", "f1l"],
+        {"beamSpring":200000,"beamDamp":20},
+        ["sh_b1", "dsh"],
+        ["sh_b2", "dsh"],
+        ["sh_b3", "dsh"],
+        ["sh_b4", "dsh"],
+        ["sh_b5", "dsh"],
+        //support beams
+        {"beamType":"|SUPPORT","beamPrecompression":0.83,"beamLongBound":2},
+        {"beamSpring":201000,"beamDamp":50},
+        {"beamDeform":16000,"beamStrength":"FLT_MAX"},
+        ["sh_l3", "sh_b3"],
+        ["sh_l5", "sh_b1"],
+        ["sh_l4", "sh_b2"],
+        ["sh_l2", "sh_b4"],
+        {"beamPrecompression":0.82}
+        ["sh_l1", "sh_b1"],
+        ["sh_l1", "sh_b2"],
+        ["sh_l1", "sh_b3"],
+        ["sh_l1", "sh_b4"],
+        {"beamPrecompression":1,"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"deformLimitExpansion":""},
+    ],
+    "torsionHydros": [
+        ["id1:","id2:","id3:","id4:"],
+        {"spring":200, "damp":1, "deform":"FLT_MAX", "strength":1000},
+        ["sh_b3","sh_b1","sh_b2","sh_l1",  {"inputSource":"hPatternAxisY","factor":-0.25}],
+        ["sh_b2","sh_b1","sh_b3","sh_l1",  {"inputSource":"hPatternAxisX","factor":-0.30}],
+        ["sh_b2","sh_b4","sh_b3","sh_l1",  {"inputSource":"hPatternAxisY","factor":0.25}],
+        ["sh_b3","sh_b4","sh_b2","sh_l1",  {"inputSource":"hPatternAxisX","factor":0.30}],
+    ],
+    "torsionbars": [
+        ["id1:", "id2:", "id3:", "id4:"],
+        {"spring":100, "damp":0.2, "deform":30000, "strength":1000},
+        ["sh_b2", "sh_b5", "sh_l1", "sh_l3"],
+        ["sh_b4", "sh_b5", "sh_l1", "sh_l5"],
+        ["sh_b3", "sh_b5", "sh_l1", "sh_l4"],
+        ["sh_b1", "sh_b5", "sh_l1", "sh_l2"],
+    ],
+},
+}

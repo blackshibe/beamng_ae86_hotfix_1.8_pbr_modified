@@ -1,0 +1,81 @@
+{
+"stripe": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Kouki Trueno Stripe",
+        "value":180,
+    }
+    "slotType" : "redstripe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Redstripe_Corolla", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+    ],
+	}
+"stripe2": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Black Limited Stripe",
+        "value":180,
+    }
+    "slotType" : "redstripe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Redstripe_Corolla_blacklimited", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		   ],
+	}
+"stripe_early": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Zenki Levin/Trueno Stripe",
+        "value":180,
+    }
+    "slotType" : "redstripe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Redstripe_Corolla_early", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],
+	}
+"stripe_white": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Kouki Levin Stripe",
+        "value":180,
+    }
+    "slotType" : "redstripe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Redstripe_Corolla_whiteline", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],
+	}
+"stripe_black": {
+    "information":{
+        "authors":"schumacher",
+        "name":"SR5 Stripe",
+        "value":180,
+    }
+    "slotType" : "redstripe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Redstripe_Corolla_sr5", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+				   ],
+	}
+"stripe_Paint": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Paintable Stripe",
+        "value":180,
+    }
+    "slotType" : "redstripe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Redstripe_Corolla_Paintable", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		
+],	
+}
+}

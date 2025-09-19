@@ -1,0 +1,28 @@
+{
+"clocki": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Clock",
+        "value":180,
+    }
+    "slotType" : "clock",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Clock", ["coupe_dash"]],
+    ],
+	}
+"clocki_bl": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Black Limited Clock",
+        "value":180,
+    }
+    "slotType" : "clock",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Clock_bl", ["coupe_dash"]],
+],	
+}
+}

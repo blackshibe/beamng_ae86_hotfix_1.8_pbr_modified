@@ -1,0 +1,25 @@
+{
+      "name" : "jap_diplomat_numberplate_bh",
+        "version" : 1,
+        "data" : {
+            "size" : {"x" : 512, "y": 256},
+            "text" : { "x" : 0.65, "y" : 0.5, "scale" : 1.35, "color" : "rgb(255, 255, 255)", "limit" : 6},
+            "diffuse" : {
+                "spriteImg" : "vehicles\Toyota_Ae86\licenseplates\jap_diplomat_numberplate_bhorton\jap_diplomat_platefont_bh.png",
+                "backgroundImg" : "vehicles\Toyota_Ae86\licenseplates\jap_diplomat_numberplate_bhorton\jap_diplomat_numberplate_bh.png",
+                "fillStyle" : "black"
+            },
+
+            "bump" : {
+                "spriteImg" : "vehicles\Toyota_Ae86\licenseplates\jap_diplomat_numberplate_bhorton\jap_diplomat_platefont_n.png",
+                "backgroundImg" : "vehicles\common\licenseplates\default\licenseplate-default_n.png",
+                "fillStyle" : "rgb(0,0,255)"
+            },
+
+            "specular" : {
+                "spriteImg" : "vehicles\common\licenseplates\default\platefont_s.png",
+                "fillStyle" : "rgb(233,233,233)"
+            }
+        }
+  }
+  

@@ -1,0 +1,1438 @@
+{
+"coupe_trunk": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trunk",
+        "value":150,
+    }
+    "slotType" : "hatch_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trunk_Corolla", ["coupe_trunk"]],
+    ],
+    "slots": [
+        ["type", "default", "description"]
+        ["hatch_spoiler","", "Spoiler"],
+        ["hatch_spoiler_roof","", "Roof Spoiler"],
+        ["hatch_lettering_trunk","coupe_lettering_base", "Lettering"],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--TRUNK--
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"coupe_trunk"},
+         {"collision":true}
+         {"selfCollision":true},
+         {"nodeWeight":0.84},
+         ["t1rr", -0.52336, 1.08730, 1.24993],
+         ["t1", 0.00000, 1.11909, 1.27959],
+         ["t1ll", 0.52336, 1.04621, 1.24993],
+
+         ["t2rr", -0.56984, 1.56689, 1.03524],
+         {"selfCollision":false},
+         ["t2r", -0.25417, 1.56298, 1.11703],
+         ["t2l", 0.25417, 1.56298, 1.11703],
+         {"selfCollision":true},
+         ["t2ll", 0.56984, 1.56689, 1.03524],
+
+         ["t3rr", -0.63304, 2.02500, 0.91032],
+         {"selfCollision":false},
+         ["t3r", -0.36000, 2.07225, 0.91091],
+         ["t3", 0.00000, 2.08225, 0.91140],
+         ["t3l", 0.33400, 2.08208, 0.90140],
+         {"selfCollision":true},
+         ["t3ll", 0.60696, 2.03972, 0.90081],
+
+         ["t4rr", -0.63877, 2.07595, 0.81125],
+         ["t4r", -0.31944, 2.10354, 0.81125],
+         ["t4", 0.00000, 2.11846, 0.81110],
+         ["t4l", 0.31944, 2.10669, 0.81110],
+         ["t4ll", 0.61269, 2.08036, 0.81110],
+
+         //rigidifier
+         {"collision":false}
+         {"selfCollision":false},
+         ["t5", 0.00000, 1.54056, 0.91990],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--TRUNK--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":697928.86,"beamDamp":38.43},
+          {"beamDeform":32550,"beamStrength":"FLT_MAX"},
+          {"deformationTriggerRatio":0.03},
+          //trunk main shape
+          ["t1rr","t1"],
+          ["t1ll","t1"],
+          ["t2rr","t2r"],
+          ["t2r","t2l"],
+          ["t2ll","t2l"],
+          ["t3rr","t3r"],
+          ["t3l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t3"],
+          ["t3","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4ll","t4l"],
+          {"deformGroup":""},
+
+          ["t4r","t4"],
+          ["t4l","t4"],
+
+          ["t1rr","t2rr"],
+          ["t1ll","t2ll"],
+
+          ["t1","t2r"],
+          ["t1","t2l"],
+
+          ["t2rr","t3rr"],
+          ["t2ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2r","t3r"],
+          ["t2l","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3rr","t4rr"],
+          ["t3r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4l"],
+          ["t3ll","t4ll"],
+          {"deformGroup":"chmsl_break"},
+          ["t3","t4"],
+          ["t2r","t3"],
+          ["t2l","t3"],
+          {"deformGroup":""},
+
+          //surficial crossing
+          {"beamDeform":13500,"beamStrength":"FLT_MAX"},
+          ["t1rr","t2r"],
+          ["t1ll","t2l"],
+          ["t1","t2rr"],
+          ["t1","t2ll"],
+          ["t2r","t3rr"],
+          ["t2l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2rr","t3r"],
+          ["t2ll","t3l"],
+          ["t3","t4l"],
+          ["t3","t4r"],
+          ["t4","t3l"],
+          ["t4","t3r"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3r","t4rr"],
+          ["t3rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4ll"],
+          ["t3ll","t4l"],
+          {"deformGroup":""},
+
+          //rigids
+          {"beamDeform":4800,"beamStrength":"FLT_MAX"},
+          ["t1rr","t1ll"],
+          ["t2rr","t2l"],
+          ["t2r","t2ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3rr","t3"],
+          ["t3r","t3l"],
+          ["t3","t3ll"],
+          {"deformGroup":""},
+
+          ["t1rr","t3rr"],
+          ["t1ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1","t3r"],
+          ["t1","t3"],
+          ["t1","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t2rr","t4rr"],
+          ["t2r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t2l","t4l"],
+          ["t2ll","t4ll"],
+          {"deformGroup":""},
+
+          ["t2r","t4"],
+          ["t2l","t4"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1rr","t3"],
+          ["t1ll","t3"],
+          ["t1rr","t3r"],
+          ["t1ll","t3l"],
+          {"deformGroup":""},
+
+          //rigidifier
+          {"beamDeform":4050,"beamStrength":"FLT_MAX"},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          ["t1rr","t5"],
+          ["t1","t5"],
+          ["t1ll","t5"],
+
+          ["t2rr","t5"],
+          ["t2r","t5"],
+          ["t2l","t5"],
+          ["t2ll","t5"],
+
+          ["t3rr","t5"],
+          ["t3ll","t5"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t5"],
+          ["t3","t5"],
+          ["t3l","t5"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t5"],
+          ["t4r","t5"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4l","t5"],
+          ["t4ll","t5"],
+          {"deformGroup":""},
+
+          ["t4","t5"],
+
+          //trunk hinge
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          {"beamDeform":15000,"beamStrength":35000},
+          {"breakGroup":"trunkhinge_R"},
+          {"deformGroup":"trunklight_R_break"},
+          //r
+          ["t1rr","rf4r"],
+          ["t1","rf4l"],
+          ["t2ll","rf4l"],
+          ["t2r","rf4r"],
+
+          {"deformGroup":"trunklight_L_break"},
+          {"breakGroup":"trunkhinge_L"},
+          //l
+          ["t1ll","rf4l"],
+          ["t1","rf4r"],
+          ["t2rr","rf4r"],
+          ["t2l","rf4l"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+
+          //trunk latch
+          {"beamDeform":3600,"beamStrength":7500},
+          {"breakGroup":"trunklatch"},
+          ["t4rr","r7"],
+          ["t4r","r7"],
+          ["t4rr","r7rr"],
+          ["t4r","r7rr"],
+          ["t4l","r7"],
+          ["t4ll","r7"],
+          ["t4l","r7ll"],
+          ["t4ll","r7ll"],
+          ["t4","r7rr"],
+          ["t4","r7ll"],
+          ["t4","r7"],
+          {"breakGroup":""},
+
+          //pop open
+          {"breakGroupType":1},
+          {"beamSpring":345.87,"beamDamp":38.43},
+          {"beamDeform":4350,"beamStrength":10000},
+          {"beamPrecompression":3},
+          {"breakGroup":"trunklatch"},
+          ["t3r","r7rr"],
+          ["t3l","r7ll"],
+          {"breakGroup":""},
+          {"beamPrecompression":1},
+          {"breakGroupType":0},
+
+          //damping
+          {"beamDeform":27600,"beamStrength":225000},
+          {"beamSpring":0,"beamDamp":23.06},
+          {"breakGroup":"trunkhinge_R"},
+          ["t3rr","r4rr"],
+          {"breakGroup":"trunkhinge_L"},
+          ["t3ll","r4ll"],
+          {"breakGroup":""},
+
+          //trunk support beams
+          {"beamType":"|SUPPORT", "beamLongBound":6},
+          {"beamSpring":402017.17,"beamDamp":38.43},
+          {"beamDeform":22500,"beamStrength":1250000},
+          ["t1rr","r5rr"],
+          ["t1ll","r5ll"],
+          ["t1","r5"],
+
+          //["t2rr","r6rr"],
+          ["t2r","r6"],
+          ["t2l","r6"],
+          //["t2ll","r6ll"],
+
+          ["t3rr","r7rr"],
+          ["t3r","r7rr"],
+          ["t3","r7"],
+          ["t3l","r7ll"],
+          ["t3ll","r7ll"],
+
+          //width
+          ["t1rr","q4r"],
+          ["t1ll","q4l"],
+          ["t2r","q5r"],
+          ["t2l","q5l"],
+          ["t3r","q6r"],
+          ["t3l","q6l"],
+          ["t4r","q13r"],
+          ["t4l","q13l"],
+
+          //weak
+          {"beamDeform":9000,"beamStrength":1250000},
+          ["t4rr","r6rr"],
+          ["t4ll","r6ll"],
+          ["t4","r6"],
+          ["t4r","r6"],
+          ["t4l","r6"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //trunk
+            {"groundModel":"metal"},
+            {"group":"coupe_trunk"},
+            {"dragCoef":10},
+            ["t1rr","t2r","t2rr"],
+            ["t1rr","t1","t2r"],
+            ["t1","t2l","t2r"],
+            ["t1","t1ll","t2l"],
+            ["t2l","t1ll","t2ll"],
+
+            ["t2rr","t2r","t3rr"],
+            ["t2r","t3r","t3rr"],
+            ["t2l","t3l","t3"],
+            ["t2r","t2l","t3"],
+            ["t2r","t3","t3r"],
+            ["t2l","t3ll","t3l"],
+            ["t2l","t2ll","t3ll"],
+
+            {"dragCoef":6},
+            ["t3rr","t3r","t4rr"],
+            ["t3r","t4r","t4rr"],
+            ["t3l","t4l","t4"],
+            ["t3r","t3l","t4"],
+            ["t3r","t4","t4r"],
+            ["t3l","t4ll","t4l"],
+            ["t3l","t3ll","t4ll"],
+            {"group":""},
+		],
+	}
+"coupe_trunk_carbon": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Carbon Fiber Trunk",
+        "value":150,
+    }
+    "slotType" : "hatch_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trunk_Corolla_c", ["coupe_trunk"]],
+    ],
+    "slots": [
+        ["type", "default", "description"]
+        ["hatch_spoiler","", "Spoiler"],
+        ["hatch_spoiler_roof","", "Roof Spoiler"],
+        ["hatch_lettering_trunk","coupe_lettering_base", "Lettering"],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--TRUNK--
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"coupe_trunk"},
+         {"collision":true}
+         {"selfCollision":true},
+         {"nodeWeight":0.48},
+         ["t1rr", -0.52336, 1.08730, 1.24993],
+         ["t1", 0.00000, 1.11909, 1.27959],
+         ["t1ll", 0.52336, 1.04621, 1.24993],
+
+         ["t2rr", -0.56984, 1.56689, 1.03524],
+         {"selfCollision":false},
+         ["t2r", -0.25417, 1.56298, 1.11703],
+         ["t2l", 0.25417, 1.56298, 1.11703],
+         {"selfCollision":true},
+         ["t2ll", 0.56984, 1.56689, 1.03524],
+
+         ["t3rr", -0.63304, 2.02500, 0.91032],
+         {"selfCollision":false},
+         ["t3r", -0.36000, 2.07225, 0.91091],
+         ["t3", 0.00000, 2.08225, 0.91140],
+         ["t3l", 0.33400, 2.08208, 0.90140],
+         {"selfCollision":true},
+         ["t3ll", 0.60696, 2.03972, 0.90081],
+
+         ["t4rr", -0.63877, 2.07595, 0.81125],
+         ["t4r", -0.31944, 2.10354, 0.81125],
+         ["t4", 0.00000, 2.11846, 0.81110],
+         ["t4l", 0.31944, 2.10669, 0.81110],
+         ["t4ll", 0.61269, 2.08036, 0.81110],
+
+         //rigidifier
+         {"collision":false}
+         {"selfCollision":false},
+         ["t5", 0.00000, 1.54056, 0.91990],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--TRUNK--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":697928.86,"beamDamp":38.43},
+          {"beamDeform":32550,"beamStrength":"FLT_MAX"},
+          {"deformationTriggerRatio":0.03},
+          //trunk main shape
+          ["t1rr","t1"],
+          ["t1ll","t1"],
+          ["t2rr","t2r"],
+          ["t2r","t2l"],
+          ["t2ll","t2l"],
+          ["t3rr","t3r"],
+          ["t3l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t3"],
+          ["t3","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4ll","t4l"],
+          {"deformGroup":""},
+
+          ["t4r","t4"],
+          ["t4l","t4"],
+
+          ["t1rr","t2rr"],
+          ["t1ll","t2ll"],
+
+          ["t1","t2r"],
+          ["t1","t2l"],
+
+          ["t2rr","t3rr"],
+          ["t2ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2r","t3r"],
+          ["t2l","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3rr","t4rr"],
+          ["t3r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4l"],
+          ["t3ll","t4ll"],
+          {"deformGroup":"chmsl_break"},
+          ["t3","t4"],
+          ["t2r","t3"],
+          ["t2l","t3"],
+          {"deformGroup":""},
+
+          //surficial crossing
+          {"beamDeform":13500,"beamStrength":"FLT_MAX"},
+          ["t1rr","t2r"],
+          ["t1ll","t2l"],
+          ["t1","t2rr"],
+          ["t1","t2ll"],
+          ["t2r","t3rr"],
+          ["t2l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2rr","t3r"],
+          ["t2ll","t3l"],
+          ["t3","t4l"],
+          ["t3","t4r"],
+          ["t4","t3l"],
+          ["t4","t3r"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3r","t4rr"],
+          ["t3rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4ll"],
+          ["t3ll","t4l"],
+          {"deformGroup":""},
+
+          //rigids
+          {"beamDeform":4800,"beamStrength":"FLT_MAX"},
+          ["t1rr","t1ll"],
+          ["t2rr","t2l"],
+          ["t2r","t2ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3rr","t3"],
+          ["t3r","t3l"],
+          ["t3","t3ll"],
+          {"deformGroup":""},
+
+          ["t1rr","t3rr"],
+          ["t1ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1","t3r"],
+          ["t1","t3"],
+          ["t1","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t2rr","t4rr"],
+          ["t2r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t2l","t4l"],
+          ["t2ll","t4ll"],
+          {"deformGroup":""},
+
+          ["t2r","t4"],
+          ["t2l","t4"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1rr","t3"],
+          ["t1ll","t3"],
+          ["t1rr","t3r"],
+          ["t1ll","t3l"],
+          {"deformGroup":""},
+
+          //rigidifier
+          {"beamDeform":4050,"beamStrength":"FLT_MAX"},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          ["t1rr","t5"],
+          ["t1","t5"],
+          ["t1ll","t5"],
+
+          ["t2rr","t5"],
+          ["t2r","t5"],
+          ["t2l","t5"],
+          ["t2ll","t5"],
+
+          ["t3rr","t5"],
+          ["t3ll","t5"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t5"],
+          ["t3","t5"],
+          ["t3l","t5"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t5"],
+          ["t4r","t5"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4l","t5"],
+          ["t4ll","t5"],
+          {"deformGroup":""},
+
+          ["t4","t5"],
+
+          //trunk hinge
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          {"beamDeform":15000,"beamStrength":35000},
+          {"breakGroup":"trunkhinge_R"},
+          {"deformGroup":"trunklight_R_break"},
+          //r
+          ["t1rr","rf4r"],
+          ["t1","rf4l"],
+          ["t2ll","rf4l"],
+          ["t2r","rf4r"],
+
+          {"deformGroup":"trunklight_L_break"},
+          {"breakGroup":"trunkhinge_L"},
+          //l
+          ["t1ll","rf4l"],
+          ["t1","rf4r"],
+          ["t2rr","rf4r"],
+          ["t2l","rf4l"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+
+          //trunk latch
+          {"beamDeform":3600,"beamStrength":7500},
+          {"breakGroup":"trunklatch"},
+          ["t4rr","r7"],
+          ["t4r","r7"],
+          ["t4rr","r7rr"],
+          ["t4r","r7rr"],
+          ["t4l","r7"],
+          ["t4ll","r7"],
+          ["t4l","r7ll"],
+          ["t4ll","r7ll"],
+          ["t4","r7rr"],
+          ["t4","r7ll"],
+          ["t4","r7"],
+          {"breakGroup":""},
+
+          //pop open
+          {"breakGroupType":1},
+          {"beamSpring":345.87,"beamDamp":38.43},
+          {"beamDeform":4350,"beamStrength":10000},
+          {"beamPrecompression":3},
+          {"breakGroup":"trunklatch"},
+          ["t3r","r7rr"],
+          ["t3l","r7ll"],
+          {"breakGroup":""},
+          {"beamPrecompression":1},
+          {"breakGroupType":0},
+
+          //damping
+          {"beamDeform":27600,"beamStrength":225000},
+          {"beamSpring":0,"beamDamp":23.06},
+          {"breakGroup":"trunkhinge_R"},
+          ["t3rr","r4rr"],
+          {"breakGroup":"trunkhinge_L"},
+          ["t3ll","r4ll"],
+          {"breakGroup":""},
+
+          //trunk support beams
+          {"beamType":"|SUPPORT", "beamLongBound":6},
+          {"beamSpring":402017.17,"beamDamp":38.43},
+          {"beamDeform":22500,"beamStrength":1250000},
+          ["t1rr","r5rr"],
+          ["t1ll","r5ll"],
+          ["t1","r5"],
+
+          //["t2rr","r6rr"],
+          ["t2r","r6"],
+          ["t2l","r6"],
+          //["t2ll","r6ll"],
+
+          ["t3rr","r7rr"],
+          ["t3r","r7rr"],
+          ["t3","r7"],
+          ["t3l","r7ll"],
+          ["t3ll","r7ll"],
+
+          //width
+          ["t1rr","q4r"],
+          ["t1ll","q4l"],
+          ["t2r","q5r"],
+          ["t2l","q5l"],
+          ["t3r","q6r"],
+          ["t3l","q6l"],
+          ["t4r","q13r"],
+          ["t4l","q13l"],
+
+          //weak
+          {"beamDeform":9000,"beamStrength":1250000},
+          ["t4rr","r6rr"],
+          ["t4ll","r6ll"],
+          ["t4","r6"],
+          ["t4r","r6"],
+          ["t4l","r6"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //trunk
+            {"groundModel":"metal"},
+            {"group":"coupe_trunk"},
+            {"dragCoef":10},
+            ["t1rr","t2r","t2rr"],
+            ["t1rr","t1","t2r"],
+            ["t1","t2l","t2r"],
+            ["t1","t1ll","t2l"],
+            ["t2l","t1ll","t2ll"],
+
+            ["t2rr","t2r","t3rr"],
+            ["t2r","t3r","t3rr"],
+            ["t2l","t3l","t3"],
+            ["t2r","t2l","t3"],
+            ["t2r","t3","t3r"],
+            ["t2l","t3ll","t3l"],
+            ["t2l","t2ll","t3ll"],
+
+            {"dragCoef":6},
+            ["t3rr","t3r","t4rr"],
+            ["t3r","t4r","t4rr"],
+            ["t3l","t4l","t4"],
+            ["t3r","t3l","t4"],
+            ["t3r","t4","t4r"],
+            ["t3l","t4ll","t4l"],
+            ["t3l","t3ll","t4ll"],
+            {"group":""},
+		],
+	}
+			
+	    "coupe_trunk_bigwing": {
+        "information":{
+        "authors":"BeamNG",
+        "name":"Trunk with Big Wing",
+        "value":150,
+    }
+    "slotType" : "hatch_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trunk2_Corolla", ["coupe_trunk"]],
+    ],
+    "slots": [
+        ["type", "default", "description"]
+        ["hatch_spoiler","", "Spoiler"],
+        ["hatch_spoiler_roof","", "Roof Spoiler"],
+        ["coupe_lettering_trunk","coupe_lettering_base", "Lettering"],
+    
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--TRUNK--
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"coupe_trunk"},
+         {"collision":true}
+         {"selfCollision":true},
+         {"nodeWeight":0.84},
+         ["t1rr", -0.52336, 1.08730, 1.24993],
+         ["t1", 0.00000, 1.11909, 1.27959],
+         ["t1ll", 0.52336, 1.04621, 1.24993],
+
+         ["t2rr", -0.56984, 1.56689, 1.03524],
+         {"selfCollision":false},
+         ["t2r", -0.25417, 1.56298, 1.11703],
+         ["t2l", 0.25417, 1.56298, 1.11703],
+         {"selfCollision":true},
+         ["t2ll", 0.56984, 1.56689, 1.03524],
+
+         ["t3rr", -0.63304, 2.02500, 0.91032],
+         {"selfCollision":false},
+         ["t3r", -0.36000, 2.07225, 0.91091],
+         ["t3", 0.00000, 2.08225, 0.91140],
+         ["t3l", 0.33400, 2.08208, 0.90140],
+         {"selfCollision":true},
+         ["t3ll", 0.60696, 2.03972, 0.90081],
+
+         ["t4rr", -0.63877, 2.07595, 0.81125],
+         ["t4r", -0.31944, 2.10354, 0.81125],
+         ["t4", 0.00000, 2.11846, 0.81110],
+         ["t4l", 0.31944, 2.10669, 0.81110],
+         ["t4ll", 0.61269, 2.08036, 0.81110],
+		 
+		             ["t0", -0.60000, 2.12306, 0.98983],
+            ["t2", -0.36000, 2.14634, 0.99042],
+            ["t6", 0.00000, 2.15634, 1.00042],
+            ["t7", 0.36000, 2.14634, 0.99042],
+            ["t8", 0.60000, 2.12306, 0.98983],
+
+         //rigidifier
+         {"collision":false}
+         {"selfCollision":false},
+         ["t5", 0.00000, 1.54056, 0.91990],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--TRUNK--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":697928.86,"beamDamp":38.43},
+          {"beamDeform":32550,"beamStrength":"FLT_MAX"},
+          {"deformationTriggerRatio":0.03},
+          //trunk main shape
+		  
+		  
+		              ["t2", "t0"],
+            ["t3rr", "t0"],
+            ["t2", "t3r"],
+            ["t3r", "t0"],
+            ["t2", "t3rr"],
+            ["t2", "t2r"],
+            ["t0", "t2rr"],
+            ["t2", "t2rr"],
+            ["t0", "t2r"],
+            ["t6", "t3"],
+            ["t3", "t2"],
+            ["t6", "t3r"],
+            ["t6", "t2r"],
+            ["t6", "t7"],
+            ["t3l", "t7"],
+            ["t3l", "t6"],
+            ["t7", "t3"],
+            ["t7", "t2l"],
+            ["t6", "t2l"],
+            ["t3l", "t8"],
+            ["t3ll", "t8"],
+            ["t8", "t7"],
+            ["t7", "t3ll"],
+            ["t7", "t2ll"],
+            ["t8", "t2ll"],
+            ["t8", "t2l"],
+		  
+		  
+		  
+		  
+          ["t1rr","t1"],
+          ["t1ll","t1"],
+          ["t2rr","t2r"],
+          ["t2r","t2l"],
+          ["t2ll","t2l"],
+          ["t3rr","t3r"],
+          ["t3l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t3"],
+          ["t3","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4ll","t4l"],
+          {"deformGroup":""},
+
+          ["t4r","t4"],
+          ["t4l","t4"],
+
+          ["t1rr","t2rr"],
+          ["t1ll","t2ll"],
+
+          ["t1","t2r"],
+          ["t1","t2l"],
+
+          ["t2rr","t3rr"],
+          ["t2ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2r","t3r"],
+          ["t2l","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3rr","t4rr"],
+          ["t3r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4l"],
+          ["t3ll","t4ll"],
+          {"deformGroup":"chmsl_break"},
+          ["t3","t4"],
+          ["t2r","t3"],
+          ["t2l","t3"],
+          {"deformGroup":""},
+
+          //surficial crossing
+          {"beamDeform":13500,"beamStrength":"FLT_MAX"},
+          ["t1rr","t2r"],
+          ["t1ll","t2l"],
+          ["t1","t2rr"],
+          ["t1","t2ll"],
+          ["t2r","t3rr"],
+          ["t2l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2rr","t3r"],
+          ["t2ll","t3l"],
+          ["t3","t4l"],
+          ["t3","t4r"],
+          ["t4","t3l"],
+          ["t4","t3r"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3r","t4rr"],
+          ["t3rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4ll"],
+          ["t3ll","t4l"],
+          {"deformGroup":""},
+
+          //rigids
+          {"beamDeform":4800,"beamStrength":"FLT_MAX"},
+          ["t1rr","t1ll"],
+          ["t2rr","t2l"],
+          ["t2r","t2ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3rr","t3"],
+          ["t3r","t3l"],
+          ["t3","t3ll"],
+          {"deformGroup":""},
+
+          ["t1rr","t3rr"],
+          ["t1ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1","t3r"],
+          ["t1","t3"],
+          ["t1","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t2rr","t4rr"],
+          ["t2r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t2l","t4l"],
+          ["t2ll","t4ll"],
+          {"deformGroup":""},
+
+          ["t2r","t4"],
+          ["t2l","t4"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1rr","t3"],
+          ["t1ll","t3"],
+          ["t1rr","t3r"],
+          ["t1ll","t3l"],
+          {"deformGroup":""},
+
+          //rigidifier
+          {"beamDeform":4050,"beamStrength":"FLT_MAX"},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          ["t1rr","t5"],
+          ["t1","t5"],
+          ["t1ll","t5"],
+
+          ["t2rr","t5"],
+          ["t2r","t5"],
+          ["t2l","t5"],
+          ["t2ll","t5"],
+
+          ["t3rr","t5"],
+          ["t3ll","t5"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t5"],
+          ["t3","t5"],
+          ["t3l","t5"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t5"],
+          ["t4r","t5"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4l","t5"],
+          ["t4ll","t5"],
+          {"deformGroup":""},
+
+          ["t4","t5"],
+
+          //trunk hinge
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          {"beamDeform":15000,"beamStrength":35000},
+          {"breakGroup":"trunkhinge_R"},
+          {"deformGroup":"trunklight_R_break"},
+          //r
+          ["t1rr","rf4r"],
+          ["t1","rf4l"],
+          ["t2ll","rf4l"],
+          ["t2r","rf4r"],
+
+          {"deformGroup":"trunklight_L_break"},
+          {"breakGroup":"trunkhinge_L"},
+          //l
+          ["t1ll","rf4l"],
+          ["t1","rf4r"],
+          ["t2rr","rf4r"],
+          ["t2l","rf4l"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+
+          //trunk latch
+          {"beamDeform":3600,"beamStrength":7500},
+          {"breakGroup":"trunklatch"},
+          ["t4rr","r7"],
+          ["t4r","r7"],
+          ["t4rr","r7rr"],
+          ["t4r","r7rr"],
+          ["t4l","r7"],
+          ["t4ll","r7"],
+          ["t4l","r7ll"],
+          ["t4ll","r7ll"],
+          ["t4","r7rr"],
+          ["t4","r7ll"],
+          ["t4","r7"],
+          {"breakGroup":""},
+
+          //pop open
+          {"breakGroupType":1},
+          {"beamSpring":345.87,"beamDamp":38.43},
+          {"beamDeform":4350,"beamStrength":10000},
+          {"beamPrecompression":3},
+          {"breakGroup":"trunklatch"},
+          ["t3r","r7rr"],
+          ["t3l","r7ll"],
+          {"breakGroup":""},
+          {"beamPrecompression":1},
+          {"breakGroupType":0},
+
+          //damping
+          {"beamDeform":27600,"beamStrength":225000},
+          {"beamSpring":0,"beamDamp":23.06},
+          {"breakGroup":"trunkhinge_R"},
+          ["t3rr","r4rr"],
+          {"breakGroup":"trunkhinge_L"},
+          ["t3ll","r4ll"],
+          {"breakGroup":""},
+
+          //trunk support beams
+          {"beamType":"|SUPPORT", "beamLongBound":6},
+          {"beamSpring":402017.17,"beamDamp":38.43},
+          {"beamDeform":22500,"beamStrength":1250000},
+          ["t1rr","r5rr"],
+          ["t1ll","r5ll"],
+          ["t1","r5"],
+
+          //["t2rr","r6rr"],
+          ["t2r","r6"],
+          ["t2l","r6"],
+          //["t2ll","r6ll"],
+
+          ["t3rr","r7rr"],
+          ["t3r","r7rr"],
+          ["t3","r7"],
+          ["t3l","r7ll"],
+          ["t3ll","r7ll"],
+
+          //width
+          ["t1rr","q4r"],
+          ["t1ll","q4l"],
+          ["t2r","q5r"],
+          ["t2l","q5l"],
+          ["t3r","q6r"],
+          ["t3l","q6l"],
+          ["t4r","q13r"],
+          ["t4l","q13l"],
+
+          //weak
+          {"beamDeform":9000,"beamStrength":1250000},
+          ["t4rr","r6rr"],
+          ["t4ll","r6ll"],
+          ["t4","r6"],
+          ["t4r","r6"],
+          ["t4l","r6"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //trunk
+            {"groundModel":"metal"},
+            {"group":"coupe_trunk"},
+            {"dragCoef":10},
+            ["t1rr","t2r","t2rr"],
+            ["t1rr","t1","t2r"],
+            ["t1","t2l","t2r"],
+            ["t1","t1ll","t2l"],
+            ["t2l","t1ll","t2ll"],
+
+            ["t2rr","t2r","t3rr"],
+            ["t2r","t3r","t3rr"],
+            ["t2l","t3l","t3"],
+            ["t2r","t2l","t3"],
+            ["t2r","t3","t3r"],
+            ["t2l","t3ll","t3l"],
+            ["t2l","t2ll","t3ll"],
+			
+			
+			
+			
+			            ["t2", "t3r", "t0"],
+            ["t3rr", "t0", "t3r"],           
+            ["t3", "t2", "t6"],
+            ["t3", "t3r", "t2"],
+            ["t3", "t6", "t3l"],
+            ["t3l", "t6", "t7"],
+            ["t3l", "t7", "t3ll"],
+            ["t3ll", "t7", "t8"],
+            ["t0", "t2rr", "t2"],
+            ["t2", "t2rr", "t2r"],
+            ["t2", "t2r", "t6"],
+            ["t6", "t2r", "t2l"],
+            ["t6", "t2l", "t7"],
+            ["t2ll", "t7", "t2l"],
+            ["t7", "t2ll", "t8"],
+			
+			
+			
+			
+			
+
+            {"dragCoef":6},
+            ["t3rr","t3r","t4rr"],
+            ["t3r","t4r","t4rr"],
+            ["t3l","t4l","t4"],
+            ["t3r","t3l","t4"],
+            ["t3r","t4","t4r"],
+            ["t3l","t4ll","t4l"],
+            ["t3l","t3ll","t4ll"],
+            {"group":""},
+		],
+	}
+			
+	    "coupe_trunk_bigwing_carbon": {
+        "information":{
+        "authors":"BeamNG",
+        "name":"Carbon Fiber Trunk with Big Wing",
+        "value":220,
+    }
+    "slotType" : "hatch_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trunk2_Corolla_carbon", ["coupe_trunk"]],
+    ],
+    "slots": [
+        ["type", "default", "description"]
+        ["hatch_spoiler","", "Spoiler"],
+        ["hatch_spoiler_roof","", "Roof Spoiler"],
+        ["coupe_lettering_trunk","coupe_lettering_base", "Lettering"],
+    
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--TRUNK--
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"coupe_trunk"},
+         {"collision":true}
+         {"selfCollision":true},
+         {"nodeWeight":0.65},
+         ["t1rr", -0.52336, 1.08730, 1.24993],
+         ["t1", 0.00000, 1.11909, 1.27959],
+         ["t1ll", 0.52336, 1.04621, 1.24993],
+
+         ["t2rr", -0.56984, 1.56689, 1.03524],
+         {"selfCollision":false},
+         ["t2r", -0.25417, 1.56298, 1.11703],
+         ["t2l", 0.25417, 1.56298, 1.11703],
+         {"selfCollision":true},
+         ["t2ll", 0.56984, 1.56689, 1.03524],
+
+         ["t3rr", -0.63304, 2.02500, 0.91032],
+         {"selfCollision":false},
+         ["t3r", -0.36000, 2.07225, 0.91091],
+         ["t3", 0.00000, 2.08225, 0.91140],
+         ["t3l", 0.33400, 2.08208, 0.90140],
+         {"selfCollision":true},
+         ["t3ll", 0.60696, 2.03972, 0.90081],
+
+         ["t4rr", -0.63877, 2.07595, 0.81125],
+         ["t4r", -0.31944, 2.10354, 0.81125],
+         ["t4", 0.00000, 2.11846, 0.81110],
+         ["t4l", 0.31944, 2.10669, 0.81110],
+         ["t4ll", 0.61269, 2.08036, 0.81110],
+		 
+		             ["t0", -0.60000, 2.12306, 0.98983],
+            ["t2", -0.36000, 2.14634, 0.99042],
+            ["t6", 0.00000, 2.15634, 1.00042],
+            ["t7", 0.36000, 2.14634, 0.99042],
+            ["t8", 0.60000, 2.12306, 0.98983],
+
+         //rigidifier
+         {"collision":false}
+         {"selfCollision":false},
+         ["t5", 0.00000, 1.54056, 0.91990],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--TRUNK--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":697928.86,"beamDamp":38.43},
+          {"beamDeform":32550,"beamStrength":"FLT_MAX"},
+          {"deformationTriggerRatio":0.03},
+          //trunk main shape
+		  
+		  
+		              ["t2", "t0"],
+            ["t3rr", "t0"],
+            ["t2", "t3r"],
+            ["t3r", "t0"],
+            ["t2", "t3rr"],
+            ["t2", "t2r"],
+            ["t0", "t2rr"],
+            ["t2", "t2rr"],
+            ["t0", "t2r"],
+            ["t6", "t3"],
+            ["t3", "t2"],
+            ["t6", "t3r"],
+            ["t6", "t2r"],
+            ["t6", "t7"],
+            ["t3l", "t7"],
+            ["t3l", "t6"],
+            ["t7", "t3"],
+            ["t7", "t2l"],
+            ["t6", "t2l"],
+            ["t3l", "t8"],
+            ["t3ll", "t8"],
+            ["t8", "t7"],
+            ["t7", "t3ll"],
+            ["t7", "t2ll"],
+            ["t8", "t2ll"],
+            ["t8", "t2l"],
+		  
+		  
+		  
+		  
+          ["t1rr","t1"],
+          ["t1ll","t1"],
+          ["t2rr","t2r"],
+          ["t2r","t2l"],
+          ["t2ll","t2l"],
+          ["t3rr","t3r"],
+          ["t3l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t3"],
+          ["t3","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4ll","t4l"],
+          {"deformGroup":""},
+
+          ["t4r","t4"],
+          ["t4l","t4"],
+
+          ["t1rr","t2rr"],
+          ["t1ll","t2ll"],
+
+          ["t1","t2r"],
+          ["t1","t2l"],
+
+          ["t2rr","t3rr"],
+          ["t2ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2r","t3r"],
+          ["t2l","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3rr","t4rr"],
+          ["t3r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4l"],
+          ["t3ll","t4ll"],
+          {"deformGroup":"chmsl_break"},
+          ["t3","t4"],
+          ["t2r","t3"],
+          ["t2l","t3"],
+          {"deformGroup":""},
+
+          //surficial crossing
+          {"beamDeform":13500,"beamStrength":"FLT_MAX"},
+          ["t1rr","t2r"],
+          ["t1ll","t2l"],
+          ["t1","t2rr"],
+          ["t1","t2ll"],
+          ["t2r","t3rr"],
+          ["t2l","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t2rr","t3r"],
+          ["t2ll","t3l"],
+          ["t3","t4l"],
+          ["t3","t4r"],
+          ["t4","t3l"],
+          ["t4","t3r"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t3r","t4rr"],
+          ["t3rr","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t3l","t4ll"],
+          ["t3ll","t4l"],
+          {"deformGroup":""},
+
+          //rigids
+          {"beamDeform":4800,"beamStrength":"FLT_MAX"},
+          ["t1rr","t1ll"],
+          ["t2rr","t2l"],
+          ["t2r","t2ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3rr","t3"],
+          ["t3r","t3l"],
+          ["t3","t3ll"],
+          {"deformGroup":""},
+
+          ["t1rr","t3rr"],
+          ["t1ll","t3ll"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1","t3r"],
+          ["t1","t3"],
+          ["t1","t3l"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t2rr","t4rr"],
+          ["t2r","t4r"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t2l","t4l"],
+          ["t2ll","t4ll"],
+          {"deformGroup":""},
+
+          ["t2r","t4"],
+          ["t2l","t4"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t1rr","t3"],
+          ["t1ll","t3"],
+          ["t1rr","t3r"],
+          ["t1ll","t3l"],
+          {"deformGroup":""},
+
+          //rigidifier
+          {"beamDeform":4050,"beamStrength":"FLT_MAX"},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          ["t1rr","t5"],
+          ["t1","t5"],
+          ["t1ll","t5"],
+
+          ["t2rr","t5"],
+          ["t2r","t5"],
+          ["t2l","t5"],
+          ["t2ll","t5"],
+
+          ["t3rr","t5"],
+          ["t3ll","t5"],
+
+          {"deformGroup":"chmsl_break"},
+          ["t3r","t5"],
+          ["t3","t5"],
+          ["t3l","t5"],
+          {"deformGroup":"trunklight_R_break"},
+          ["t4rr","t5"],
+          ["t4r","t5"],
+          {"deformGroup":"trunklight_L_break"},
+          ["t4l","t5"],
+          ["t4ll","t5"],
+          {"deformGroup":""},
+
+          ["t4","t5"],
+
+          //trunk hinge
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":444290.27,"beamDamp":38.43},
+          {"beamDeform":15000,"beamStrength":35000},
+          {"breakGroup":"trunkhinge_R"},
+          {"deformGroup":"trunklight_R_break"},
+          //r
+          ["t1rr","rf4r"],
+          ["t1","rf4l"],
+          ["t2ll","rf4l"],
+          ["t2r","rf4r"],
+
+          {"deformGroup":"trunklight_L_break"},
+          {"breakGroup":"trunkhinge_L"},
+          //l
+          ["t1ll","rf4l"],
+          ["t1","rf4r"],
+          ["t2rr","rf4r"],
+          ["t2l","rf4l"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+
+          //trunk latch
+          {"beamDeform":3600,"beamStrength":7500},
+          {"breakGroup":"trunklatch"},
+          ["t4rr","r7"],
+          ["t4r","r7"],
+          ["t4rr","r7rr"],
+          ["t4r","r7rr"],
+          ["t4l","r7"],
+          ["t4ll","r7"],
+          ["t4l","r7ll"],
+          ["t4ll","r7ll"],
+          ["t4","r7rr"],
+          ["t4","r7ll"],
+          ["t4","r7"],
+          {"breakGroup":""},
+
+          //pop open
+          {"breakGroupType":1},
+          {"beamSpring":345.87,"beamDamp":38.43},
+          {"beamDeform":4350,"beamStrength":10000},
+          {"beamPrecompression":3},
+          {"breakGroup":"trunklatch"},
+          ["t3r","r7rr"],
+          ["t3l","r7ll"],
+          {"breakGroup":""},
+          {"beamPrecompression":1},
+          {"breakGroupType":0},
+
+          //damping
+          {"beamDeform":27600,"beamStrength":225000},
+          {"beamSpring":0,"beamDamp":23.06},
+          {"breakGroup":"trunkhinge_R"},
+          ["t3rr","r4rr"],
+          {"breakGroup":"trunkhinge_L"},
+          ["t3ll","r4ll"],
+          {"breakGroup":""},
+
+          //trunk support beams
+          {"beamType":"|SUPPORT", "beamLongBound":6},
+          {"beamSpring":402017.17,"beamDamp":38.43},
+          {"beamDeform":22500,"beamStrength":1250000},
+          ["t1rr","r5rr"],
+          ["t1ll","r5ll"],
+          ["t1","r5"],
+
+          //["t2rr","r6rr"],
+          ["t2r","r6"],
+          ["t2l","r6"],
+          //["t2ll","r6ll"],
+
+          ["t3rr","r7rr"],
+          ["t3r","r7rr"],
+          ["t3","r7"],
+          ["t3l","r7ll"],
+          ["t3ll","r7ll"],
+
+          //width
+          ["t1rr","q4r"],
+          ["t1ll","q4l"],
+          ["t2r","q5r"],
+          ["t2l","q5l"],
+          ["t3r","q6r"],
+          ["t3l","q6l"],
+          ["t4r","q13r"],
+          ["t4l","q13l"],
+
+          //weak
+          {"beamDeform":9000,"beamStrength":1250000},
+          ["t4rr","r6rr"],
+          ["t4ll","r6ll"],
+          ["t4","r6"],
+          ["t4r","r6"],
+          ["t4l","r6"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //trunk
+            {"groundModel":"metal"},
+            {"group":"coupe_trunk"},
+            {"dragCoef":10},
+            ["t1rr","t2r","t2rr"],
+            ["t1rr","t1","t2r"],
+            ["t1","t2l","t2r"],
+            ["t1","t1ll","t2l"],
+            ["t2l","t1ll","t2ll"],
+
+            ["t2rr","t2r","t3rr"],
+            ["t2r","t3r","t3rr"],
+            ["t2l","t3l","t3"],
+            ["t2r","t2l","t3"],
+            ["t2r","t3","t3r"],
+            ["t2l","t3ll","t3l"],
+            ["t2l","t2ll","t3ll"],
+			
+			
+			
+			
+			            ["t2", "t3r", "t0"],
+            ["t3rr", "t0", "t3r"],           
+            ["t3", "t2", "t6"],
+            ["t3", "t3r", "t2"],
+            ["t3", "t6", "t3l"],
+            ["t3l", "t6", "t7"],
+            ["t3l", "t7", "t3ll"],
+            ["t3ll", "t7", "t8"],
+            ["t0", "t2rr", "t2"],
+            ["t2", "t2rr", "t2r"],
+            ["t2", "t2r", "t6"],
+            ["t6", "t2r", "t2l"],
+            ["t6", "t2l", "t7"],
+            ["t2ll", "t7", "t2l"],
+            ["t7", "t2ll", "t8"],
+			
+			
+			
+			
+			
+
+            {"dragCoef":6},
+            ["t3rr","t3r","t4rr"],
+            ["t3r","t4r","t4rr"],
+            ["t3l","t4l","t4"],
+            ["t3r","t3l","t4"],
+            ["t3r","t4","t4r"],
+            ["t3l","t4ll","t4l"],
+            ["t3l","t3ll","t4ll"],
+            {"group":""},
+    ],
+}
+}

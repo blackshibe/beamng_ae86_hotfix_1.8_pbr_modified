@@ -1,0 +1,81 @@
+{
+"button": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Stock Buttons",
+        "value":180,
+    }
+    "slotType" : "button",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Buttons_Corolla", ["coupe_dash"]],
+		["wetten", ["coupe_dash"]],
+		["Dashboard_gauges", ["coupe_dash"]],
+		["warninglights", ["coupe_dash"]],
+    ],
+	}
+"digital_button": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Digital Buttons",
+        "value":180,
+    }
+    "slotType" : "button",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Buttons_Corolla_digital", ["coupe_dash"]],
+        ["Dashboard_gauges_digital", ["coupe_dash"]],
+        ["ae86_gaugecluster", ["coupe_dash"]],		
+        ["warninglights_digital", ["coupe_dash"]],		
+    ],
+    "controller": [
+        ["fileName"],
+        ["wendoverGauges", {"name":"gauge", "materialName": "@wendover_gauges_screen", "htmlPath": "local://local/vehicles/Toyota_Ae86/gauges_screen/gauges_screen.html"}],
+    ],	
+	}	
+"button_bl": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Black Limited Buttons",
+        "value":180,
+    }
+    "slotType" : "button",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Buttons_Corolla_bl", ["coupe_dash"]],
+		["wetten2", ["coupe_dash"]],
+		["Dashboard_gauges", ["coupe_dash"]],
+		["warninglights", ["coupe_dash"]],
+		    ],
+	}
+"shiftthing": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Shiftthing",
+        "value":180,
+    }
+    "slotType" : "shiftthing",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["lollo", ["coupe_dash"]],
+		    ],
+	}
+"shiftthing_bl": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Black Limited Shiftthing",
+        "value":180,
+    }
+    "slotType" : "shiftthing",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["bl", ["coupe_dash"]],
+		
+],	
+}
+}

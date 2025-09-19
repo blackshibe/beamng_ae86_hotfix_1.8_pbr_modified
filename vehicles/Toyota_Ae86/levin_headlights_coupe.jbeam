@@ -1,0 +1,343 @@
+{
+"coupe_headlight_R_levin_coupe": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Headlight Levin",
+        "value":70,
+    }
+    "slotType" : "coupe_headlight_R_coupe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["_9b", ["coupe_headlight_R"],[]{"deformSound":"GlassBreakSound3", "deformVolume":0.5}],
+		 ["_6b", ["coupe_headlight_R"],[]{"deformSound":"GlassBreakSound3", "deformVolume":0.5}],
+         {"deformGroup":"headlightglass_R_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["_9bb", ["coupe_headlight_R"],[]{"deformSound":"GlassBreakSound3", "deformVolume":0.5}],
+		 ["_6bb", ["coupe_headlight_R"],[]{"deformSound":"GlassBreakSound3", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0,
+            "lightOuterAngle":120,
+            "lightColor":{"r":255, "g":255, "b":170, "a":255},
+            "lightAttenuation":{"x":0, "y":1, "z":1},
+            "lightCastShadows":true,
+            "flareName":"vehicleHeadLightFlare",
+            "cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            "texSize":512,
+            "shadowSoftness":0.5,
+        }
+        //low beams
+        ["lowbeam"    , "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.57, "y":0.7, "z":-0.0},"flareScale":0.07,"deformGroup":"headlightglass_R_break"}],
+		["lowbeam"    , "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.1, "y":0.8, "z":0.09},"flareScale":0.07,"deformGroup":"headlightglass_R_break"}],
+        //high beams
+        ["highbeam" ,         "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.57, "y":0.7, "z":-0.0},"lightRange":120,"lightBrightness":0.5,"flareScale":0.10,"deformGroup":"headlightglass_R_break"}],
+		["highbeam"    , "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.1, "y":0.8, "z":0.09},"lightRange":120,"lightBrightness":0.5,"flareScale":0.10,"deformGroup":"headlightglass_R_break"}],
+        //signal
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":120
+            "lightBrightness":0.08
+            "lightRange":10
+            "lightColor":{"r":255, "g":255, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.10
+        }
+        ["lowhighbeam"    , "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.2, "y":0.9, "z":0.19},"deformGroup":"headlightglass_R_break"}],
+        
+	 ],
+	 "glowMap":{
+			"pessima_signal_L":{"simpleFunction":{"signal_L":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_signal_R":{"simpleFunction":{"signal_R":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_light_L":{"simpleFunction":{"signal_L":0.49,"lowhighbeam":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_light_R":{"simpleFunction":{"signal_R":0.49,"lowhighbeam":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_headlight":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_foglight":{"simpleFunction":{"fog":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+    }
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--HEADLIGHT--
+         //right
+         {"selfCollision":true}
+         {"collision":true}
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"nodeWeight":1.0},
+         {"group":"coupe_headlight_R"},
+         ["he1r", -0.34214, -1.90926, 0.69349],
+         ["he3r", -0.33622, -1.94926, 0.55151],
+         ["he2r", -0.66810, -1.84926, 0.69349],
+         ["he4r", -0.66810, -1.88926, 0.55151],
+         {"selfCollision":false}
+         ["he5r", -0.50217, -1.83426, 0.61876],
+         {"group":""},
+    ],
+
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //--HEADLIGHT--
+          {"beamSpring":1383944.40,"beamDamp":69.17},
+          {"beamDeform":22815,"beamStrength":49725},
+          //headlight main shape
+          {"deformGroup":"headlightglass_R_break", "deformationTriggerRatio":0.005}
+          //r
+          ["he1r","he2r"],
+          ["he3r","he4r"],
+          ["he1r","he3r"],
+          ["he2r","he4r"],
+
+          ["he1r","he4r"],
+          ["he2r","he3r"],
+
+          ["he1r","he5r"],
+          ["he2r","he5r"],
+          ["he3r","he5r"],
+          ["he4r","he5r"],
+          //attach
+          {"beamSpring":461622.24,"beamDamp":69.17},
+          {"beamDeform":8995,"beamStrength":12050},
+          //r
+          {"breakGroup":"headlightglass_R_break"},
+          ["he5r","f15rr"],
+          ["he5r","f15r"],
+          ["he2r","f15rr"],
+          ["he4r","f15rr"],
+          ["he4r","f19rr"],
+
+          {"beamDeform":8995,"beamStrength":12050},
+          {"breakGroup":"headlightglass_R_break"},
+          ["he1r","f15r"],
+          ["he1r","f15rr"],
+          ["he3r","f15r"],
+          ["he3r","f13rr"],
+
+          {"breakGroup":""},
+          {"deformGroup":""}
+
+          //headlight support beams
+          {"beamType":"|SUPPORT", "beamLongBound":4},
+          {"beamSpring":461622.24,"beamDamp":69.17},
+          {"beamLimitSpring":11880,"beamLimitDamp":150},
+          {"beamDeform":11880,"beamStrength":297000},
+          {"optional":true},
+          ["he2r","h4"],
+          ["he4r","h4"],
+          ["he1r","h4r"],
+          {"optional":false},
+
+		  //inter part triangle breaking triggers
+          {"beamType":"|SUPPORT", "beamLongBound":1.0},
+          {"beamSpring":0,"beamDamp":0},
+          {"beamDeform":1000,"beamStrength":1000},
+          {"optional":true}
+          {"breakGroup":"headlight_body_R"},
+          ["he5r","f13rr"],
+          {"breakGroup":""},
+          {"disableTriangleBreaking":false}
+          {"optional":false}
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //right headlight
+            {"group":"pessima_headlight_R"},
+            {"dragCoef":3},
+            ["he3r","he1r","he4r"],
+            ["he4r","he1r","he2r"],
+            ["he4r","he2r","he5r"],
+            ["he1r","he5r","he2r"],
+            ["he3r","he5r","he1r"],
+            ["he4r","he5r","he3r"],
+            {"group":""},
+            //gap
+            {"dragCoef":0},
+            //{"optional":true}
+            //{"breakGroup":["pessima_headlight_a_R"]}
+            //["he1r","he3r","g2r"],
+            //["he1r","g2r","g1r"],
+            //["he2r","fe12r","he4r"],
+            //["fe11r","fe12r","he2r"],
+            //{"breakGroup":["pessima_headlight_a_R","pessima_hoodlatch"]}
+            //["h4rr","fe11r","he2r"],
+            //["h4rr","he2r","he1r"],
+            //["h4rr","he1r","h4r"],
+            //["h4r","he1r","g1r"],
+            //{"optional":false}
+            {"breakGroup":""}
+
+
+    ],
+}
+"coupe_headlight_L_levin_coupe": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Headlight Levin",
+        "value":70,
+    }
+    "slotType" : "coupe_headlight_L_coupe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["p", ["coupe_headlight_L"]],
+		 ["d", ["coupe_headlight_L"]],
+         {"deformGroup":"headlightglass_L_break", "deformMaterialBase":"Levinlights", "deformMaterialDamaged":"light_dmg_levin"},
+         ["dd", ["coupe_headlight_L"],[]{"deformSound":"GlassBreakSound4", "deformVolume":0.5}],
+		 ["pp", ["coupe_headlight_L"],[]{"deformSound":"GlassBreakSound4", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0,
+            "lightOuterAngle":120,
+            "lightColor":{"r":255, "g":255, "b":170, "a":255},
+            "lightAttenuation":{"x":0, "y":1, "z":1},
+            "lightCastShadows":true,
+            "flareName":"vehicleHeadLightFlare",
+            "cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            "texSize":512,
+            "shadowSoftness":0.5,
+        }
+        //lowbeams
+        ["lowbeam"    , "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":-35, "y":0, "z":-45} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.57, "y":0.7, "z":-0.0},"flareScale":0.07,"deformGroup":"headlightglass_L_break"}],
+		["lowbeam"    , "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":-35, "y":0, "z":-45} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.1, "y":0.8, "z":-0.09},"flareScale":0.07,"deformGroup":"headlightglass_L_break"}],
+        //high beams
+        ["highbeam" ,         "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":-20, "y":0, "z":-30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.57, "y":0.7, "z":-0.0},"lightRange":120,"lightBrightness":0.5,"flareScale":0.10,"deformGroup":"headlightglass_L_break"}],
+		["highbeam" ,         "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":-20, "y":0, "z":-30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.1, "y":0.8, "z":-0.09},"lightRange":120,"lightBrightness":0.5,"flareScale":0.10,"deformGroup":"headlightglass_L_break"}],
+		
+
+		
+        //signal
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":120
+            "lightBrightness":0.08
+            "lightRange":10
+            "lightColor":{"r":255, "g":255, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.10
+        }
+        ["lowhighbeam"    , "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":200, "y":0, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.0, "y":1.1, "z":-0.19},"deformGroup":"headlightglass_L_break"}],
+        
+     ],
+	 "glowMap":{
+			"pessima_signal_L":{"simpleFunction":{"signal_L":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_signal_R":{"simpleFunction":{"signal_R":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_light_L":{"simpleFunction":{"signal_L":0.49,"lowhighbeam":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_light_R":{"simpleFunction":{"signal_R":0.49,"lowhighbeam":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_headlight":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+            "pessima_foglight":{"simpleFunction":{"fog":0.49}, "off":"pessima_lights", "on":"pessima_lights_on", "on_intense":"pessima_lights_on_intense"},
+    }
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--HEADLIGHT--
+         //left
+         {"selfCollision":true}
+         {"collision":true}
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"nodeWeight":1.0},
+         {"group":"coupe_headlight_L"},
+         ["he1l", 0.36189, -1.91515, 0.68772],
+         ["he3l", 0.35545, -1.95515, 0.55728],
+         ["he2l", 0.71646, -1.85515, 0.68772],
+         ["he4l", 0.71646, -1.89515, 0.55728],
+         {"selfCollision":false}
+         ["he5l", 0.53596, -1.84015, 0.61907],
+         {"group":""},
+
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //--HEADLIGHT--
+          {"beamSpring":1383944.40,"beamDamp":69.17},
+          {"beamDeform":22815,"beamStrength":49725},
+          //headlight main shape
+          {"deformGroup":"headlightglass_L_break", "deformationTriggerRatio":0.01}
+          //l
+          ["he1l","he2l"],
+          ["he3l","he4l"],
+          ["he1l","he3l"],
+          ["he2l","he4l"],
+
+          ["he1l","he4l"],
+          ["he2l","he3l"],
+
+          ["he1l","he5l"],
+          ["he2l","he5l"],
+          ["he3l","he5l"],
+          ["he4l","he5l"],
+          //attach
+          {"beamSpring":461622.24,"beamDamp":69.17},
+          {"beamDeform":8995,"beamStrength":12050},
+          //l
+          {"breakGroup":"headlightglass_L_break"},
+          ["he5l","f15ll"],
+          ["he5l","f15l"],
+          ["he2l","f15ll"],
+          ["he4l","f15ll"],
+          ["he4l","f19ll"],
+
+
+          {"beamDeform":8995,"beamStrength":12050},
+          {"breakGroup":"headlightglass_L_break"},
+          ["he1l","f15ll"],
+          ["he1l","f15l"],
+          ["he3l","f15l"],
+          ["he3l","f13ll"],
+
+
+          {"breakGroup":""},
+          {"deformGroup":""}
+
+          //headlight support beams
+          {"beamType":"|SUPPORT", "beamLongBound":4},
+          {"beamSpring":461622.24,"beamDamp":69.17},
+          {"beamLimitSpring":11880,"beamLimitDamp":150},
+          {"beamDeform":11880,"beamStrength":297000},
+          {"optional":true},
+          ["he2l","h4"],
+          ["he4l","h4"],
+          ["he1l","h4l"],
+          {"optional":false},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //left headlight
+            {"group":"pessima_headlight_L"},
+            {"dragCoef":3},
+            ["he1l","he3l","he4l"],
+            ["he1l","he4l","he2l"],
+            ["he2l","he4l","he5l"],
+            ["he5l","he1l","he2l"],
+            ["he5l","he3l","he1l"],
+            ["he5l","he4l","he3l"],
+            {"group":""},
+            //gap
+            {"dragCoef":0},
+            //{"optional":true}
+            //{"breakGroup":["headlightglass_L_break"]}
+            //["he3l","he1l","g2l"],
+            //["he1l","g1l","g2l"],
+            //["he4l","fe12l","he2l"],
+            //["fe12l","fe11l","he2l"],
+            //{"breakGroup":["headlightglass_L_break","pessima_hoodlatch"]}
+            //["he2l","fe11l","h4ll"],
+            //["h4ll","he1l","he2l"],
+            //["h4l","he1l","h4ll"],
+            //["he1l","h4l","g1l"],
+            //{"optional":false}
+            {"breakGroup":""}
+
+    ],
+}
+}

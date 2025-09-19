@@ -1,0 +1,568 @@
+{
+"levin_grille": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Kouki Grille",
+        "value":100,
+    }
+    "slotType" : "levin_grille",
+    "slots": [
+        ["type", "default", "description"]
+        ["logo_F_grille","twoima_logo_F_grille", "Logo"],
+    ],
+     "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["_5", ["pessima_grille"]],
+		 ["_4", ["pessima_grille"]],
+		 ["_3", ["pessima_grille"]],
+		 
+		 
+		 ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":120
+            "lightBrightness":0.25
+            "lightRange":70
+            "lightColor":{"r":255, "g":255, "b":245, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":true
+            "flareName":"vehicleHeadLightFlare"
+            "flareScale":0.2
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+        //low beams
+        ["lowbeam"    , "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.15, "y":0.7, "z":0.035},"lightBrightness":0.1,"deformGroup":"headlightglass_R_break"}],
+		//highbeam
+		["highbeam"    , "SPOTLIGHT"        , "he4r", "he3r", "he2r", {"x":200, "y":0, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.15, "y":0.7, "z":0.035},"deformGroup":"headlightglass_R_break"}],
+		
+		//low beams
+        ["lowbeam"    , "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":200, "y":90, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.15, "y":0.7, "z":-0.035},"lightBrightness":0.1,"deformGroup":"headlightglass_L_break"}],
+		//highbeam
+		["highbeam"    , "SPOTLIGHT"        , "he4l", "he3l", "he2l", {"x":200, "y":90, "z":30} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.15, "y":0.7, "z":-0.035},"deformGroup":"headlightglass_L_break"}],
+     ],
+     "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true}
+         {"nodeWeight":0.7},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //grille
+         {"selfCollision":true}
+         {"group":"pessima_grille"},
+		 ["g1r", -0.34004, -1.89811, 0.68999],
+		 ["g1", 0.00000, -1.91811, 0.68999],
+		 ["g1l", 0.36042, -1.89811, 0.68999],
+
+		 ["g2r", -0.33154, -1.96480, 0.57146],
+		 ["g2", 0.00000, -1.98480, 0.57146],
+		 ["g2l", 0.35192, -1.96480, 0.57146],
+
+		 //rigidifier
+		 ["g3", 0.00000, -1.90480, 0.63146],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"breakGroupType":0},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          {"beamDeform":40500,"beamStrength":175000},
+          {"beamSpring":615650.04,"beamDamp":76.86},
+          {"deformationTriggerRatio":0.03},
+          //main shape
+          ["g1r","g1"],
+          ["g2r","g2"],
+          ["g1l","g1"],
+          ["g2l","g2"],
+
+          {"beamDeform":40500,"beamStrength":"FLT_MAX"},
+          //vert
+          ["g1r","g2r"],
+          ["g1l","g2l"],
+          ["g1","g2"],
+
+
+          //surficial crossing
+          {"beamDeform":13972.5,"beamStrength":175000},
+          ["g1","g2r"],
+          ["g1","g2l"],
+          ["g2","g1r"],
+          ["g2","g1l"],
+
+          //rigids
+          {"beamDeform":9922.5,"beamStrength":175000},
+          ["g2r","g2l"],
+          ["g1r","g1l"],
+
+          //rigidifier
+          {"beamDeform":6682.5,"beamStrength":175000},
+          ["g1l","g3"],
+          ["g1","g3"],
+          ["g1r","g3"],
+          ["g2l","g3"],
+          ["g2","g3"],
+          ["g2r","g3"],
+          //anti stretch
+          {"beamSpring":0,"beamDamp":0,"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+{"beamLimitSpring":701000,"beamLimitDamp":100},
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.05, "beamShortBound":1.0},
+          ["g1r","g1l"],
+          ["g2r","g2l"],
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          //attach
+          {"beamSpring":50597.06,"beamDamp":76.86},
+          {"beamDeform":9611,"beamStrength":8420},
+          {"breakGroup":"pessima_grille_a_R"},
+          ["g1r","f13rr"],
+          ["g2r","f13rr"],
+          ["g1","f13rr"],
+          ["g2","f13rr"],
+          ["g3","f13rr"],
+
+          ["g1r","f15rr"],
+          ["g2r","f15rr"],
+          ["g1","f15rr"],
+          ["g2","f15rr"],
+          ["g3","f15rr"],
+          {"breakGroup":"pessima_grille_a_L"},
+          ["g1l","f13ll"],
+          ["g2l","f13ll"],
+          ["g1","f13ll"],
+          ["g2","f13ll"],
+          ["g3","f13ll"],
+
+          ["g1l","f15ll"],
+          ["g2l","f15ll"],
+          ["g1","f15ll"],
+          ["g2","f15ll"],
+          ["g3","f15ll"],
+
+          {"breakGroup":"pessima_grille_M"},
+          ["g1","f13"],
+          ["g2","f13"],
+          ["g1l","f13"],
+          ["g2l","f13"],
+          ["g1r","f13"],
+          ["g2r","f13"],
+          ["g3","f13"],
+
+          ["g1","f15"],
+          ["g2","f15"],
+          ["g1l","f15"],
+          ["g2l","f15"],
+          ["g1r","f15"],
+          ["g2r","f15"],
+          ["g3","f15"],
+          {"breakGroup":""},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          //support beams
+          {"beamType":"|SUPPORT", "beamLongBound":8},
+          {"beamSpring":638577.43,"beamDamp":77.48},
+          {"beamDeform":10125,"beamStrength":630000},
+          //hood
+          {"optional":true},
+          ["g1","h4"],
+          ["g1r","h4r"],
+          ["g1l","h4l"],
+          //headlight
+          ["g2r","he4r"],
+          ["g2l","he4l"],
+          ["g1r","he2r"],
+          ["g1l","he2l"],
+
+          {"optional":false},
+          {"beamDeform":18225,"beamStrength":630000},
+          {"beamPrecompression":0.6},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+    ]
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            {"group":"pessima_grille"},
+            {"dragCoef":8},
+            ["g1r","g2r","g2"],
+            ["g1r","g2","g1"],
+            ["g2l","g1l","g2"],
+            ["g1l","g1","g2"],
+            {"group":""},
+            //gap
+            {"dragCoef":0},
+            {"optional":true}
+            {"breakGroup":["pessima_grille_M","pessima_hoodlatch"]}
+            ["h4r","g1r","g1"],
+            ["h4r","g1","h4"],
+            ["h4l","g1","g1l"],
+            ["h4","g1","h4l"],
+            {"optional":false}
+            {"breakGroup":""}
+			
+		    ],
+}	
+			
+			
+			"levin_grille_zenki": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Zenki Grille",
+        "value":100,
+    }
+    "slotType" : "levin_grille",
+    "slots": [
+        ["type", "default", "description"]
+        ["logo_F_grille","twoima_logo_F_grille", "Logo"],
+    ],
+     "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["logic", ["pessima_grille"]],
+		 ["grill2", ["pessima_grille"]],
+		 
+
+     ],
+     "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true}
+         {"nodeWeight":0.7},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //grille
+         {"selfCollision":true}
+         {"group":"pessima_grille"},
+		 ["g1r", -0.34004, -1.89811, 0.68999],
+		 ["g1", 0.00000, -1.91811, 0.68999],
+		 ["g1l", 0.36042, -1.89811, 0.68999],
+
+		 ["g2r", -0.33154, -1.96480, 0.57146],
+		 ["g2", 0.00000, -1.98480, 0.57146],
+		 ["g2l", 0.35192, -1.96480, 0.57146],
+
+		 //rigidifier
+		 ["g3", 0.00000, -1.90480, 0.63146],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"breakGroupType":0},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          {"beamDeform":40500,"beamStrength":175000},
+          {"beamSpring":615650.04,"beamDamp":76.86},
+          {"deformationTriggerRatio":0.03},
+          //main shape
+          ["g1r","g1"],
+          ["g2r","g2"],
+          ["g1l","g1"],
+          ["g2l","g2"],
+
+          {"beamDeform":40500,"beamStrength":"FLT_MAX"},
+          //vert
+          ["g1r","g2r"],
+          ["g1l","g2l"],
+          ["g1","g2"],
+
+
+          //surficial crossing
+          {"beamDeform":13972.5,"beamStrength":175000},
+          ["g1","g2r"],
+          ["g1","g2l"],
+          ["g2","g1r"],
+          ["g2","g1l"],
+
+          //rigids
+          {"beamDeform":9922.5,"beamStrength":175000},
+          ["g2r","g2l"],
+          ["g1r","g1l"],
+
+          //rigidifier
+          {"beamDeform":6682.5,"beamStrength":175000},
+          ["g1l","g3"],
+          ["g1","g3"],
+          ["g1r","g3"],
+          ["g2l","g3"],
+          ["g2","g3"],
+          ["g2r","g3"],
+          //anti stretch
+          {"beamSpring":0,"beamDamp":0,"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+{"beamLimitSpring":701000,"beamLimitDamp":100},
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.05, "beamShortBound":1.0},
+          ["g1r","g1l"],
+          ["g2r","g2l"],
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          //attach
+          {"beamSpring":50597.06,"beamDamp":76.86},
+          {"beamDeform":9611,"beamStrength":8420},
+          {"breakGroup":"pessima_grille_a_R"},
+          ["g1r","f13rr"],
+          ["g2r","f13rr"],
+          ["g1","f13rr"],
+          ["g2","f13rr"],
+          ["g3","f13rr"],
+
+          ["g1r","f15rr"],
+          ["g2r","f15rr"],
+          ["g1","f15rr"],
+          ["g2","f15rr"],
+          ["g3","f15rr"],
+          {"breakGroup":"pessima_grille_a_L"},
+          ["g1l","f13ll"],
+          ["g2l","f13ll"],
+          ["g1","f13ll"],
+          ["g2","f13ll"],
+          ["g3","f13ll"],
+
+          ["g1l","f15ll"],
+          ["g2l","f15ll"],
+          ["g1","f15ll"],
+          ["g2","f15ll"],
+          ["g3","f15ll"],
+
+          {"breakGroup":"pessima_grille_M"},
+          ["g1","f13"],
+          ["g2","f13"],
+          ["g1l","f13"],
+          ["g2l","f13"],
+          ["g1r","f13"],
+          ["g2r","f13"],
+          ["g3","f13"],
+
+          ["g1","f15"],
+          ["g2","f15"],
+          ["g1l","f15"],
+          ["g2l","f15"],
+          ["g1r","f15"],
+          ["g2r","f15"],
+          ["g3","f15"],
+          {"breakGroup":""},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          //support beams
+          {"beamType":"|SUPPORT", "beamLongBound":8},
+          {"beamSpring":638577.43,"beamDamp":77.48},
+          {"beamDeform":10125,"beamStrength":630000},
+          //hood
+          {"optional":true},
+          ["g1","h4"],
+          ["g1r","h4r"],
+          ["g1l","h4l"],
+          //headlight
+          ["g2r","he4r"],
+          ["g2l","he4l"],
+          ["g1r","he2r"],
+          ["g1l","he2l"],
+
+          {"optional":false},
+          {"beamDeform":18225,"beamStrength":630000},
+          {"beamPrecompression":0.6},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+    ]
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            {"group":"pessima_grille"},
+            {"dragCoef":8},
+            ["g1r","g2r","g2"],
+            ["g1r","g2","g1"],
+            ["g2l","g1l","g2"],
+            ["g1l","g1","g2"],
+            {"group":""},
+            //gap
+            {"dragCoef":0},
+            {"optional":true}
+            {"breakGroup":["pessima_grille_M","pessima_hoodlatch"]}
+            ["h4r","g1r","g1"],
+            ["h4r","g1","h4"],
+            ["h4l","g1","g1l"],
+            ["h4","g1","h4l"],
+            {"optional":false}
+            {"breakGroup":""}
+
+			
+					    ],
+}	
+			
+			
+			"levin_grille_zenki_levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Zenki Grille (With Levin Logo)",
+        "value":100,
+    }
+    "slotType" : "levin_grille",
+    "slots": [
+        ["type", "default", "description"]
+        ["logo_F_grille","twoima_logo_F_grille", "Logo"],
+    ],
+     "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["grill_SCX", ["pessima_grille"]],
+		 ["grill_logo", ["pessima_grille"]],
+		 
+
+     ],
+     "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true}
+         {"nodeWeight":0.7},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //grille
+         {"selfCollision":true}
+         {"group":"pessima_grille"},
+		 ["g1r", -0.34004, -1.89811, 0.68999],
+		 ["g1", 0.00000, -1.91811, 0.68999],
+		 ["g1l", 0.36042, -1.89811, 0.68999],
+
+		 ["g2r", -0.33154, -1.96480, 0.57146],
+		 ["g2", 0.00000, -1.98480, 0.57146],
+		 ["g2l", 0.35192, -1.96480, 0.57146],
+
+		 //rigidifier
+		 ["g3", 0.00000, -1.90480, 0.63146],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"breakGroupType":0},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          {"beamDeform":40500,"beamStrength":175000},
+          {"beamSpring":615650.04,"beamDamp":76.86},
+          {"deformationTriggerRatio":0.03},
+          //main shape
+          ["g1r","g1"],
+          ["g2r","g2"],
+          ["g1l","g1"],
+          ["g2l","g2"],
+
+          {"beamDeform":40500,"beamStrength":"FLT_MAX"},
+          //vert
+          ["g1r","g2r"],
+          ["g1l","g2l"],
+          ["g1","g2"],
+
+
+          //surficial crossing
+          {"beamDeform":13972.5,"beamStrength":175000},
+          ["g1","g2r"],
+          ["g1","g2l"],
+          ["g2","g1r"],
+          ["g2","g1l"],
+
+          //rigids
+          {"beamDeform":9922.5,"beamStrength":175000},
+          ["g2r","g2l"],
+          ["g1r","g1l"],
+
+          //rigidifier
+          {"beamDeform":6682.5,"beamStrength":175000},
+          ["g1l","g3"],
+          ["g1","g3"],
+          ["g1r","g3"],
+          ["g2l","g3"],
+          ["g2","g3"],
+          ["g2r","g3"],
+          //anti stretch
+          {"beamSpring":0,"beamDamp":0,"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+{"beamLimitSpring":701000,"beamLimitDamp":100},
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.05, "beamShortBound":1.0},
+          ["g1r","g1l"],
+          ["g2r","g2l"],
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          //attach
+          {"beamSpring":50597.06,"beamDamp":76.86},
+          {"beamDeform":9611,"beamStrength":8420},
+          {"breakGroup":"pessima_grille_a_R"},
+          ["g1r","f13rr"],
+          ["g2r","f13rr"],
+          ["g1","f13rr"],
+          ["g2","f13rr"],
+          ["g3","f13rr"],
+
+          ["g1r","f15rr"],
+          ["g2r","f15rr"],
+          ["g1","f15rr"],
+          ["g2","f15rr"],
+          ["g3","f15rr"],
+          {"breakGroup":"pessima_grille_a_L"},
+          ["g1l","f13ll"],
+          ["g2l","f13ll"],
+          ["g1","f13ll"],
+          ["g2","f13ll"],
+          ["g3","f13ll"],
+
+          ["g1l","f15ll"],
+          ["g2l","f15ll"],
+          ["g1","f15ll"],
+          ["g2","f15ll"],
+          ["g3","f15ll"],
+
+          {"breakGroup":"pessima_grille_M"},
+          ["g1","f13"],
+          ["g2","f13"],
+          ["g1l","f13"],
+          ["g2l","f13"],
+          ["g1r","f13"],
+          ["g2r","f13"],
+          ["g3","f13"],
+
+          ["g1","f15"],
+          ["g2","f15"],
+          ["g1l","f15"],
+          ["g2l","f15"],
+          ["g1r","f15"],
+          ["g2r","f15"],
+          ["g3","f15"],
+          {"breakGroup":""},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+          //support beams
+          {"beamType":"|SUPPORT", "beamLongBound":8},
+          {"beamSpring":638577.43,"beamDamp":77.48},
+          {"beamDeform":10125,"beamStrength":630000},
+          //hood
+          {"optional":true},
+          ["g1","h4"],
+          ["g1r","h4r"],
+          ["g1l","h4l"],
+          //headlight
+          ["g2r","he4r"],
+          ["g2l","he4l"],
+          ["g1r","he2r"],
+          ["g1l","he2l"],
+
+          {"optional":false},
+          {"beamDeform":18225,"beamStrength":630000},
+          {"beamPrecompression":0.6},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+    ]
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            {"group":"pessima_grille"},
+            {"dragCoef":8},
+            ["g1r","g2r","g2"],
+            ["g1r","g2","g1"],
+            ["g2l","g1l","g2"],
+            ["g1l","g1","g2"],
+            {"group":""},
+            //gap
+            {"dragCoef":0},
+            {"optional":true}
+            {"breakGroup":["pessima_grille_M","pessima_hoodlatch"]}
+            ["h4r","g1r","g1"],
+            ["h4r","g1","h4"],
+            ["h4l","g1","g1l"],
+            ["h4","g1","h4l"],
+            {"optional":false}
+            {"breakGroup":""}
+
+    ],
+}
+}

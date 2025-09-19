@@ -1,0 +1,33 @@
+{
+  "intra": {
+    "name": "intra",
+    "mapTo": "intra",
+    "class": "Material",
+    "persistentId": "c9604cdc-3d0c-4079-8143-68d7f17c83ea",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1.39215696,
+          1.39215696,
+          1.39215696,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/common/wheels/intra/ibishu_wheel_06a_d.dds",
+        "metallicFactor": 0.303000003,
+        "roughnessFactor": 0.150000006,
+        "specular": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  }
+}

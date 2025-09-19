@@ -1,0 +1,21 @@
+{
+"corolla_needle_normal_lhd": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Stock Needles",
+        "value":150,
+    }
+    "slotType" : "corolla_needles_lhd",
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        //needles
+        ["wheelspeed", "Needle2_Corolla_lhd", "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-3.5}     , {"x":0, "y":0, "z":0}, 0, 63, -136, 1.2],
+        ["rpm",        "Needle3_Corolla_lhd",  "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-0.0275}     , {"x":0, "y":0, "z":0}, 0, 12700, -3900, 0.9],
+        ["fuel",       "Needle1_Corolla_lhd",   "f1l","f1r","f6l", {"x":95, "y":0, "z":180}, {"x":0, "y":0, "z":80}     , {"x":0, "y":0, "z":0}, -80, 80, 1.9, 1],
+        ["watertemp",  "Needle5_Corolla_lhd",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 60, 120, -130, 1],
+		["oiltemp",  "Needle4_Corolla_lhd",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 60, 110, -75, 0.7],
+
+
+		 ],
+}
+}

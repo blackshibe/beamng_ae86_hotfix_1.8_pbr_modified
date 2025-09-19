@@ -1,0 +1,17 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" : 
+    [
+        [
+			["art/sound/engine/internal/idle.flac", 1400],
+            ["art/sound/engine/internal/10000.flac", 11000]
+        ],
+        [
+			["art/sound/engine/internal/idle.flac", 1400],
+            ["art/sound/engine/internal/10000.flac", 11000]
+        ]
+    ]
+}

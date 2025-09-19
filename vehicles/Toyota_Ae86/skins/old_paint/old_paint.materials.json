@@ -1,0 +1,43 @@
+{
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.old_paint": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.old_paint",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.old_paint",
+		"class": "Material",
+		"persistentId": "f886c090-9315-4b13-b265-f6bf2a84136e",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/skins/old_paint/Matte__FFFFFFFF__prim_env_12_spec__BaseColor.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/skins/old_paint/Matte__FFFFFFFF__prim_env_12_spec__Metallic.png",
+				"normalMap": "/vehicles/Toyota_Ae86/skins/old_paint/Matte__FFFFFFFF__prim_env_12_spec__Normal.png",
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"roughnessMap": "/vehicles/Toyota_Ae86/skins/old_paint/Matte__FFFFFFFF__prim_env_12_spec__Roughness.png"
+			},
+			{
+				"clearCoatFactor": 1,
+				"clearCoatMap": "/vehicles/Toyota_Ae86/paint_cc.png",
+				"colorPaletteMap": "/vehicles/Toyota_Ae86/skins/old_paint/Matte__FFFFFFFF__prim_env_12_spec__Palette.png",
+				"instanceDiffuse": true,
+				"metallicFactor": 1,
+				"metallicMap": "vehicles/common/null_n.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"normalMapUseUV": 1,
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true
+			},
+			{},
+			{}
+		],
+		"activeLayers": 2,
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	}
+}

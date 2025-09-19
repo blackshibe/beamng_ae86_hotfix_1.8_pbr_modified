@@ -1,0 +1,31 @@
+{
+  "Configuration":"Super Mame",
+  "Description":"The famous AE86 of Keiichi Tsuchiya exhaustively refined to be as balanced as possible. This version has numerous modifications including a 1.8L 7A-GE engine and a special 3.5th gear in the 5th gear position.",
+  "Body Style":"Coupe/Hatchback",
+  "Drivetrain":"RWD",
+  "Fuel Type":"Gasoline",
+  "Transmission":"Manual",
+  "Weight":1250,
+  "Value":4600,
+  "Power":201,
+  "Weight/Power":6.22,
+  "PowerPeakRPM":"7750 - 8000",
+  "Torque":190,
+  "Performance Class":"6",
+  "TorquePeakRPM":"6500 - 7550",
+  "Braking G":1.131,
+  "Population":610,
+  "Propulsion":"ICE",
+  "Off-Road Score":46,
+  "Top Speed":45,
+  "Config Type":"Custom",
+  "0-100 km/h":6.4,
+  "0-60 mph":5.9,
+  "100-0 km/h":37,
+  "60-0 mph":38.9,
+  "Years":{
+    "max":1987,
+    "min":1984
+  },
+  "Induction Type":"NA"
+}

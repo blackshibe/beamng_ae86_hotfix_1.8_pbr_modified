@@ -1,0 +1,321 @@
+{
+"coupe_brake_F_4": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Brakes",
+        "value":250,
+    },
+    "slotType" : "coupe_brake_F_4",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_F","brakepad_F_premium", "Front Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_F", ["wheelhub_FR","wheelhub_FL","coupe_hub_F"]],
+        //brake discs
+        ["coupe_brakedisc_4l_FR", ["wheel_FR","wheelhub_FR"]],
+        ["coupe_brakedisc_4l_FL", ["wheel_FL","wheelhub_FL"]],
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.9},
+        {"brakeTorque":1500},
+        {"brakeInputSplit":1},
+        {"brakeSplitCoef":1},
+        {"parkingTorque":0},
+        {"brakeSpring":45},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.25},
+        {"brakeMass":6.0},
+        {"brakeType":"vented-disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":1.0},
+    ],
+},
+"coupe_brake_R_4": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Brakes",
+        "value":200,
+    }
+    "slotType" : "coupe_brake_R_4",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_R","brakepad_R_premium", "Rear Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_R", ["wheelhub_RL","wheelhub_RR","coupe_hub_R"]],
+        //brake discs
+        ["coupe_brakedisc_4l_RR", ["wheel_RR","wheelhub_RR"]],
+        ["coupe_brakedisc_4l_RL", ["wheel_RL","wheelhub_RL"]],
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.8},
+        {"brakeTorque":850},
+        {"brakeInputSplit":0.5},
+        {"brakeSplitCoef":0.25},
+        {"parkingTorque":2000},
+        {"brakeSpring":50},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.23},
+        {"brakeMass":4.0},
+        {"brakeType":"disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":0.8},
+    ],
+}
+"coupe_brake_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Brakes",
+        "value":250,
+    },
+    "slotType" : "coupe_brake_F",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_F","brakepad_F_premium", "Front Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_F", ["wheelhub_FR","wheelhub_FL","coupe_hub_F"]],
+        //brake discs
+        ["coupe_brakedisc_FR", ["wheel_FR","wheelhub_FR"]],
+        ["coupe_brakedisc_FL", ["wheel_FL","wheelhub_FL"]],
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.9},
+        {"brakeTorque":1500},
+        {"brakeInputSplit":1},
+        {"brakeSplitCoef":1},
+        {"parkingTorque":0},
+        {"brakeSpring":45},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.25},
+        {"brakeMass":6.0},
+        {"brakeType":"vented-disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":1.0},
+    ],
+},
+"coupe_brake_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Brakes",
+        "value":200,
+    }
+    "slotType" : "coupe_brake_R",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_R","brakepad_R_premium", "Rear Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_R", ["wheelhub_RL","wheelhub_RR","coupe_hub_R"]],
+        //brake discs
+        ["coupe_brakedisc_RR", ["wheel_RR","wheelhub_RR"]],
+        ["coupe_brakedisc_RL", ["wheel_RL","wheelhub_RL"]],
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.8},
+        {"brakeTorque":850},
+        {"brakeInputSplit":0.5},
+        {"brakeSplitCoef":0.25},
+        {"parkingTorque":2000},
+        {"brakeSpring":50},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.23},
+        {"brakeMass":4.0},
+        {"brakeType":"disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":0.8},
+    ],
+}
+"coupe_brake_F_sport": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Sport Front Brakes",
+        "value":350,
+    },
+    "slotType" : "coupe_brake_F",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_F","brakepad_F_sport", "Front Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_F", ["wheelhub_FR","wheelhub_FL","coupe_hub_F"]],
+        //brake discs
+        ["coupe_brakedisc_FR", ["wheel_FR","wheelhub_FR"]],
+        ["coupe_brakedisc_FL", ["wheel_FL","wheelhub_FL"]],
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.9},
+        {"brakeTorque":1800},
+        {"brakeInputSplit":1},
+        {"brakeSplitCoef":1},
+        {"parkingTorque":0},
+        {"brakeSpring":45},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.26},
+        {"brakeMass":6.5},
+        {"brakeType":"vented-disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":1.0},
+    ],
+},
+"coupe_brake_R_sport": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Sport Rear Brakes",
+        "value":300,
+    }
+    "slotType" : "coupe_brake_R",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_R","brakepad_R_sport", "Rear Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_R", ["wheelhub_RL","wheelhub_RR","coupe_hub_R"]],
+        //brake discs
+        ["coupe_brakedisc_RR", ["wheel_RR","wheelhub_RR"]],
+        ["coupe_brakedisc_RL", ["wheel_RL","wheelhub_RL"]],
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.8}
+        {"brakeTorque":1000},
+        {"brakeInputSplit":0.50},
+        {"brakeSplitCoef":0.25},
+        {"parkingTorque":2000},
+        {"brakeSpring":40},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.24},
+        {"brakeMass":4.0},
+        {"brakeType":"vented-disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":0.8},
+    ],
+}
+"coupe_brake_F_race": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Race Front Brakes",
+        "value":900,
+    },
+    "slotType" : "coupe_brake_F",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_F","brakepad_F_race", "Front Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_race_F", ["wheelhub_FR","wheelhub_FL","coupe_hub_F"]],
+        //brake discs
+        ["coupe_brakedisc_race_FR", ["wheel_FR","wheelhub_FR"]],
+        ["coupe_brakedisc_race_FL", ["wheel_FL","wheelhub_FL"]],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+        ["$braketorque_F", "range", "", "Brakes", 1600, 0, 2500, "Front Brake Torque", "Strength of the front brakes"{"minDis":0}]
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.9},
+        {"brakeTorque":"$braketorque_F"},
+        {"brakeInputSplit":1},
+        {"brakeSplitCoef":1},
+        {"parkingTorque":0},
+        {"brakeSpring":45},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.31},
+        {"brakeMass":7.5},
+        {"brakeType":"vented-disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":1.2},
+    ],
+},
+"coupe_brake_R_race": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Race Rear Brakes",
+        "value":750,
+    }
+    "slotType" : "coupe_brake_R",
+    "slots": [
+        ["type", "default", "description"]
+        ["brakepad_R","brakepad_R_race", "Rear Brake Pads"{"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["coupe_brake_race_R", ["wheelhub_RL","wheelhub_RR","coupe_hub_R"]],
+        //brake discs
+        ["coupe_brakedisc_race_RR", ["wheel_RR","wheelhub_RR"]],
+        ["coupe_brakedisc_race_RL", ["wheel_RL","wheelhub_RL"]],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+        ["$braketorque_R", "range", "", "Brakes", 1200, 0, 2500, "Rear Brake Torque", "Strength of the rear brakes"{"minDis":0}]
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"ABSthreshold":1.8},
+        {"brakeTorque":"$braketorque_R"},
+        {"brakeInputSplit":0.50},
+        {"brakeSplitCoef":0.25},
+        {"parkingTorque":2000},
+        {"brakeSpring":65},
+
+        //brake thermals
+        {"enableBrakeThermals":true},
+        {"brakeDiameter":0.27},
+        {"brakeMass":5.0},
+        {"brakeType":"vented-disc"},
+        {"rotorMaterial":"steel"},
+        {"brakeVentingCoef":0.9},
+    ],
+},
+"corolla_ABS": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Anti-Lock Braking System",
+        "value":250,
+    },
+    "slotType":"corolla_ABS",
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        //brakes
+        {"enableABS":true},
+        //brake sounds
+        {"squealCoefNatural": 0.0, "squealCoefLowSpeed": 0.0}
+    ],	
+}
+}

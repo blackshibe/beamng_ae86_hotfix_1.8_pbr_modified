@@ -1,0 +1,24 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" :
+    [
+        [	
+			["art/sound/engine/4A-GE_exhaust/idle_1029.wav", 1029],
+			["art/sound/engine/4A-GE_exhaust/idle_2705.wav", 2705],
+			["art/sound/engine/4A-GE_exhaust/4764a_off.wav", 4764],
+			["art/sound/engine/4A-GE_exhaust/6459a_off.wav", 6459],
+			["art/sound/engine/4A-GE_exhaust/7307a_off.wav", 7307]
+        ],
+        [
+			["art/sound/engine/4A-GE_exhaust/idle_1029.wav", 1029],
+			["art/sound/engine/4A-GE_exhaust/idle_2705.wav", 2705],
+			["art/sound/engine/4A-GE_exhaust/4683a_intake.wav", 4683],
+			["art/sound/engine/4A-GE_exhaust/5813b_intake.wav", 5813],
+			["art/sound/engine/4A-GE_exhaust/6419b_intake.wav", 6419],
+			["art/sound/engine/4A-GE_exhaust/7348b_intake.wav", 7348]
+        ]
+    ]
+}

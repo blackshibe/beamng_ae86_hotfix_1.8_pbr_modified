@@ -1,0 +1,174 @@
+{
+"schweller_02": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sideskirt",
+        "value":180,
+    }
+    "slotType" : "schweller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_tuning_levin", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_coupe": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sill Levin",
+        "value":500,
+    }
+    "slotType" : "schweller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2_coupe", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_trueno": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sill Trueno",
+        "value":500,
+    }
+    "slotType" : "schweller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_coupe_extended": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sill Levin Extended",
+        "value":500,
+    }
+    "slotType" : "schweller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2_coupe_extended", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_trueno_extended": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sill Trueno Extended",
+        "value":500,
+    }
+    "slotType" : "schweller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2_extended", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_Trueno_N2": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sideskirt N2",
+        "value":500,
+    }
+    "slotType" : "schweller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["N2_sideskirts", ["corolla_body"]]
+   ],	
+}
+"cupholder": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Cupholder",
+        "value":180,
+    }
+    "slotType" : "cupholder",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["cupholder", ["corolla_body"]],
+  ],	
+}
+"tofu": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Tofubox",
+        "value":180,
+    }
+    "slotType" : "tofubox",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["tofubox", ["corolla_body"]],
+  ],	
+}
+"side_lettering_gts_white": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Side Lettering GTS White",
+        "value":180,
+    }
+    "slotType" : "side_lettering",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+        ["side_trim_1", ["corolla_body"]],
+        ["side_trim_4", ["corolla_body"]],
+        ["side_trim_2", ["coupe_door_L"]],
+        ["side_trim_5", ["coupe_door_R"]],
+        ["side_trim_3", ["AE86_fender_L"]],
+        ["side_trim_6", ["AE86_fender_R"]],
+  ],	
+}
+"side_lettering_gts_white_coupe": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Side Lettering GTS White",
+        "value":180,
+    }
+    "slotType" : "side_lettering_coupe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+        ["side_trim_1_coupe", ["corolla_body"]],
+        ["side_trim_4_coupe", ["corolla_body"]],
+        ["side_trim_2", ["coupe_door_L"]],
+        ["side_trim_5", ["coupe_door_R"]],
+        ["side_trim_3", ["AE86_fender_L"]],
+        ["side_trim_6", ["AE86_fender_R"]],
+  ],	
+}
+"side_lettering_gts_black": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Side Lettering GTS Black",
+        "value":180,
+    }
+    "slotType" : "side_lettering",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+        ["side_trim_1_b", ["corolla_body"]],
+        ["side_trim_4_b", ["corolla_body"]],
+        ["side_trim_2_b", ["coupe_door_L"]],
+        ["side_trim_5_b", ["coupe_door_R"]],
+        ["side_trim_3_b", ["AE86_fender_L"]],
+        ["side_trim_6_b", ["AE86_fender_R"]],
+  ],	
+}
+"side_lettering_gts_black_coupe": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Side Lettering GTS Black",
+        "value":180,
+    }
+    "slotType" : "side_lettering_coupe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+        ["side_trim_1_coupe_b", ["corolla_body"]],
+        ["side_trim_4_coupe_b", ["corolla_body"]],
+        ["side_trim_2_b", ["coupe_door_L"]],
+        ["side_trim_5_b", ["coupe_door_R"]],
+        ["side_trim_3_b", ["AE86_fender_L"]],
+        ["side_trim_6_b", ["AE86_fender_R"]],
+   ],	
+}
+}

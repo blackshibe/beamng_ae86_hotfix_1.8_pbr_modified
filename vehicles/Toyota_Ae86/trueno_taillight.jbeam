@@ -1,0 +1,833 @@
+{
+"coupe_taillight_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Kouki Trueno Right Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RR_Corolla", ["corolla_body"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"Corollalights", "deformMaterialDamaged":"light_dmg_corolla"},
+         ["Taillightglass_RR_Corolla", ["corolla_body"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["lowhighbeam" ,         "SPOTLIGHT"    , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.20},"deformGroup":"taillight_R_break"}],
+		["brake" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.25},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.36},"deformGroup":"taillight_R_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_R" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":-0.028},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":70, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":-0.45},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"deformGroup":"taillight_R_break"}],
+     ],
+}
+"coupe_taillight_R_old": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Zenki Trueno Right Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RR_Corolla", ["corolla_body"]],
+		 ["Taillightglass_RR_Corolla_old2", ["corolla_body"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RR_Corolla_old", ["corolla_body"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.5}],
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["lowhighbeam" ,         "SPOTLIGHT"    , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.20},"deformGroup":"taillight_R_break"}],
+		["brake" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.25},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":-0.245},"deformGroup":"taillight_R_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_R" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":-0.028},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":70, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":-0.45},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"deformGroup":"taillight_R_break"}],
+		
+		
+		  ],
+}
+"coupe_taillight_R_white": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Kouki Levin Right Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RR_Corolla", ["corolla_body"]],
+		 ["Taillightglass_RL_Corolla_old_white", ["corolla_body"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RL_Corolla_old_white3", ["corolla_body"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.5}],
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["lowhighbeam" ,         "SPOTLIGHT"    , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.20},"deformGroup":"taillight_R_break"}],
+		["brake" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.25},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":-0.245},"deformGroup":"taillight_R_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_R" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":-0.028},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":70, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":-0.45},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"deformGroup":"taillight_R_break"}],
+		
+		
+		  ],
+}
+"coupe_taillight_R_black": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"SR5 Right Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RR_Corolla", ["corolla_body"]],
+		 ["Taillightglass_RL_Corolla_sr5_r", ["corolla_body"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RL_Corolla_old_white3", ["corolla_body"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.5}],
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["lowhighbeam" ,         "SPOTLIGHT"    , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.20},"deformGroup":"taillight_R_break"}],
+		["brake" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.25},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":-0.245},"deformGroup":"taillight_R_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_R" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":-0.028},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":70, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":-0.45},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"deformGroup":"taillight_R_break"}],
+				  ],
+}
+"coupe_taillight_R_zenki": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Zenki Levin Right Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RR_Corolla", ["corolla_body"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RR_Corolla_old_zenki", ["corolla_body"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.5}],
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["lowhighbeam" ,         "SPOTLIGHT"    , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.20},"deformGroup":"taillight_R_break"}],
+		["brake" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":-0.25},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":-0.245},"deformGroup":"taillight_R_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_R" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":0, "z":-15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":-0.028},"deformGroup":"taillight_R_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":70, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":-0.45},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"deformGroup":"taillight_R_break"}],
+     ],
+}
+"coupe_taillight_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Kouki Trueno Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RL_Corollaa", ["corolla_body"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"Corollalights", "deformMaterialDamaged":"light_dmg_corolla"},
+         ["Taillightglass_RL_Corolla", ["corolla_body"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.5}],
+         {"deformGroup":""},
+        ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["brake" ,         "SPOTLIGHT"         , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.20},"deformGroup":"taillight_L_break"}],
+        ["lowhighbeam" ,         "SPOTLIGHT"       , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.25},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.36},"deformGroup":"taillight_L_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1                
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_L" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":0.028},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":0, "y":70, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":0.50},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"lightInnerAngle":30,"deformGroup":"taillight_L_break"}],
+		    ],
+}
+"coupe_taillight_L_old": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Zenki Trueno Left Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RL_Corollaa", ["corolla_body"]],
+		 ["Taillightglass_RL_Corolla_old2", ["corolla_body"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RL_Corolla_old", ["corolla_body"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.5}],
+         {"deformGroup":""},
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["brake" ,         "SPOTLIGHT"         , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.8, "z":0.3},"deformGroup":"taillight_L_break"}],
+        ["lowhighbeam" ,         "SPOTLIGHT"       , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.25},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":0.27},"deformGroup":"taillight_L_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1                
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_L" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":0.028},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":0, "y":70, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":0.50},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"lightInnerAngle":30,"deformGroup":"taillight_L_break"}],
+				    ],
+}
+"coupe_taillight_L_white": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Kouki Levin Left Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RL_Corollaa", ["corolla_body"]],
+		 ["Taillightglass_RL_Corolla_old_white2", ["corolla_body"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RL_Corolla_old_white4", ["corolla_body"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.5}],
+         {"deformGroup":""},
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["brake" ,         "SPOTLIGHT"         , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.8, "z":0.3},"deformGroup":"taillight_L_break"}],
+        ["lowhighbeam" ,         "SPOTLIGHT"       , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.25},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":0.27},"deformGroup":"taillight_L_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1                
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_L" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":0.028},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":0, "y":70, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":0.50},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"lightInnerAngle":30,"deformGroup":"taillight_L_break"}],
+				    ],
+}
+"coupe_taillight_L_black": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"SR5 Left Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RL_Corollaa", ["corolla_body"]],
+		 ["Taillightglass_RL_Corolla_sr5_l", ["corolla_body"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RL_Corolla_old_white4", ["corolla_body"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.5}],
+         {"deformGroup":""},
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["brake" ,         "SPOTLIGHT"         , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.8, "z":0.3},"deformGroup":"taillight_L_break"}],
+        ["lowhighbeam" ,         "SPOTLIGHT"       , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.25},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":0.27},"deformGroup":"taillight_L_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1                
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_L" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":0.028},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":0, "y":70, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":0.50},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"lightInnerAngle":30,"deformGroup":"taillight_L_break"}],
+						    ],
+}
+"coupe_taillight_L_zenki": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Zenki Levin Left Taillight",
+        "value":50,
+    }
+    "slotType" : "hatch_taillight_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Taillight_RL_Corollaa", ["corolla_body"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"Zenkilights", "deformMaterialDamaged":"light_dmg_corolla_old"},
+         ["Taillightglass_RL_Corolla_old_zenki", ["corolla_body"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.5}],
+         {"deformGroup":""},
+     ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":140
+            "lightBrightness":0.1
+            "lightRange":20
+            "lightColor":{"r":255, "g":50, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleBrakeLightFlare"
+            "flareScale":0.15
+        }
+		//taillight
+		["brake" ,         "SPOTLIGHT"         , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.8, "z":0.3},"deformGroup":"taillight_L_break"}],
+        ["lowhighbeam" ,         "SPOTLIGHT"       , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.7, "z":0.25},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":255, "b":200, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//reverselight
+		["reverse" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.9, "y":0.6, "z":0.27},"deformGroup":"taillight_L_break"}],
+		
+
+		{
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1                
+            "lightRange":30
+            "lightColor":{"r":255, "g":190, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//corner
+        ["signal_L" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":180, "y":0, "z":15} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.465, "y":0.7, "z":0.028},"deformGroup":"taillight_L_break"}],
+		
+		{
+            "lightColor":{"r":255, "g":255, "b":255, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.0
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":0, "y":70, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":1.2, "y":0.7, "z":0.50},"lightRange":0.4,"lightBrightness":5.8,"lightOuterAngle":100,"lightInnerAngle":30,"deformGroup":"taillight_L_break"}],
+		    ],
+}
+}

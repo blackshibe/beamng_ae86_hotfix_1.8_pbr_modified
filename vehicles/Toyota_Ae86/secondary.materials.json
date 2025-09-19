@@ -1,0 +1,5310 @@
+{
+	"Ae86_chrome": {
+		"name": "Ae86_chrome",
+		"mapTo": "chrome",
+		"class": "Material",
+		"persistentId": "28858f19-935f-4978-9c97-d9838f4bc000",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null"
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true
+	},
+	"Aluminum_Corolla": {
+		"name": "Aluminum_Corolla",
+		"mapTo": "Aluminum_Corolla",
+		"class": "Material",
+		"persistentId": "3b1b4723-ad88-47c4-b569-594d4d2a271b",
+		"Stages": [
+			{
+				"diffuseColor": [0.609000027, 0.609000027, 0.609000027, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"Aluminum_black": {
+		"name": "Aluminum_black",
+		"mapTo": "Aluminum_black",
+		"class": "Material",
+		"persistentId": "823bad79-d961-4604-94dd-78557e2ce487",
+		"Stages": [
+			{
+				"baseColorFactor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"baseColorMap": "vehicles/Toyota_Ae86/black.png",
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"baseColorFactor": [1, 1, 1, 0.423000008],
+				"baseColorMap": "vehicles/Toyota_Ae86/black.png"
+			},
+			{
+				"baseColorFactor": [1, 1, 1, 0.663999975],
+				"baseColorMap": "vehicles/Toyota_Ae86/black.png"
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"CelicaClock": {
+		"name": "CelicaClock",
+		"mapTo": "YotaDigiClock",
+		"class": "Material",
+		"persistentId": "362692c3-199e-4191-8735-88ce788a0023",
+		"Stages": [
+			{
+				"colorMap": "@CelicaClock",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"emissive": true,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"CelicaClock2": {
+		"name": "CelicaClock2",
+		"mapTo": "YotaDigiClock_bl",
+		"class": "Material",
+		"persistentId": "0720e806-abd8-4f8a-bdbf-8ee4ec6b8d84",
+		"Stages": [
+			{
+				"colorMap": "@CelicaClock2",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"emissive": true,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"CelicaClock_on": {
+		"name": "CelicaClock_on",
+		"mapTo": "YotaDigiClock_on",
+		"class": "Material",
+		"persistentId": "499f703e-e7b6-47b9-bc71-4894c8d6b3f8",
+		"Stages": [
+			{
+				"colorMap": "@CelicaClock",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"Corollalights": {
+		"name": "Corollalights",
+		"mapTo": "Corollalights",
+		"class": "Material",
+		"persistentId": "1e07c7c4-c60f-42c5-a456-0641c192697a",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"Corollalights_on": {
+		"name": "Corollalights_on",
+		"mapTo": "Corollalights_on",
+		"class": "Material",
+		"persistentId": "9109ad9d-66a5-4dd7-9b97-0ba6fab56bf0",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"Corollalights_on_intense": {
+		"name": "Corollalights_on_intense",
+		"mapTo": "Corollalights_on_intense",
+		"class": "Material",
+		"persistentId": "1a9ec901-55c5-4e7c-815a-ca10cb366d6b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"Glass_Grille": {
+		"name": "Glass_Grille",
+		"mapTo": "Glass_Grille",
+		"class": "Material",
+		"persistentId": "16e2f5b1-48bd-4224-8c28-2a9e5c249541",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/grille_glass.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/grille_glass.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/grille_glass.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"Gold": {
+		"name": "Gold",
+		"mapTo": "Gold",
+		"class": "Material",
+		"persistentId": "f81d4281-d48a-4155-a40d-b1f299bab3a3",
+		"Stages": [
+			{
+				"diffuseColor": [0.603999972, 0.347000003, 0.000597300008, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"ITB_color": {
+		"name": "ITB_color",
+		"mapTo": "ITB_color",
+		"class": "Material",
+		"persistentId": "d009a3c9-997e-4760-b31a-e34a5c3bef80",
+		"Stages": [
+			{
+				"baseColorFactor": [0.784313977, 0.00392200006, 0.00392200006, 1],
+				"baseColorMap": "vehicles/common/null",
+				"metallicFactor": 0.250999987,
+				"roughnessFactor": 0.65200001
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"Levinlights": {
+		"name": "Levinlights",
+		"mapTo": "Levinlights",
+		"class": "Material",
+		"persistentId": "774f7f2f-6e72-4d87-b081-709e14809197",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"Levinlights_on": {
+		"name": "Levinlights_on",
+		"mapTo": "Levinlights_on",
+		"class": "Material",
+		"persistentId": "63549f41-7083-4b48-8eec-d894341be941",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"Levinlights_on_intense": {
+		"name": "Levinlights_on_intense",
+		"mapTo": "Levinlights_on_intense",
+		"class": "Material",
+		"persistentId": "2d19f55d-4571-4f5b-bda7-5a9df5da5665",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_",
+		"class": "Material",
+		"persistentId": "4d837d9d-3d9e-402d-9890-0d86f9f04ff4",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"baseColorMap": "/vehicles/Toyota_Ae86/paint_b.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/paint_m.png",
+				"normalMap": "/vehicles/Toyota_Ae86/paint_n.png",
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"roughnessMap": "/vehicles/Toyota_Ae86/paint_r.png"
+			},
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"clearCoatFactor": 1,
+				"clearCoatMap": "/vehicles/Toyota_Ae86/paint_cc.png",
+				"colorPaletteMap": "/vehicles/Toyota_Ae86/paint_p.png",
+				"instanceDiffuse": true,
+				"metallicFactor": 1,
+				"metallicMap": "vehicles/common/null_n.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"normalMapUseUV": 1,
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/body_c.png",
+				"instanceDiffuse": true,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804
+			},
+			{}
+		],
+		"activeLayers": 2,
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"Matte__FF808080__env_12_spec_": {
+		"name": "Matte__FF808080__env_12_spec_",
+		"mapTo": "Matte__FF808080__env_12_spec_",
+		"class": "Material",
+		"persistentId": "4d837d9d-3d9e-402d-1890-0d86f9f04ff4",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"baseColorMap": "/vehicles/Toyota_Ae86/paint_b.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/paint_m.png",
+				"normalMap": "/vehicles/Toyota_Ae86/paint_n.png",
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"roughnessMap": "/vehicles/Toyota_Ae86/paint_r.png"
+			},
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"clearCoatFactor": 1,
+				"clearCoatMap": "/vehicles/Toyota_Ae86/paint_cc.png",
+				"colorPaletteMap": "/vehicles/Toyota_Ae86/paint_p.png",
+				"instanceDiffuse": true,
+				"metallicFactor": 1,
+				"metallicMap": "vehicles/common/null_n.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"normalMapUseUV": 1,
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/body_c.png",
+				"instanceDiffuse": true,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804
+			},
+			{}
+		],
+		"activeLayers": 2,
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.Drift": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Drift",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Drift",
+		"class": "Material",
+		"persistentId": "6b7dd080-7710-4a92-8d8f-f47efce76047",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Drift.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.Race": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Race",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Race",
+		"class": "Material",
+		"persistentId": "fcce32c8-1c29-4366-89c2-407fff309050",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Race.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally",
+		"class": "Material",
+		"persistentId": "59f1df8f-7b72-4508-8ea5-ab44cdadbf17",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Rally.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally2": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally2",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally2",
+		"class": "Material",
+		"persistentId": "4a495cf1-7a2e-4108-9553-3178cf899993",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Rally2.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally3": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally3",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Rally3",
+		"class": "Material",
+		"persistentId": "5d431aa1-ffb9-487e-a5bd-49a33c0be766",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/Rally3",
+				"roughnessFactor": 0
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.Tofu_Delivery": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Tofu_Delivery",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.Tofu_Delivery",
+		"class": "Material",
+		"persistentId": "f58252b2-2353-475e-b2ec-5b2c90157ea6",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "vehicles/Toyota_Ae86/paint_ao.png",
+				"baseColorMap": "/vehicles/Toyota_Ae86/paint_b.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/paint_m.png",
+				"normalMap": "vehicles/common/null_n",
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"roughnessFactor": 0.444999993,
+				"roughnessMap": "vehicles/Toyota_Ae86/paint_r.png"
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/Trueno_UV_tofu",
+				"clearCoatFactor": 1,
+				"colorPaletteMap": "vehicles/Toyota_Ae86/Trueno_UV_tofu_p",
+				"instanceDiffuse": true,
+				"metallicFactor": 0.5,
+				"normalMap": "vehicles/common/null_n"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"activeLayers": 2,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true,
+		"version": 1.5
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.black_trim_hatch": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.black_trim_hatch",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.black_trim_hatch",
+		"class": "Material",
+		"persistentId": "50ebe875-76a2-439f-96c8-ce758ee99fea",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"baseColorMap": "/vehicles/Toyota_Ae86/paint_b.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/paint_m.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"roughnessFactor": 0.444000006,
+				"roughnessMap": "/vehicles/Toyota_Ae86/paint_r.png"
+			},
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/black_trim_hatch.png",
+				"clearCoatFactor": 1,
+				"colorPaletteMap": "/vehicles/Toyota_Ae86/black_trim_hatch_p.png",
+				"instanceDiffuse": true,
+				"metallicFactor": 0.5,
+				"normalMap": "vehicles/common/null_n.png",
+				"roughnessMapUseUV": 1
+			},
+			{},
+			{}
+		],
+		"activeLayers": 2,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.elma_itasha": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.elma_itasha",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.elma_itasha",
+		"class": "Material",
+		"persistentId": "512c6998-311e-411f-801b-649cbe386773",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/elma_itasha"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.gawrgura": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.gawrgura",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.gawrgura",
+		"class": "Material",
+		"persistentId": "f886c090-9315-4b13-b265-f6bf2a84436e",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/gawrgura",
+				"roughnessFactor": 0
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.itsuki_livery": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.itsuki_livery",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.itsuki_livery",
+		"class": "Material",
+		"persistentId": "28dc91f0-470c-4fc7-8b24-e1e70234bc3d",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/itsuki_livery",
+				"roughnessFactor": 0
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.limited": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.limited",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.limited",
+		"class": "Material",
+		"persistentId": "a803f33e-26c8-486b-9ff0-b2503b9eb5ec",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_UV_black_limited.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.police": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.police",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.police",
+		"class": "Material",
+		"persistentId": "112985ab-b289-4860-bc4b-3e7c348116aa",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_UV_police.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"Matte__FFFFFFFF__prim_env_12_spec_.skin.sussy": {
+		"name": "Matte__FFFFFFFF__prim_env_12_spec_.skin.sussy",
+		"mapTo": "Matte__FFFFFFFF__prim_env_12_spec_.skin.sussy",
+		"class": "Material",
+		"persistentId": "9451fafe-dd3d-4a82-bca4-143c807eaa4d",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/sussy"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true
+	},
+	"Racingseats": {
+		"name": "Racingseats",
+		"mapTo": "Racingseats",
+		"class": "Material",
+		"persistentId": "55132871-8d6b-49a0-a0fe-189dbb281cea",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/leather.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"Silver": {
+		"name": "Silver",
+		"mapTo": "Silver",
+		"class": "Material",
+		"persistentId": "335f6861-eb53-40c0-be33-f27acb3872b6",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/silver.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.402321398,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/silver.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/silver.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"Toyota_Ae86_exhaust": {
+		"name": "Toyota_Ae86_exhaust",
+		"mapTo": "Toyota_Ae86_exhaust",
+		"class": "Material",
+		"persistentId": "36d2cff3-6b14-4070-a1db-41d13a875fda",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Toyota_Ae86_exhaust.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"Trueno_Badge": {
+		"name": "Trueno_Badge",
+		"mapTo": "Trueno_Badge",
+		"class": "Material",
+		"persistentId": "6677acca-a05e-4de5-bc7f-82c0bc62a0ff",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badges.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badges.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badges.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"Trueno_Badge_bl": {
+		"name": "Trueno_Badge_bl",
+		"mapTo": "Trueno_Badge_bl",
+		"class": "Material",
+		"persistentId": "44d44fc9-1062-4fba-a3f0-12e9194f6447",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badges_bl.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badges_bl.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badges_bl.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"Zenkilights": {
+		"name": "Zenkilights",
+		"mapTo": "Zenkilights",
+		"class": "Material",
+		"persistentId": "ce1c1fcd-3fd7-4f1a-9d21-6ad401fa2a8b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/zenki_taillights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"Zenkilights_on": {
+		"name": "Zenkilights_on",
+		"mapTo": "Zenkilights_on",
+		"class": "Material",
+		"persistentId": "7988073e-22e8-4efa-bd02-ae964afe91f4",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"Zenkilights_on_intense": {
+		"name": "Zenkilights_on_intense",
+		"mapTo": "Zenkilights_on_intense",
+		"class": "Material",
+		"persistentId": "de5fd29d-de6d-4fe4-9e45-504a5e0828e1",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"_quick_releasematerial__68": {
+		"name": "_quick_releasematerial__68",
+		"mapTo": "_quick_releasematerial__68",
+		"class": "Material",
+		"persistentId": "a5664ac8-a7d0-4056-b46e-d32e84c6561b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/D1Spec_RedBlack.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"at": {
+		"name": "at",
+		"mapTo": "at",
+		"class": "Material",
+		"persistentId": "c9386f54-cec7-4e16-bfbe-e399aeffae6c",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/at.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/at.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"backfire": {
+		"name": "backfire",
+		"mapTo": "backfire",
+		"class": "Material",
+		"persistentId": "dd3a90b2-5029-4a29-a57d-59f3af528aa9",
+		"Stages": [
+			{
+				"animFlags": 16,
+				"colorMap": "art/shapes/particles/animation_antilag.png",
+				"emissive": true,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"sequenceFramePerSec": 60,
+				"sequenceSegmentSize": 0.015625,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "AddAlpha"
+	},
+	"bl": {
+		"name": "bl",
+		"mapTo": "bl",
+		"class": "Material",
+		"persistentId": "9add315f-79eb-4d7b-ba98-656c376bbe02",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/redstripe.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/redstripe.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/redstripe.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"black_gloss_R": {
+		"name": "black_gloss_R",
+		"mapTo": "black_gloss_R",
+		"class": "Material",
+		"persistentId": "41dd7227-41e6-4bb2-9b13-a3f6c5edf120",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/blacko_geeteearu.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"blackbump": {
+		"name": "blackbump",
+		"mapTo": "blackbump",
+		"class": "Material",
+		"persistentId": "83d4b29d-0882-40b0-92c9-6a6d6ff78802",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"baseColorMap": "/vehicles/Toyota_Ae86/paint_b.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/paint_m.png",
+				"normalMap": "/vehicles/Toyota_Ae86/paint_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"roughnessMap": "/vehicles/Toyota_Ae86/paint_r.png"
+			},
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/paint_ao.png",
+				"clearCoatFactor": 1,
+				"clearCoatMap": "/vehicles/Toyota_Ae86/paint_cc.png",
+				"colorPaletteMap": "/vehicles/Toyota_Ae86/body_red_green.png",
+				"instanceDiffuse": true,
+				"metallicFactor": 1,
+				"metallicMap": "vehicles/common/null_n.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"normalMapUseUV": 1,
+				"opacityMap": "/vehicles/Toyota_Ae86/paint_c.png",
+				"pixelSpecular": true
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/body_c.png",
+				"colorPaletteMap": "vehicles/Toyota_Ae86/body_red_green.png",
+				"instanceDiffuse": true,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804
+			},
+			{}
+		],
+		"activeLayers": 2,
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"blackbump.skin.Drift": {
+		"name": "blackbump.skin.Drift",
+		"mapTo": "blackbump.skin.Drift",
+		"class": "Material",
+		"persistentId": "ca91783a-78fc-4bdc-9998-9d8862f2882e",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Drift.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"blackbump.skin.Race": {
+		"name": "blackbump.skin.Race",
+		"mapTo": "blackbump.skin.Race",
+		"class": "Material",
+		"persistentId": "e6dd415e-87d4-407f-b3d2-fa0945cbd7ad",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Race.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"blackbump.skin.Rally": {
+		"name": "blackbump.skin.Rally",
+		"mapTo": "blackbump.skin.Rally",
+		"class": "Material",
+		"persistentId": "8149609a-72db-4ee7-ad92-da7062226033",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Rally.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"blackbump.skin.Rally3": {
+		"name": "blackbump.skin.Rally3",
+		"mapTo": "blackbump.skin.Rally3",
+		"class": "Material",
+		"persistentId": "f239a9f5-29da-405f-a40c-f6715b553b9d",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/Rally3",
+				"roughnessFactor": 0
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"blackbump.skin.elma_itasha": {
+		"name": "blackbump.skin.elma_itasha",
+		"mapTo": "blackbump.skin.elma_itasha",
+		"class": "Material",
+		"persistentId": "68097927-d5c1-424c-a67b-6779616c2e2d",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/elma_itasha"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true
+	},
+	"blackbump.skin.gawrgura": {
+		"name": "blackbump.skin.gawrgura",
+		"mapTo": "blackbump.skin.gawrgura",
+		"class": "Material",
+		"persistentId": "3283e23f-2664-4c60-9a7a-1bfb3f6c7b36",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/gawrgura"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true
+	},
+	"blackbump.skin.limited": {
+		"name": "blackbump.skin.limited",
+		"mapTo": "blackbump.skin.limited",
+		"class": "Material",
+		"persistentId": "82e116ff-f19f-4ec4-a79e-ed2470b7df56",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_UV_black_limited.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"blackbump.skin.police": {
+		"name": "blackbump.skin.police",
+		"mapTo": "blackbump.skin.police",
+		"class": "Material",
+		"persistentId": "be91c540-9402-46b5-8af8-6cfcf9a25207",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_UV_police.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"blue": {
+		"name": "blue",
+		"mapTo": "blue",
+		"class": "Material",
+		"persistentId": "6142212c-2a95-40cb-90f5-8176d5470bea",
+		"Stages": [
+			{
+				"diffuseColor": [0, 0.340000004, 1, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"brake_light_lens": {
+		"name": "brake_light_lens",
+		"mapTo": "brake_light_lens",
+		"class": "Material",
+		"persistentId": "4fa36275-7b75-463c-82ef-09953d0016d5",
+		"Stages": [
+			{
+				"baseColorFactor": [0.784313977, 0.784313977, 0.784313977, 1],
+				"baseColorMap": "vehicles/common/glass_base",
+				"metallicFactor": 0.150000006,
+				"normalMap": "/vehicles/Toyota_Ae86/brake_light_lens_n",
+				"opacityFactor": 0.400999993,
+				"roughnessFactor": 0.300000012
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"translucent": true,
+		"translucentBlendOp": "PreMulAlpha",
+		"version": 1.5
+	},
+	"bumperlight_lens": {
+		"name": "bumperlight_lens",
+		"mapTo": "bumperlight_lens",
+		"class": "Material",
+		"persistentId": "312e597b-21c1-4de3-9266-52bcc776fd83",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/Trueno_lights",
+				"metallicFactor": 0.200000003,
+				"opacityFactor": 0.912999988
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"translucent": true,
+		"translucentZWrite": true,
+		"version": 1.5
+	},
+	"buttons": {
+		"name": "buttons",
+		"mapTo": "buttons",
+		"class": "Material",
+		"persistentId": "0c62e759-6d09-45a0-b678-d661244425df",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"buttons_bl": {
+		"name": "buttons_bl",
+		"mapTo": "buttons_bl",
+		"class": "Material",
+		"persistentId": "bf0b6d5f-de9a-4afb-9fa9-1c54217f16f9",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"carbon_hood": {
+		"name": "carbon_hood",
+		"mapTo": "carbon_hood",
+		"class": "Material",
+		"persistentId": "ac57d6f6-daac-44ae-9eef-6395289bf161",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "vehicles/common/null_n.png",
+				"baseColorFactor": [0.607842982, 0.607842982, 0.607842982, 0.396077991],
+				"detailMap": "/vehicles/Toyota_Ae86/4K-carbon_fiber-diffuse.jpg",
+				"detailScale": [7, 7],
+				"metallicFactor": 1,
+				"normalMap": "vehicles/common/null_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.0500000007
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle",
+		"version": 1.5
+	},
+	"carbon_hood_green": {
+		"name": "carbon_hood_green",
+		"mapTo": "carbon_hood_green",
+		"class": "Material",
+		"persistentId": "2a736ccb-1bc8-41d2-98b5-74a5ade86b27",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "vehicles/common/null_n.png",
+				"baseColorFactor": [0.607842982, 1, 0.607842982, 0.396077991],
+				"detailMap": "/vehicles/Toyota_Ae86/4K-carbon_fiber-diffuse.jpg",
+				"detailScale": [7, 7],
+				"metallicFactor": 1,
+				"roughnessFactor": 0.0489999987
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"carero": {
+		"name": "carero",
+		"mapTo": "carero",
+		"class": "Material",
+		"persistentId": "51a9079f-4c0d-48f0-a554-f9135362fc9c",
+		"Stages": [
+			{
+				"baseColorFactor": [1, 1, 1, 0.600000024],
+				"baseColorMap": "vehicles/Toyota_Ae86/carero.png",
+				"opacityMap": "vehicles/Toyota_Ae86/carero.png",
+				"roughnessFactor": 0.722649872
+			},
+			{
+				"baseColorFactor": [0, 0, 0, 0],
+				"baseColorMap": "vehicles/Toyota_Ae86/carero.png",
+				"emissive": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"version": 1.5
+	},
+	"carpet_corolla": {
+		"name": "carpet_corolla",
+		"mapTo": "carpet_corolla",
+		"class": "Material",
+		"persistentId": "a716607c-5e07-4fa7-94fe-6cfbcc7996b7",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/carpetfloor.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/carpetfloor.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"carpet_corolla1": {
+		"name": "carpet_corolla1",
+		"mapTo": "carpet_corolla1",
+		"class": "Material",
+		"persistentId": "dd63f2ed-2da2-44bd-93e8-5270530fe597",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/carpet.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/carpet.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"chrome2": {
+		"name": "chrome2",
+		"mapTo": "chrome2",
+		"class": "Material",
+		"persistentId": "6202dbe8-7f5b-4ebd-ab7d-6582a005a711",
+		"Stages": [
+			{
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"click_off": {
+		"name": "click_off",
+		"class": "SFXProfile",
+		"persistentId": "05f6260a-e36e-4b6d-be80-21cf19f8868f",
+		"description": "AudioMaster",
+		"fileName": "vehicles/Toyota_Ae86/sounds/click_off.wav"
+	},
+	"click_on": {
+		"name": "click_on",
+		"class": "SFXProfile",
+		"persistentId": "acd81fb1-4d82-471f-b14f-53faae438175",
+		"description": "AudioMaster",
+		"fileName": "vehicles/Toyota_Ae86/sounds/click_on.wav"
+	},
+	"color": {
+		"name": "color",
+		"mapTo": "color",
+		"class": "Material",
+		"persistentId": "74f4f4a4-4aa2-418c-97e8-055a22125058",
+		"Stages": [
+			{
+				"diffuseColor": [0.0529999994, 0.0410000011, 0.142000005, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"common_mirror_generic": {
+		"name": "common_mirror_generic",
+		"mapTo": "common_mirror_generic",
+		"class": "Material",
+		"persistentId": "c3537d4a-8356-4e24-a7ad-f0f067dfa0c1",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/sty.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/sty.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"controlpanel": {
+		"name": "controlpanel",
+		"mapTo": "controlpanel",
+		"class": "Material",
+		"persistentId": "7cd52f36-7a27-44ef-9efa-86d35a08dc19",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/cp.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/cp.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"cool": {
+		"name": "cool",
+		"mapTo": "cool",
+		"class": "Material",
+		"persistentId": "e9e9c2d3-5ebe-4b08-8671-3aa555a81c4d",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/radiator.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"corolla_cone_intake": {
+		"name": "corolla_cone_intake",
+		"mapTo": "corolla_cone_intake",
+		"class": "Material",
+		"persistentId": "e6ccf97d-856f-49de-84c6-6c23be427788",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null",
+				"diffuseColor": [0.705882013, 0.00392200006, 0.00392200006, 1]
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"corolla_exhaustflame": {
+		"name": "corolla_exhaustflame",
+		"mapTo": "corolla_exhaustflame",
+		"class": "Material",
+		"persistentId": "96fa7022-e184-436c-a6a0-3d9e615ccb24",
+		"Stages": [{}, {}, {}, {}]
+	},
+	"coupe": {
+		"name": "coupe",
+		"mapTo": "coupe",
+		"class": "Material",
+		"persistentId": "03e7e498-4570-4ce5-8d35-cf90b7456a88",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"normalMap": "vehicles/Toyota_Ae86/coupe_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/coupe_d.png",
+				"normalMap": "vehicles/Toyota_Ae86/coupe_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/coupe_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/coupe_c.png",
+				"instanceDiffuse": true,
+				"normalMap": "vehicles/Toyota_Ae86/coupe_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/Toyota_Ae86/coupe_s.png",
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"cupholder": {
+		"name": "cupholder",
+		"mapTo": "cupholder",
+		"class": "Material",
+		"persistentId": "6f9b84a0-af7a-4dd7-b682-32bd227387d8",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/cupholder.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/cupholder.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/cupholder.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None"
+	},
+	"dark": {
+		"name": "dark",
+		"mapTo": "dark",
+		"class": "Material",
+		"persistentId": "8c558d1a-4564-4622-9a0a-bdd1cbcc0a6f",
+		"Stages": [
+			{
+				"baseColorFactor": [0.0799999982, 0.0799999982, 0.0799999982, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"emergency_lights_corolla_on": {
+		"name": "emergency_lights_corolla_on",
+		"mapTo": "emergency_lights_corolla_on",
+		"class": "Material",
+		"persistentId": "1e94a330-daa7-4421-8a15-539e3e5db5c5",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Warninglights_Corolla.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Warninglights_Corolla.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"engine_corolla": {
+		"name": "engine_corolla",
+		"mapTo": "engine_corolla",
+		"class": "Material",
+		"persistentId": "3a22e2bf-31f0-44ba-a9d9-8865222db0f2",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/coupe_engine_d.png",
+				"normalMap": "vehicles/Toyota_Ae86/coupe_engine_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/coupe_engine_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"engine_corolla2": {
+		"name": "engine_corolla2",
+		"mapTo": "engine_corolla2",
+		"class": "Material",
+		"persistentId": "4d630f50-c1c9-47a0-8789-09c91f95554b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/coupe_engine_d.png",
+				"normalMap": "vehicles/Toyota_Ae86/coupe_engine_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/coupe_engine_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"engine_wires": {
+		"name": "engine_wires",
+		"mapTo": "engine_wires",
+		"class": "Material",
+		"persistentId": "0227e87a-34a0-4415-9bc8-322865fb466b",
+		"Stages": [
+			{
+				"diffuseColor": [1, 0, 0, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"etki": {
+		"name": "etki",
+		"mapTo": "etki",
+		"class": "Material",
+		"persistentId": "8d9b8c76-0c37-449f-adcd-7df1d4fa46e6",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"normalMap": "vehicles/Toyota_Ae86/etki_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/etki_d.png",
+				"normalMap": "vehicles/Toyota_Ae86/etki_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/etki_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/etki_c.png",
+				"instanceDiffuse": true,
+				"normalMap": "vehicles/Toyota_Ae86/etki_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/Toyota_Ae86/etki_s.png",
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"etki_intcarpet": {
+		"name": "etki_intcarpet",
+		"mapTo": "etki_intcarpet",
+		"class": "Material",
+		"persistentId": "cd56e20d-6cfe-4d32-9bb0-163e4b3a48a3",
+		"Stages": [
+			{
+				"baseColorFactor": [0.0941179991, 0.0941179991, 0.0941179991, 1],
+				"normalMap": "vehicles/Toyota_Ae86/etki_intcarpet_n.png"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"version": 1.5
+	},
+	"foglight_covers": {
+		"name": "foglight_covers",
+		"mapTo": "foglight_covers",
+		"class": "Material",
+		"persistentId": "1fcc4861-c2aa-486f-bcd6-798225766c79",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/levin_headlights.png"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true
+	},
+	"front_brake_light": {
+		"name": "front_brake_light",
+		"mapTo": "front_brake_light",
+		"class": "Material",
+		"persistentId": "5bce3c6a-8c79-414c-ac5c-9a7b4301875a",
+		"Stages": [
+			{
+				"baseColorFactor": [1, 0.00392200006, 0.00392200006, 1],
+				"baseColorMap": "vehicles/common/null",
+				"metallicFactor": 0.749000013,
+				"roughnessFactor": 0.5
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"front_brake_light_on": {
+		"name": "front_brake_light_on",
+		"mapTo": "front_brake_light_on",
+		"class": "Material",
+		"persistentId": "c0283ef1-b824-4047-b67a-7a62bd9348df",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/front_brake_light_glow",
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1, 0.00392200006, 0.00392200006]
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"front_brake_light_on_intense": {
+		"name": "front_brake_light_on_intense",
+		"mapTo": "front_brake_light_on_intense",
+		"class": "Material",
+		"persistentId": "8d04ee45-1391-440b-afcf-566dcc479613",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/front_brake_light_glow",
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1, 0.0196080003, 0.0196080003]
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"gauge_smiths": {
+		"name": "gauge_smiths",
+		"mapTo": "gauge_smiths",
+		"class": "Material",
+		"persistentId": "f06db62c-f179-4b8e-8b89-c3192814ee7c",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/tacho2.png"
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"glass_clear_corolla": {
+		"name": "glass_clear_corolla",
+		"mapTo": "glass_clear_corolla",
+		"class": "Material",
+		"persistentId": "acd95a98-86e9-4012-afb3-6026a80f327f",
+		"Stages": [{}, {}, {}, {}]
+	},
+	"glass_corolla": {
+		"name": "glass_corolla",
+		"mapTo": "glass_corolla",
+		"class": "Material",
+		"persistentId": "31deb220-2a6d-4984-b361-e13100814366",
+		"Stages": [
+			{
+				"baseColorFactor": [0, 0, 0, 1],
+				"baseColorMap": "vehicles/Toyota_Ae86/glass.png",
+				"opacityFactor": 0.335000008,
+				"roughnessFactor": 0,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"baseColorFactor": [1, 1, 1, 0.423000008],
+				"baseColorMap": "vehicles/Toyota_Ae86/glass.png"
+			},
+			{
+				"baseColorFactor": [1, 1, 1, 0.663999975],
+				"baseColorMap": "vehicles/Toyota_Ae86/glass.png"
+			},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"version": 1.5
+	},
+	"glass_corolla_dmg": {
+		"name": "glass_corolla_dmg",
+		"mapTo": "glass_corolla_dmg",
+		"class": "Material",
+		"persistentId": "7965df96-872d-4dff-9525-fc1db8da68b6",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass_dmg.png",
+				"diffuseColor": [1, 1, 1, 1.5],
+				"normalMap": "vehicles/common/glass_dmg_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/glass_dmg.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/glass_dmg_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.75],
+				"normalMap": "vehicles/common/glass_dmg_n.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/glass_dmg_s.png"
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"glass_corolla_int": {
+		"name": "glass_corolla_int",
+		"mapTo": "glass_corolla_int",
+		"class": "Material",
+		"persistentId": "822ebc4c-207f-4363-bba9-2578680f87a0",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"glass_gauges": {
+		"name": "glass_gauges",
+		"mapTo": "glass_gauges",
+		"class": "Material",
+		"persistentId": "cb049fc7-d393-4a99-83de-420ae3b5b7a0",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass_gauges.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass_gauges.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass_gauges.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"glass_levin_int": {
+		"name": "glass_levin_int",
+		"mapTo": "glass_levin_int",
+		"class": "Material",
+		"persistentId": "169a9ec1-0ba7-4387-978d-c186eaa73cc7",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/glass.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"gold_corolla": {
+		"name": "gold_corolla",
+		"mapTo": "gold_corolla",
+		"class": "Material",
+		"persistentId": "23e93434-1ced-4d64-85a1-73e7b3bb0c47",
+		"Stages": [
+			{
+				"baseColorFactor": [1, 0.843137026, 0, 1],
+				"baseColorMap": "vehicles/common/null.png",
+				"roughnessFactor": 0
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"green": {
+		"name": "green",
+		"mapTo": "green",
+		"class": "Material",
+		"persistentId": "b13a5928-5dd1-4d44-99c2-e1d6d7cc2258",
+		"Stages": [
+			{
+				"diffuseColor": [0.00100000005, 0.25999999, 0.0810000002, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"gtslights_good": {
+		"name": "gtslights_good",
+		"mapTo": "gtslights_good",
+		"class": "Material",
+		"persistentId": "61df15c1-75fb-493c-bf88-710bac218c56",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/indicator_gts.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"gtslights_good_dmg": {
+		"name": "gtslights_good_dmg",
+		"mapTo": "gtslights_good_dmg",
+		"class": "Material",
+		"persistentId": "cf50e550-a91b-4216-9d2a-77978229b796",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts_dmg.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"gtslights_good_on": {
+		"name": "gtslights_good_on",
+		"mapTo": "gtslights_good_on",
+		"class": "Material",
+		"persistentId": "82e1f9b2-af4e-4b2e-89cc-29bcd61076f4",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/indicator_gts_g.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"headlamp": {
+		"name": "headlamp",
+		"mapTo": "headlamp",
+		"class": "Material",
+		"persistentId": "c56def2c-b9a7-46e6-bc63-b763438420dc",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"normalMap": "vehicles/common/null_n"
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true
+	},
+	"headlamp_highbeam": {
+		"name": "headlamp_highbeam",
+		"mapTo": "headlamp_highbeam",
+		"class": "Material",
+		"persistentId": "41f9a494-6fc8-421d-9ec5-da040ba2f748",
+		"Stages": [
+			{
+				"baseColorMap": "vehicles/common/null",
+				"metallicFactor": 1,
+				"roughnessFactor": 0.200000003
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"headlamp_on": {
+		"name": "headlamp_on",
+		"mapTo": "headlamp_on",
+		"class": "Material",
+		"persistentId": "ddd01749-0e51-40cc-a052-1bca06d9c249",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/headlight_on",
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1, 1, 0.627451003],
+				"normalMap": "vehicles/common/null_n",
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"castShadows": false
+	},
+	"headlamp_on_intense": {
+		"name": "headlamp_on_intense",
+		"mapTo": "headlamp_on_intense",
+		"class": "Material",
+		"persistentId": "827692ae-68be-41ee-a43c-628417ca8dd7",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/headlight_on",
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1, 1, 0.647059023],
+				"normalMap": "vehicles/common/null_n",
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"castShadows": false
+	},
+	"headlamps": {
+		"name": "headlamps",
+		"mapTo": "headlamps",
+		"class": "Material",
+		"persistentId": "6145d4e6-2b6e-4c9f-ac7c-9d42c93f548c",
+		"Stages": [{}, {}, {}, {}]
+	},
+	"headlight_bulb": {
+		"name": "headlight_bulb",
+		"mapTo": "headlight_bulb",
+		"class": "Material",
+		"persistentId": "7f719fdb-73a3-4763-83c4-382169606053",
+		"Stages": [
+			{
+				"baseColorFactor": [0.784313977, 0.784313977, 0.784313977, 1],
+				"baseColorMap": "vehicles/common/glass_base",
+				"metallicFactor": 1
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"translucent": true,
+		"translucentBlendOp": "Add",
+		"version": 1.5
+	},
+	"headlight_bulb_on": {
+		"name": "headlight_bulb_on",
+		"mapTo": "headlight_bulb_on",
+		"class": "Material",
+		"persistentId": "44007d4c-9505-48d9-bd5a-a5fefb3502a3",
+		"Stages": [
+			{
+				"emissive": true,
+				"glow": true
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"headlight_bulb_on_intense": {
+		"name": "headlight_bulb_on_intense",
+		"mapTo": "headlight_bulb_on_intense",
+		"class": "Material",
+		"persistentId": "328ad0db-f47a-47bc-93aa-f9496bfb7127",
+		"Stages": [
+			{
+				"emissive": true,
+				"glow": true
+			},
+			{},
+			{},
+			{}
+		],
+		"castShadows": false
+	},
+	"headlight_fix": {
+		"name": "headlight_fix",
+		"mapTo": "headlight_fix",
+		"class": "Material",
+		"persistentId": "31c93d2d-e25e-473b-92d4-91d07e8c0203",
+		"Stages": [
+			{
+				"baseColorMap": "vehicles/common/null",
+				"metallicFactor": 1,
+				"roughnessFactor": 0.444999993
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"headlight_fix_on": {
+		"name": "headlight_fix_on",
+		"mapTo": "headlight_fix_on",
+		"class": "Material",
+		"persistentId": "6d84c31b-91a9-482c-a01d-439829fd0bc3",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null",
+				"emissive": true,
+				"glow": true
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"headlight_fix_on_intense": {
+		"name": "headlight_fix_on_intense",
+		"mapTo": "headlight_fix_on_intense",
+		"class": "Material",
+		"persistentId": "2b242df3-2808-4072-b009-02f961264cf0",
+		"Stages": [
+			{
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1.17647099, 1.17647099, 1.17647099]
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"headlight_lens": {
+		"name": "headlight_lens",
+		"mapTo": "headlight_lens",
+		"class": "Material",
+		"persistentId": "1f7f4bf6-0b6d-46a3-9aee-c39813b430f6",
+		"Stages": [
+			{
+				"baseColorFactor": [1, 1.05097997, 1, 1],
+				"baseColorMap": "vehicles/common/glass_base.png",
+				"detailNormalMap": "/vehicles/Toyota_Ae86/headlightlens_n.png",
+				"detailNormalMapStrength": 0.5,
+				"metallicFactor": 0.400999993,
+				"normalDetailMapUseUV": 1,
+				"normalMap": "/vehicles/Toyota_Ae86/headlightlens_n.png",
+				"opacityFactor": 0.400999993,
+				"roughnessFactor": 0.850000024
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "PreMulAlpha",
+		"version": 1.5
+	},
+	"headlight_lens_on": {
+		"name": "headlight_lens_on",
+		"mapTo": "headlight_lens_on",
+		"class": "Material",
+		"persistentId": "5a784f79-7989-4472-8f16-48ba8bc36aca",
+		"Stages": [
+			{
+				"baseColorFactor": [1, 1.05097997, 1, 1],
+				"baseColorMap": "/vehicles/common/glass_base.png",
+				"metallicFactor": 0.400999993,
+				"normalMap": "/vehicles/Toyota_Ae86/headlightlens_n.png",
+				"roughnessFactor": 0.850000024
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"translucent": true,
+		"translucentBlendOp": "Add",
+		"version": 1.5
+	},
+	"headlight_lens_on_intense": {
+		"name": "headlight_lens_on_intense",
+		"mapTo": "headlight_lens_on_intense",
+		"class": "Material",
+		"persistentId": "ed91fe78-3041-4d6b-b515-3036e973e420",
+		"Stages": [
+			{
+				"baseColorFactor": [1, 1.05097997, 1, 1],
+				"baseColorMap": "/vehicles/common/glass_base.png",
+				"metallicFactor": 0.400999993,
+				"normalMap": "/vehicles/Toyota_Ae86/headlightlens_n.png",
+				"roughnessFactor": 0.850000024
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"translucent": true,
+		"translucentBlendOp": "Add",
+		"version": 1.5
+	},
+	"headlightlens_dmg": {
+		"name": "headlightlens_dmg",
+		"mapTo": "headlightlens_dmg",
+		"class": "Material",
+		"persistentId": "11e74da3-3599-4ab7-b8a3-2398be53fc3d",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/headlightlens_dmg",
+				"diffuseColor": [1, 1.05097997, 1, 1],
+				"normalMap": "/vehicles/Toyota_Ae86/headlightlens_dmg_n",
+				"opacityMap": "/vehicles/Toyota_Ae86/headlightlens_dmg",
+				"roughnessFactor": 0.850000024
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"translucent": true
+	},
+	"headliner": {
+		"name": "headliner",
+		"mapTo": "headliner",
+		"class": "Material",
+		"persistentId": "b3a4f9c7-0c7f-4e80-acbe-fba6187adb9c",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/4K-fabric_13-ao.jpg",
+				"baseColorFactor": [1, 1, 1, 0.600000024],
+				"baseColorMap": "/vehicles/Toyota_Ae86/4K-fabric_13-diffuse.jpg",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/Toyota_Ae86/4K-fabric_13-specular.jpg",
+				"normalMap": "/vehicles/Toyota_Ae86/4K-fabric_13-normal.jpg",
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"innerrim": {
+		"name": "innerrim",
+		"mapTo": "innerrim",
+		"class": "Material",
+		"persistentId": "8b3740fb-5c0f-4395-b816-4bf811773b38",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/STEER_HR2_Grey.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"intercooler_er1": {
+		"name": "intercooler_er1",
+		"mapTo": "intercooler_er1",
+		"class": "Material",
+		"persistentId": "a51f5dd4-b1d5-4614-ae48-ff1b231899ec",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/intercooler.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"interior__spec_": {
+		"name": "interior__spec_",
+		"mapTo": "interior__spec_",
+		"class": "Material",
+		"persistentId": "e8d7d0de-52a0-4e3d-874a-4e3613dc2471",
+		"Stages": [
+			{
+				"baseColorFactor": [0.100000001, 0.100000001, 0.100000001, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"leather_corolla": {
+		"name": "leather_corolla",
+		"mapTo": "leather_corolla",
+		"class": "Material",
+		"persistentId": "ddd58c92-c3a7-414b-b390-88564ee9f394",
+		"Stages": [
+			{
+				"baseColorFactor": [0.392156988, 0.392156988, 0.392156988, 1],
+				"baseColorMap": "vehicles/Toyota_Ae86/softtouch.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.616999984
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/softtouch.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/softtouch.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"leuchte": {
+		"name": "leuchte",
+		"mapTo": "leuchte_on",
+		"class": "Material",
+		"persistentId": "9dc138ea-b11f-44aa-b16d-89a8b3c6b643",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1],
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1.17647099, 1.17647099, 1.17647099]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"leuchte_bl": {
+		"name": "leuchte_bl",
+		"mapTo": "leuchte_bl_on",
+		"class": "Material",
+		"persistentId": "4bbe6b05-927e-42fa-aa71-54cb6dc8c17a",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1],
+				"emissive": true,
+				"glow": true,
+				"glowFactor": [1.17647099, 1.17647099, 1.17647099]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"leuchte_bl_on": {
+		"name": "leuchte_bl_on",
+		"mapTo": "leuchte_bl",
+		"class": "Material",
+		"persistentId": "1395eaef-2ad8-4fc1-9ee7-ce7654553d0e",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_bl_g.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"leuchte_on": {
+		"name": "leuchte_on",
+		"mapTo": "leuchte",
+		"class": "Material",
+		"persistentId": "c6dc6176-26a6-44be-a335-cc9356cc0276",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_g.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"levin_headlight_lens": {
+		"name": "levin_headlight_lens",
+		"mapTo": "levin_headlight_lens",
+		"class": "Material",
+		"persistentId": "93488c1c-4b59-41d4-882d-899fde41f4dd",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/Toyota_Ae86/levin_headlights.png",
+				"metallicFactor": 1
+			},
+			{},
+			{},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"translucent": true,
+		"translucentBlendOp": "Add",
+		"version": 1.5
+	},
+	"levin_headlights": {
+		"name": "levin_headlights",
+		"mapTo": "levin_headlights",
+		"class": "Material",
+		"persistentId": "0dc0bab9-2b4e-44ee-88bd-fefdc643bc87",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"light_dmg_corolla": {
+		"name": "light_dmg_corolla",
+		"mapTo": "light_dmg_corolla",
+		"class": "Material",
+		"persistentId": "9b5f327a-2567-48b0-8ee3-d8f190d645e4",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_dmg.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"light_dmg_corolla_old": {
+		"name": "light_dmg_corolla_old",
+		"mapTo": "light_dmg_corolla_old",
+		"class": "Material",
+		"persistentId": "1bce9ec6-b733-4881-a920-0f9bcca851cd",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_dmg.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"light_dmg_levin": {
+		"name": "light_dmg_levin",
+		"mapTo": "light_dmg_levin",
+		"class": "Material",
+		"persistentId": "b4761afd-e9d4-46c6-b330-a0a372542da5",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights_dmg.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_headlights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"light_dmg_levin2": {
+		"name": "light_dmg_levin2",
+		"mapTo": "light_dmg_levin2",
+		"class": "Material",
+		"persistentId": "68b360e8-ef34-4ee3-aa6b-46ed4915db75",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights_dmg.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"makeitblack": {
+		"name": "makeitblack",
+		"mapTo": "makeitblack",
+		"class": "Material",
+		"persistentId": "f6fe0176-46d8-4fcf-a97b-2f7440226ed4",
+		"Stages": [
+			{
+				"baseColorFactor": [0.0500000007, 0.0500000007, 0.0500000007, 1],
+				"metallicFactor": 0.31400001,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"misc2__spec_": {
+		"name": "misc2__spec_",
+		"mapTo": "misc2__spec_",
+		"class": "Material",
+		"persistentId": "9f08a194-0360-4a16-913f-30be165b0aa1",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"moar_lights": {
+		"name": "moar_lights",
+		"mapTo": "moar_lights",
+		"class": "Material",
+		"persistentId": "71bd9317-fc3f-4664-845e-049dee5d955e",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"moar_lights_on": {
+		"name": "moar_lights_on",
+		"mapTo": "moar_lights_on",
+		"class": "Material",
+		"persistentId": "314a4aee-9ce3-4b62-b060-77dfba3fb784",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights_g.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"moar_lights_on_intense": {
+		"name": "moar_lights_on_intense",
+		"mapTo": "moar_lights_on_intense",
+		"class": "Material",
+		"persistentId": "36d936de-8015-445a-a468-1839ae790504",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights_g.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"more_light_dmg_corolla": {
+		"name": "more_light_dmg_corolla",
+		"mapTo": "more_light_dmg_corolla",
+		"class": "Material",
+		"persistentId": "06dd9e36-ba49-4d0c-8db5-9b3f4a52a81b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights_dmg.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights_dmg.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"ok": {
+		"name": "ok",
+		"mapTo": "ok",
+		"class": "Material",
+		"persistentId": "0684cf42-62c7-4dab-862a-1b04375f11b7",
+		"Stages": [
+			{
+				"baseColorFactor": [0.0500000007, 0.0500000007, 0.0500000007, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"outerrim": {
+		"name": "outerrim",
+		"mapTo": "outerrim",
+		"class": "Material",
+		"persistentId": "74c1ff94-b89f-4872-b85e-92d077b6cb7c",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/STEER_HR1.png",
+				"roughnessFactor": 0.607767701,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/STEER_HR1.png"
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/STEER_HR1.png"
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"pedals": {
+		"name": "pedals",
+		"mapTo": "pedals",
+		"class": "Material",
+		"persistentId": "5bb55933-0cde-4f57-91f9-cbc74c2bd941",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None"
+	},
+	"plastic": {
+		"name": "plastic",
+		"mapTo": "plastic",
+		"class": "Material",
+		"persistentId": "eaa828e4-630e-48b3-af71-c1afd6593988",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/plastic.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"plastic_bumper": {
+		"name": "plastic_bumper",
+		"mapTo": "plastic_bumper",
+		"class": "Material",
+		"persistentId": "0b8bd037-6c82-4958-8cce-1a9d9096328d",
+		"Stages": [
+			{
+				"diffuseColor": [0.0500000007, 0.0500000007, 0.0500000007, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"plastic_corolla": {
+		"name": "plastic_corolla",
+		"mapTo": "plastic_corolla",
+		"class": "Material",
+		"persistentId": "ff06ead8-5e7f-494c-ac58-f6680efdb23d",
+		"Stages": [
+			{
+				"baseColorFactor": [0.100000001, 0.100000001, 0.100000001, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"plastic_corolla2": {
+		"name": "plastic_corolla2",
+		"mapTo": "plastic_corolla2",
+		"class": "Material",
+		"persistentId": "7185a2a4-9247-4141-831d-d79e7116fd95",
+		"Stages": [
+			{
+				"baseColorFactor": [0.25, 0.25, 0.25, 1],
+				"metallicFactor": 1,
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"poop": {
+		"name": "poop",
+		"mapTo": "poop",
+		"class": "Material",
+		"persistentId": "1e939bcb-1f97-4458-b3ed-937df6382aa4",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"poop_on": {
+		"name": "poop_on",
+		"mapTo": "poop_on",
+		"class": "Material",
+		"persistentId": "e22ef74d-4852-4e30-a387-a96d470bd7db",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/interiors_details_g.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"pruple": {
+		"name": "pruple",
+		"mapTo": "pruple",
+		"class": "Material",
+		"persistentId": "e7f861af-b978-4a0d-9d89-96dbc84bafe3",
+		"Stages": [
+			{
+				"diffuseColor": [0.287999988, 0, 0.118000001, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None"
+	},
+	"radiator": {
+		"name": "radiator",
+		"mapTo": "radiator",
+		"class": "Material",
+		"persistentId": "65e76b5a-aede-4dfa-8057-3e8e7ce6e17e",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/radiator.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"rbblue": {
+		"name": "rbblue",
+		"mapTo": "rbblue",
+		"class": "Material",
+		"persistentId": "9ac393d4-a3d4-4bb3-8d7f-00fdf25da877",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/blue.png",
+				"diffuseColor": [0.988234997, 0.996078014, 0.988234997, 0.395999998],
+				"pixelSpecular": true
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "Toyota_Ae86",
+		"materialTag1": "vehicle"
+	},
+	"reflection": {
+		"name": "reflection",
+		"mapTo": "reflection",
+		"class": "Material",
+		"persistentId": "77968b51-5194-42cd-bc5a-401399d1108b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"glowFactor": [0, 0, 0],
+				"normalMap": "vehicles/common/mirror_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"reflector": {
+		"name": "reflector",
+		"mapTo": "reflector",
+		"class": "Material",
+		"persistentId": "d0276d06-82f9-45e6-bc58-403bb3b07409",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/more_ae86_taillights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"replace_on": {
+		"name": "replace_on",
+		"mapTo": "replace_on",
+		"class": "Material",
+		"persistentId": "654041a9-51da-43fa-95ef-78889f59d396",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"replace_on_intense": {
+		"name": "replace_on_intense",
+		"mapTo": "replace_on_intense",
+		"class": "Material",
+		"persistentId": "0d53de43-b166-43d8-bb64-cbaeaff5ea1e",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"rest": {
+		"name": "rest",
+		"mapTo": "rest",
+		"class": "Material",
+		"persistentId": "aed7d7f9-412c-4a8a-b4a2-3ac4a3dee6a9",
+		"Stages": [
+			{
+				"baseColorFactor": [0.100000001, 0.100000001, 0.100000001, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"reverselight_corolla": {
+		"name": "reverselight_corolla",
+		"mapTo": "reverselight_corolla",
+		"class": "Material",
+		"persistentId": "84ddccd6-e652-4a89-a925-d4d502076e40",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"aerubber": {
+		"name": "aerubber",
+		"mapTo": "aerubber",
+		"class": "Material",
+		"persistentId": "9a278e6a-54c0-455d-8302-03462fc09b0d",
+		"Stages": [
+			{
+				"baseColorFactor": [0.0610000007, 0.0610000007, 0.0610000007, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"seats_corolla": {
+		"name": "seats_corolla",
+		"mapTo": "seats_corolla",
+		"class": "Material",
+		"persistentId": "dff582e7-e8b8-4eca-96f5-7feaafac855a",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"seats_corolla_beige": {
+		"name": "seats_corolla_beige",
+		"mapTo": "seats_corolla_beige",
+		"class": "Material",
+		"persistentId": "a2eda729-527e-4eb1-b0bd-cad62ac75fa0",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat_beige.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat_beige.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"seats_corolla_bl": {
+		"name": "seats_corolla_bl",
+		"mapTo": "seats_corolla_bl",
+		"class": "Material",
+		"persistentId": "e013765e-c268-4bea-9b5d-66d89d15d9d3",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat_bl.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat_bl.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"seats_corolla_blue": {
+		"name": "seats_corolla_blue",
+		"mapTo": "seats_corolla_blue",
+		"class": "Material",
+		"persistentId": "87d29f30-7dc7-4a11-9194-5ffc4a4d4857",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat_blue.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat_blue.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"seats_corolla_red": {
+		"name": "seats_corolla_red",
+		"mapTo": "seats_corolla_red",
+		"class": "Material",
+		"persistentId": "fd2cbbbc-815d-43b5-80ff-ed831349e022",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat_red.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat_red.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"seats_corolla_red_blue": {
+		"name": "seats_corolla_red_blue",
+		"mapTo": "seats_corolla_red_blue",
+		"class": "Material",
+		"persistentId": "5c0648e8-9b98-48a3-a6e4-94224b60952b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat_red_blue.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat_red_blue.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"seats_corolla_red_purple": {
+		"name": "seats_corolla_red_purple",
+		"mapTo": "seats_corolla_red_purple",
+		"class": "Material",
+		"persistentId": "6f7e9cb6-48f7-45e8-b3ab-044572256640",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/seat_redpurple.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/seat_redpurple.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"side_trim_gts_white": {
+		"name": "side_trim_gts_white",
+		"mapTo": "side_trim",
+		"class": "Material",
+		"persistentId": "e7c25821-0d92-4aba-aeb2-a550c5199495",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/GTS_side_lettering",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1]
+			},
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/GTS_side_lettering"
+			},
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/GTS_side_lettering"
+			},
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/GTS_side_lettering",
+				"opacityMap": "/vehicles/Toyota_Ae86/GTS_side_lettering"
+			}
+		],
+		"doubleSided": true,
+		"translucent": true
+	},
+	"softtouch": {
+		"name": "softtouch",
+		"mapTo": "softtouch",
+		"class": "Material",
+		"persistentId": "92a1420e-231e-4a3c-aad8-918e14c20d86",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch.skin_interior.black": {
+		"name": "softtouch.skin_interior.black",
+		"mapTo": "softtouch.skin_interior.black",
+		"class": "Material",
+		"persistentId": "ff207444-a450-4f1f-b520-1720297fe1b8",
+		"Stages": [
+			{
+				"baseColorFactor": [0.392156988, 0.392156988, 0.392156988, 1],
+				"baseColorMap": "vehicles/Toyota_Ae86/leather.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.623000026
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"softtouch.skin_interior.blackred": {
+		"name": "softtouch.skin_interior.blackred",
+		"mapTo": "softtouch.skin_interior.blackred",
+		"class": "Material",
+		"persistentId": "f31b3b95-6b79-4666-a23d-2dd321e4f12e",
+		"Stages": [
+			{
+				"baseColorFactor": [0.392156988, 0.392156988, 0.392156988, 1],
+				"baseColorMap": "vehicles/Toyota_Ae86/leather.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"softtouch.skin_interior.blue": {
+		"name": "softtouch.skin_interior.blue",
+		"mapTo": "softtouch.skin_interior.blue",
+		"class": "Material",
+		"persistentId": "a40dfe73-cbc6-4baf-9304-0b49a38261a2",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_blue.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_blue.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch.skin_interior.bluebeige": {
+		"name": "softtouch.skin_interior.bluebeige",
+		"mapTo": "softtouch.skin_interior.bluebeige",
+		"class": "Material",
+		"persistentId": "179adcf1-60ef-4a21-9434-84fde934aed0",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_blue.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_blue.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch.skin_interior.darkred": {
+		"name": "softtouch.skin_interior.darkred",
+		"mapTo": "softtouch.skin_interior.darkred",
+		"class": "Material",
+		"persistentId": "dda78324-a5ce-4292-a134-17d174947b0b",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red_dark.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red_dark.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch.skin_interior.darkredbrown": {
+		"name": "softtouch.skin_interior.darkredbrown",
+		"mapTo": "softtouch.skin_interior.darkredbrown",
+		"class": "Material",
+		"persistentId": "38527695-c7a3-4947-b700-699ec1d6e666",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red_dark.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red_dark.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch.skin_interior.red": {
+		"name": "softtouch.skin_interior.red",
+		"mapTo": "softtouch.skin_interior.red",
+		"class": "Material",
+		"persistentId": "99700d89-39ee-43ae-80ad-173b24c6bc75",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2": {
+		"name": "softtouch2",
+		"mapTo": "softtouch2",
+		"class": "Material",
+		"persistentId": "ce0d8bb7-cc42-47a6-a3b0-fa65ce3a27ab",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2.skin_interior.black": {
+		"name": "softtouch2.skin_interior.black",
+		"mapTo": "softtouch2.skin_interior.black",
+		"class": "Material",
+		"persistentId": "72aa0155-7997-4fb1-b5e3-ce70b0a8d124",
+		"Stages": [
+			{
+				"baseColorFactor": [0.392156988, 0.392156988, 0.392156988, 1],
+				"baseColorMap": "vehicles/Toyota_Ae86/leather.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.623000026
+			},
+			{
+				"baseColorMap": "vehicles/Toyota_Ae86/leather.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"softtouch2.skin_interior.blackred": {
+		"name": "softtouch2.skin_interior.blackred",
+		"mapTo": "softtouch2.skin_interior.blackred",
+		"class": "Material",
+		"persistentId": "359fb5b9-cd10-4e56-9c37-a4fcec3b3321",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"reflectivityMapFactor": 0.541999996,
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2.skin_interior.blue": {
+		"name": "softtouch2.skin_interior.blue",
+		"mapTo": "softtouch2.skin_interior.blue",
+		"class": "Material",
+		"persistentId": "201979d4-a219-4e3d-8ab8-d6c3bea97d75",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_blue.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_blue.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2.skin_interior.bluebeige": {
+		"name": "softtouch2.skin_interior.bluebeige",
+		"mapTo": "softtouch2.skin_interior.bluebeige",
+		"class": "Material",
+		"persistentId": "c723a61d-d755-40d0-844b-7c70f9564996",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_beige.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_beige.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2.skin_interior.darkred": {
+		"name": "softtouch2.skin_interior.darkred",
+		"mapTo": "softtouch2.skin_interior.darkred",
+		"class": "Material",
+		"persistentId": "e1d677de-8ea5-4af1-b2cf-f852b585fb87",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red_dark.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red_dark.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2.skin_interior.darkredbrown": {
+		"name": "softtouch2.skin_interior.darkredbrown",
+		"mapTo": "softtouch2.skin_interior.darkredbrown",
+		"class": "Material",
+		"persistentId": "68f29ea3-729c-4fe4-8468-b952de77242d",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_brown.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_brown.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"softtouch2.skin_interior.red": {
+		"name": "softtouch2.skin_interior.red",
+		"mapTo": "softtouch2.skin_interior.red",
+		"class": "Material",
+		"persistentId": "9745fa9c-6ed8-4f5a-8ef9-6458944ee010",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/leather_red.png",
+				"normalMap": "vehicles/Toyota_Ae86/leather_nm.png",
+				"reflectivityMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"roughnessFactor": 0.43640691,
+				"specularMap": "vehicles/Toyota_Ae86/leather_s.png",
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"steel_corolla": {
+		"name": "steel_corolla",
+		"mapTo": "steel_corolla",
+		"class": "Material",
+		"persistentId": "8afb778e-39a3-4d4c-8938-d49bc2e155d4",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/Toyota_Ae86/brushed-metal_ao.png",
+				"baseColorFactor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+				"metallicFactor": 0.81400001,
+				"metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+				"normalMap": "/vehicles/Toyota_Ae86/brushed-metal_normal-ogl.png",
+				"roughnessMap": "/vehicles/Toyota_Ae86/brushed-metal_roughness.png",
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"baseColorFactor": [1, 1, 1, 0.423000008],
+				"baseColorMap": "vehicles/Toyota_Ae86/metal.png"
+			},
+			{
+				"baseColorFactor": [1, 1, 1, 0.663999975],
+				"baseColorMap": "vehicles/Toyota_Ae86/metal.png"
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"steer_d": {
+		"name": "steer_d",
+		"mapTo": "steer_d",
+		"class": "Material",
+		"persistentId": "a8ed986a-7b86-4a8c-bd36-0e4ed9620035",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/steer_initial_d.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.444999993,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/steer_initial_d.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/steer_initial_d.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"cubemap": "global_cubemap_metalblurred",
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"strip__spec_": {
+		"name": "strip__spec_",
+		"mapTo": "strip__spec_",
+		"class": "Material",
+		"persistentId": "c5f81b5b-92d7-4f73-9bb9-442a9f65e127",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Trueno_lights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"strip_black": {
+		"name": "strip_black",
+		"mapTo": "strip_black",
+		"class": "Material",
+		"persistentId": "8f88ab4e-65c0-4db8-afe3-a6aa34497294",
+		"Stages": [
+			{
+				"baseColorFactor": [0.196078002, 0.196078002, 0.196078002, 1],
+				"baseColorMap": "vehicles/common/null",
+				"roughnessFactor": 0.800000012
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"version": 1.5
+	},
+	"strip_early": {
+		"name": "strip_early",
+		"mapTo": "strip_early",
+		"class": "Material",
+		"persistentId": "c79b5441-0634-422f-b169-a01f8af1d879",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/early_taillights.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/early_taillights.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/early_taillights.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"strip_whiteline": {
+		"name": "strip_whiteline",
+		"mapTo": "strip_whiteline",
+		"class": "Material",
+		"persistentId": "241dc15a-2d37-415f-869b-f6992cb49252",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"sunburst_glass": {
+		"name": "sunburst_glass",
+		"mapTo": "sunburst_glass",
+		"class": "material",
+		"persistentId": "ff2bf034-bfb0-4a40-94f7-f41250204b4f",
+		"Stages": [
+			{
+				"baseColorMap": "vehicles/sunburst/sunburst_glass_b.color.png",
+				"normalMap": "/vehicles/sunburst/sunburst_glass_n.normal.png",
+				"opacityMap": "/vehicles/sunburst/sunburst_glass_o.data.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"order_simset": 1852795252,
+		"translucent": true,
+		"translucentBlendOp": "PreMulAlpha",
+		"translucentRecvShadows": true,
+		"version": 1.5
+	},
+	"sunburst_glass_dmg": {
+		"name": "sunburst_glass_dmg",
+		"mapTo": "sunburst_glass_dmg",
+		"class": "Material",
+		"persistentId": "717dfd5a-354d-468e-836d-927bca0fa528",
+		"Stages": [
+			{
+				"baseColorMap": "vehicles/sunburst/sunburst_glass_dmg_b.color.png",
+				"normalMap": "vehicles/common/glass_dmg_n.png",
+				"opacityMap": "/vehicles/sunburst/sunburst_glass_dmg_o.data.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 20,
+		"alphaTest": true,
+		"castShadows": false,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"order_simset": 1852795252,
+		"translucent": true,
+		"translucentBlendOp": "PreMulAlpha",
+		"translucentRecvShadows": true,
+		"version": 1.5
+	},
+	"sunburst_glass_int": {
+		"name": "sunburst_glass_int",
+		"mapTo": "sunburst_glass_int",
+		"class": "Material",
+		"persistentId": "f4f0ab17-e509-40fc-8491-e3c3bb8ebec2",
+		"Stages": [
+			{
+				"colorMap": "vehicles/sunburst/sunburst_glass_d.png",
+				"diffuseColor": [0, 0, 0, 1],
+				"pixelSpecular": true,
+				"specularMap": "vehicles/common/null.png",
+				"specularPower": 128,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"sunburst_lights": {
+		"name": "sunburst_lights",
+		"mapTo": "sunburst_lights",
+		"class": "Material",
+		"persistentId": "1d95a14d-aadf-4852-98e0-46feb0c9cdaf",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/sunburst/sunburst_lights_b.color.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/sunburst/sunburst_lights_m.data.png",
+				"normalMap": "vehicles/sunburst/sunburst_lights_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.532999992,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"order_simset": 0,
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"sunburst_lights_dmg": {
+		"name": "sunburst_lights_dmg",
+		"mapTo": "sunburst_lights_dmg",
+		"class": "Material",
+		"persistentId": "1b0aa651-6e2e-44b4-b339-88b546edf750",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"normalMap": "vehicles/sunburst/sunburst_lights_dmg_n.png",
+				"pixelSpecular": true,
+				"specularMap": "vehicles/common/null.png",
+				"specularPower": 128,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/sunburst/sunburst_lights_dmg_d.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"normalMap": "vehicles/sunburst/sunburst_lights_dmg_n.png",
+				"pixelSpecular": true,
+				"specularMap": "vehicles/sunburst/sunburst_lights_dmg_s.png",
+				"specularPower": 128,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"sunburst_lights_on": {
+		"name": "sunburst_lights_on",
+		"mapTo": "sunburst_lights_on",
+		"class": "Material",
+		"persistentId": "433b673e-527f-46cc-a755-fbc418324a82",
+		"Stages": [
+			{
+				"baseColorMap": "/vehicles/sunburst/sunburst_lights_b.color.png",
+				"emissiveFactor": [0.6, 0.6, 0.6],
+				"emissiveMap": "/vehicles/sunburst/sunburst_lights_g.color.png",
+				"metallicFactor": 1,
+				"metallicMap": "/vehicles/sunburst/sunburst_lights_m.data.png",
+				"normalMap": "vehicles/sunburst/sunburst_lights_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.53,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"dynamicCubemap": true,
+		"glow": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"order_simset": 0,
+		"translucent": true,
+		"translucentBlendOp": "None",
+		"version": 1.5
+	},
+	"sunburst_rallylights": {
+		"name": "sunburst_rallylights",
+		"mapTo": "sunburst_rallylights",
+		"class": "Material",
+		"persistentId": "1574eda9-b86a-4199-ad3c-7bc286b9f966",
+		"Stages": [
+			{
+				"colorMap": "vehicles/sunburst/sunburst_rallylights_d.png",
+				"normalMap": "vehicles/sunburst/sunburst_rallylights_n.png",
+				"specularMap": "vehicles/sunburst/sunburst_rallylights_s.png",
+				"specularPower": 128,
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"specularColoe0": "1 1 1 1",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"sunburst_rear_diffuser": {
+		"name": "sunburst_rear_diffuser",
+		"mapTo": "sunburst_rear_diffuser",
+		"class": "Material",
+		"persistentId": "08d0e3ff-b280-46a8-9b4c-7ff7b551d517",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "vehicles/sunburst/sunburst_rear_diffuser_ao.color.png",
+				"baseColorFactor": [0.0522820018, 0.0522820018, 0.0522820018, 1],
+				"roughnessFactor": 0.59799999
+			},
+			{},
+			{},
+			{}
+		],
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"order_simset": 0,
+		"version": 1.5
+	},
+	"sunburst_reverselight": {
+		"name": "sunburst_reverselight",
+		"mapTo": "sunburst_reverselight",
+		"class": "Material",
+		"persistentId": "b3f1f5e2-d869-4a00-bf94-48785ba600ab",
+		"Stages": [{}, {}, {}, {}]
+	},
+	"taillights_levin": {
+		"name": "taillights_levin",
+		"mapTo": "taillights_levin",
+		"class": "Material",
+		"persistentId": "fdf3471c-a881-4d84-ad30-f2fdb321a534",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/levin_taillights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"taillights_levin_on": {
+		"name": "taillights_levin_on",
+		"mapTo": "taillights_levin_on",
+		"class": "Material",
+		"persistentId": "93626450-92ec-48d5-b136-063d0da666f8",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"taillights_levin_on_intense": {
+		"name": "taillights_levin_on_intense",
+		"mapTo": "taillights_levin_on_intense",
+		"class": "Material",
+		"persistentId": "d3609cfd-a0cd-4d98-bcff-4a120e190453",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/levin_taillights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"tc16": {
+		"name": "tc16",
+		"mapTo": "tc16",
+		"class": "Material",
+		"persistentId": "8ef1ee4b-806e-40b0-92dd-95fd5e7effec",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/tc16.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/tc16.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/tc16.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"titanium": {
+		"name": "titanium",
+		"mapTo": "titanium",
+		"class": "Material",
+		"persistentId": "ba87f2b9-df68-4bc4-b78b-8681e0209b77",
+		"Stages": [
+			{},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/tit.png"
+			},
+			{
+				"instanceDiffuse": true
+			},
+			{}
+		],
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentZWrite": true
+	},
+	"toyota_corolla_badging_001": {
+		"name": "toyota_corolla_badging_001",
+		"mapTo": "toyota_corolla_badging_001",
+		"class": "Material",
+		"persistentId": "ea97acfb-dcd9-4a13-98bd-415e704bce0f",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badgeto.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badgeto.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/badgeto.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"trd_badge": {
+		"name": "trd_badge",
+		"mapTo": "trd_badge",
+		"class": "Material",
+		"persistentId": "57748c96-a6eb-4bb1-a1b8-4bb64298b02b",
+		"Stages": [
+			{
+				"colorMap": "/vehicles/Toyota_Ae86/trd_badge",
+				"normalMap": "vehicles/common/null_n",
+				"roughnessFactor": 0
+			},
+			{},
+			{},
+			{}
+		]
+	},
+	"trunk": {
+		"name": "trunk",
+		"mapTo": "trunk",
+		"class": "Material",
+		"persistentId": "8ee54183-0a5c-4655-b6be-0a7e900267f0",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/trunk.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/trunk.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/trunk.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None"
+	},
+	"turbo_pressure": {
+		"name": "turbo_pressure",
+		"mapTo": "turbo_pressure",
+		"class": "Material",
+		"persistentId": "27d75358-d0c6-4554-901f-3c9efe61ba68",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None"
+	},
+	"turbo_pressure_on": {
+		"name": "turbo_pressure_on",
+		"mapTo": "turbo_pressure_on",
+		"class": "Material",
+		"persistentId": "eb9dd49e-0ef6-422f-a815-04e2e8edb879",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges_g.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"underchassis_corolla": {
+		"name": "underchassis_corolla",
+		"mapTo": "underchassis_corolla",
+		"class": "Material",
+		"persistentId": "3fdc9495-34d5-43a5-9639-f4714391aa46",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"normalMap": "vehicles/Toyota_Ae86/etki_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/etki_d.png",
+				"normalMap": "vehicles/Toyota_Ae86/etki_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.607767701,
+				"specularMap": "vehicles/Toyota_Ae86/etki_s.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/etki_c.png",
+				"normalMap": "vehicles/Toyota_Ae86/etki_n.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/Toyota_Ae86/etki_s.png",
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"vehicle_generic_smallspecmap_generic": {
+		"name": "vehicle_generic_smallspecmap_generic",
+		"mapTo": "vehicle_generic_smallspecmap_generic",
+		"class": "Material",
+		"persistentId": "c2b3d290-4b38-47c0-bca1-02dba5094a40",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/tofu.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/tofu.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	},
+	"watertemp": {
+		"name": "watertemp",
+		"mapTo": "watertemp",
+		"class": "Material",
+		"persistentId": "7a3f7dd8-fe7e-4d0e-a26a-59bfbba062fd",
+		"Stages": [{}, {}, {}, {}],
+		"doubleSided": true,
+		"translucent": true,
+		"translucentZWrite": true
+	},
+	"watertemperature": {
+		"name": "watertemperature",
+		"mapTo": "watertemperature",
+		"class": "Material",
+		"persistentId": "13f10843-84c2-47a9-b435-b1fccb29d529",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None"
+	},
+	"watertemperature_on": {
+		"name": "watertemperature_on",
+		"mapTo": "watertemperature_on",
+		"class": "Material",
+		"persistentId": "5bbf2c3b-13e0-4602-b58e-2354e145eea4",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Gauges_g.png",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"wellblech": {
+		"name": "wellblech",
+		"mapTo": "wellblech",
+		"class": "Material",
+		"persistentId": "1f6f0852-a64e-42b0-9a78-9480449604a9",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/wellblech.png",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/wellblech.png",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/wellblech.png",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{
+				"useAnisotropic": true
+			}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucentBlendOp": "None"
+	},
+	"whitelinelights": {
+		"name": "whitelinelights",
+		"mapTo": "whitelinelights",
+		"class": "Material",
+		"persistentId": "915f6a9a-2fd9-4e8f-9780-5b157eb1be4a",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"normalMap": "vehicles/common/null_n.png",
+				"opacityMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"pixelSpecular": true,
+				"reflectivityMap": "vehicles/common/glass_base.png",
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"diffuseColor": [0.5, 0.5, 0.5, 0.75]
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"castShadows": false,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle"
+	},
+	"whitelinelights_on": {
+		"name": "whitelinelights_on",
+		"mapTo": "whitelinelights_on",
+		"class": "Material",
+		"persistentId": "0609e177-2d50-4b28-9ea5-7a025b67b052",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.0900000036],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"whitelinelights_on_intense": {
+		"name": "whitelinelights_on_intense",
+		"mapTo": "whitelinelights_on_intense",
+		"class": "Material",
+		"persistentId": "5e7146ce-2bed-40c8-8045-e72eb37279df",
+		"Stages": [
+			{
+				"colorMap": "vehicles/common/null.png",
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"specularMap": "vehicles/common/null.png",
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/whiteline_taillights.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.445299804,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/zenki_taillights_glow.png",
+				"diffuseColor": [1.5, 1.5, 1.5, 0.150000006],
+				"emissive": true,
+				"glow": true,
+				"useAnisotropic": true
+			},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucent": true,
+		"translucentBlendOp": "None"
+	},
+	"wood_generic": {
+		"name": "wood_generic",
+		"mapTo": "wood_generic",
+		"class": "Material",
+		"persistentId": "907d1e75-d766-45e9-a25b-26d296720d35",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/wood.png",
+				"diffuseColor": [1, 1, 1, 0.600000024],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"specularMap": "vehicles/Toyota_Ae86/wood.png",
+				"useAnisotropic": true
+			},
+			{},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"translucentBlendOp": "None"
+	}
+}

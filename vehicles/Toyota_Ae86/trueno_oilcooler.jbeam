@@ -1,0 +1,28 @@
+{
+"coupe_oilcooler": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Oil and Turbo Cooler",
+        "value":110,
+    },
+    "slotType" : "coupe_oilcooler",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["er34_intercooler", ["corolla_body"]],
+		 ["er34_biturbo_001", ["corolla_body"]],
+    ],
+    "mainEngine":{
+        "oilRadiatorArea":0.16,
+        "oilRadiatorEffectiveness":1000,
+        "oilThermostatTemperature":110
+    },
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},//--FRONT BUMPER--
+          {"beamSpring":389266.07,"beamDamp":44.58},
+          {"beamDeform":21450,"beamStrength":"FLT_MAX"},
+          {"beamPrecompression":1.0},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+}

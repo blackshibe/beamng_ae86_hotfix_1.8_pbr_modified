@@ -1,0 +1,37 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" : 
+    [
+        [
+			//["art/sound/engine/1jzex/1.5jz lumpy idle, straight pipes, 272 cams.wav", 1000],
+			["art/sound/engine/1jzex/on ex 1jz e36  4024,334RPM.wav", 4024.334],
+			["art/sound/engine/1jzex/on ex 1jz e36  4503,83RPM.wav", 4503.83],
+			["art/sound/engine/1jzex/on ex 1jz e36  5016,114RPM.wav", 5016.114],
+			["art/sound/engine/1jzex/on ex 1jz e36 5501,04RPM.wav", 5501.04],
+			["art/sound/engine/1jzex/on ex 1jz e36 5986,425RPM.wav", 5986.425],
+			["art/sound/engine/1jzex/on ex 1jz e36 6582,089RPM.wav", 6582.089],
+			["art/sound/engine/1jzex/on ex 1jz e36 7027,889RPM.wav", 7027.889],
+			["art/sound/engine/1jzex/on ex 1jz e36 7527,738RPM.wav", 7527.738],
+			["art/sound/engine/1jzex/on ex 1jz e36 7993,958RPM.wav", 7993.958],
+			["art/sound/engine/1jzex/on ex 1jz e36 8549,273RPM.wav", 8549.273],
+			["art/sound/engine/1jzex/on ex 1jz e36 9745,856RPM garantiert falsch.wav", 9745.856]
+        ],
+        [
+			//["art/sound/engine/1jzex/1.5jz lumpy idle, straight pipes, 272 cams.wav", 1000],
+			["art/sound/engine/1jzex/on ex 1jz e36  4024,334RPM.wav", 4024.334],
+			["art/sound/engine/1jzex/on ex 1jz e36  4503,83RPM.wav", 4503.83],
+			["art/sound/engine/1jzex/on ex 1jz e36  5016,114RPM.wav", 5016.114],
+			["art/sound/engine/1jzex/on ex 1jz e36 5501,04RPM.wav", 5501.04],
+			["art/sound/engine/1jzex/on ex 1jz e36 5986,425RPM.wav", 5986.425],
+			["art/sound/engine/1jzex/on ex 1jz e36 6582,089RPM.wav", 6582.089],
+			["art/sound/engine/1jzex/on ex 1jz e36 7027,889RPM.wav", 7027.889],
+			["art/sound/engine/1jzex/on ex 1jz e36 7527,738RPM.wav", 7527.738],
+			["art/sound/engine/1jzex/on ex 1jz e36 7993,958RPM.wav", 7993.958],
+			["art/sound/engine/1jzex/on ex 1jz e36 8549,273RPM.wav", 8549.273],
+			["art/sound/engine/1jzex/on ex 1jz e36 9745,856RPM garantiert falsch.wav", 9745.856]
+        ]
+    ]
+}

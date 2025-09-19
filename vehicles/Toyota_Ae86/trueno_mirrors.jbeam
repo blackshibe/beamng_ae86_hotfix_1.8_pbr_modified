@@ -1,0 +1,477 @@
+{
+"coupe_mirror_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Mirror",
+        "value":50,
+    }
+    "slotType" : "coupe_mirror_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Mirror_L_Corolla", ["coupe_mirror_L"]],
+    ],
+    "mirrors": [
+        ["mesh", "idRef:", "id1:", "id2:"],
+        ["Mirror_L_Corolla","mi4l","mi3l","mi2l",{"refBaseTranslation":{"x":-0.09,"y":-0.01,"z":0.05},"baseRotationGlobal":{"x":-2,"y":0,"z":-10}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--MIRROR--
+         {"collision":true},
+         {"selfCollision":true},
+         {"nodeWeight":0.25},
+         {"frictionCoef":1},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_mirror_L"},
+         ["mi1l", 0.75838, -0.41929, 1.01362],
+         ["mi2l", 0.88838, -0.39929, 1.01362],
+         ["mi3l", 0.77838, -0.41929, 0.89862],
+         ["mi4l", 0.90838, -0.39929, 0.90862],
+         ["mi5l", 0.81838, -0.49929, 0.96362],
+         {"collision":false}
+         {"selfCollision":false}
+         {"group":""},
+         ["mi6l", 0.75838, -0.45929, 0.90862],
+         ["mi7l", 0.71838, -0.44929, 0.99362],
+    ],
+    "torsionbars":[
+       ["id1:", "id2:", "id3:", "id4:"],
+       //mirror hinge
+       {"spring":300, "damp":5, "deform":10, "strength":10000},
+       ["mi2l", "mi7l", "mi6l", "d9l"],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //--MIRRORS--
+          {"beamSpring":231349.14,"beamDamp":23.06},
+          {"beamDeform":2000,"beamStrength":62500},
+          //mirror
+          //l
+          ["mi1l","mi2l"],
+          ["mi1l","mi3l"],
+          ["mi1l","mi4l"],
+          ["mi1l","mi5l"],
+          ["mi2l","mi3l"],
+          ["mi2l","mi4l"],
+          ["mi2l","mi5l"],
+          ["mi3l","mi4l"],
+          ["mi3l","mi5l"],
+          ["mi4l","mi5l"],
+
+          //attach
+          {"beamDeform":2000,"beamStrength":4000},
+          {"breakGroup":"mirror_L"},
+          ["mi1l","mi7l"],
+          ["mi2l","mi7l"],
+          ["mi3l","mi7l"],
+          ["mi4l","mi7l"],
+          ["mi5l","mi7l"],
+
+          ["mi1l","mi6l"],
+          ["mi2l","mi6l"],
+          ["mi3l","mi6l"],
+          ["mi4l","mi6l"],
+          ["mi5l","mi6l"],
+          ["mi1l","d10l"],
+          {"beamSpring":39198.69,"beamDamp":46.12},
+          {"breakGroupType":1},
+          ["mi2l","d8l"],
+          ["mi4l","d8l"],
+          ["mi4l","d4l"],
+          ["mi5l","d7l"],
+          ["mi5l","d4l"],
+          ["mi3l","d8l"],
+          ["mi3l","d4l"],
+          {"breakGroupType":0},
+          {"breakGroup":""},
+
+          {"beamSpring":231349.14,"beamDamp":23.06},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          ["mi6l","mi7l"],
+          ["mi6l","d10l"],
+          ["mi7l","d10l"],
+          ["mi6l","d4l"],
+          ["mi7l","d4l"],
+          ["mi6l","d7l"],
+          ["mi7l","d7l"],
+
+          ["mi6l","d8l"],
+          ["mi7l","d8l"],
+          ["mi6l","d5l"],
+          ["mi7l","d5l"],
+
+          ["mi6l","d14l"],
+          ["mi7l","d14l"],
+          {"breakGroup":""},
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //left mirror
+            {"groundModel":"plastic"},
+            {"group":"coupe_mirror_L"},
+            {"dragCoef":8},
+            ["mi1l","mi2l","mi3l"],
+            ["mi3l","mi2l","mi4l"],
+
+            ["mi2l","mi1l","mi5l"],
+            ["mi4l","mi2l","mi5l"],
+            ["mi3l","mi4l","mi5l"],
+            ["mi1l","mi3l","mi5l"],
+            {"group":""},
+    ],
+}
+"coupe_mirror_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Mirror",
+        "value":50,
+    }
+    "slotType" : "coupe_mirror_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Mirror_R_Corolla", ["coupe_mirror_R"]],
+    ],
+    "mirrors": [
+        ["mesh", "idRef:", "id1:", "id2:"],
+        ["Mirror_R_Corolla","mi4r","mi3r","mi2r",{"refBaseTranslation":{"x":0.09,"y":-0.03,"z":0.05},"baseRotationGlobal":{"x":-2,"y":0,"z":13.2}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--MIRROR--
+         {"collision":true},
+         {"selfCollision":true},
+         {"nodeWeight":0.25},
+         {"frictionCoef":1},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_mirror_R"},
+         ["mi1r", -0.78913, -0.41121, 0.99730],
+         ["mi2r", -0.91913, -0.39121, 0.99730],
+         ["mi3r", -0.80913, -0.41121, 0.88230],
+         ["mi4r", -0.93913, -0.39121, 0.89230],
+         ["mi5r", -0.84913, -0.49121, 0.94730],
+         {"collision":false}
+         {"selfCollision":false}
+         {"group":""},
+         ["mi6r", -0.78913, -0.45121, 0.89230],
+         ["mi7r", -0.74913, -0.44121, 0.97730],
+    ],
+    "torsionbars":[
+       ["id1:", "id2:", "id3:", "id4:"],
+       //mirror hinge
+       {"spring":300, "damp":5, "deform":10, "strength":10000},
+       ["mi2r", "mi7r", "mi6r", "d9r"],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //--MIRRORS--
+          {"beamSpring":231349.14,"beamDamp":23.06},
+          {"beamDeform":2000,"beamStrength":62500},
+          //mirror
+          //r
+          ["mi1r","mi2r"],
+          ["mi1r","mi3r"],
+          ["mi1r","mi4r"],
+          ["mi1r","mi5r"],
+          ["mi2r","mi3r"],
+          ["mi2r","mi4r"],
+          ["mi2r","mi5r"],
+          ["mi3r","mi4r"],
+          ["mi3r","mi5r"],
+          ["mi4r","mi5r"],
+
+          //attach
+          {"beamDeform":2000,"beamStrength":4000},
+          {"breakGroup":"mirror_R"},
+          ["mi1r","mi7r"],
+          ["mi2r","mi7r"],
+          ["mi3r","mi7r"],
+          ["mi4r","mi7r"],
+          ["mi5r","mi7r"],
+
+          ["mi1r","mi6r"],
+          ["mi2r","mi6r"],
+          ["mi3r","mi6r"],
+          ["mi4r","mi6r"],
+          ["mi5r","mi6r"],
+          {"beamSpring":39198.69,"beamDamp":46.12},
+          {"breakGroupType":1},
+          ["mi2r","d8r"],
+          ["mi4r","d8r"],
+          ["mi4r","d4r"],
+          ["mi5r","d7r"],
+          ["mi5r","d4r"],
+          ["mi3r","d8r"],
+          ["mi3r","d4r"],
+          ["mi1r","d10r"],
+          {"breakGroupType":0},
+          {"breakGroup":""},
+
+          {"beamSpring":385069.50,"beamDamp":23.06},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          ["mi6r","mi7r"],
+          ["mi6r","d10r"],
+          ["mi7r","d10r"],
+          ["mi6r","d4r"],
+          ["mi7r","d4r"],
+          ["mi6r","d7r"],
+          ["mi7r","d7r"],
+
+          ["mi6r","d8r"],
+          ["mi7r","d8r"],
+          ["mi6r","d5r"],
+          ["mi7r","d5r"],
+
+          ["mi6r","d14r"],
+          ["mi7r","d14r"],
+          {"breakGroup":""},
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //right mirror
+            {"groundModel":"plastic"},
+            {"group":"coupe_mirror_R"},
+            {"dragCoef":8},
+            ["mi1r","mi3r","mi2r"],
+            ["mi3r","mi4r","mi2r"],
+
+            ["mi2r","mi5r","mi1r"],
+            ["mi4r","mi5r","mi2r"],
+            ["mi3r","mi5r","mi4r"],
+            ["mi1r","mi5r","mi3r"],
+            {"group":""},
+			
+		    ],
+}	
+			
+			
+			"coupe_mirror_L_painted": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Mirror Painted",
+        "value":50,
+    }
+    "slotType" : "coupe_mirror_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Mirror_L_Corolla_painted", ["coupe_mirror_L"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--MIRROR--
+         {"collision":true},
+         {"selfCollision":true},
+         {"nodeWeight":0.25},
+         {"frictionCoef":1},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_mirror_L"},
+         ["mi1l", 0.75838, -0.41929, 1.01362],
+         ["mi2l", 0.88838, -0.39929, 1.01362],
+         ["mi3l", 0.77838, -0.41929, 0.89862],
+         ["mi4l", 0.90838, -0.39929, 0.90862],
+         ["mi5l", 0.81838, -0.49929, 0.96362],
+         {"collision":false}
+         {"selfCollision":false}
+         {"group":""},
+         ["mi6l", 0.75838, -0.45929, 0.90862],
+         ["mi7l", 0.71838, -0.44929, 0.99362],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //--MIRRORS--
+          {"beamSpring":231349.14,"beamDamp":23.06},
+          {"beamDeform":2000,"beamStrength":62500},
+          //mirror
+          //l
+          ["mi1l","mi2l"],
+          ["mi1l","mi3l"],
+          ["mi1l","mi4l"],
+          ["mi1l","mi5l"],
+          ["mi2l","mi3l"],
+          ["mi2l","mi4l"],
+          ["mi2l","mi5l"],
+          ["mi3l","mi4l"],
+          ["mi3l","mi5l"],
+          ["mi4l","mi5l"],
+
+          //attach
+          {"beamDeform":2000,"beamStrength":4000},
+          {"breakGroup":"mirror_L"},
+          ["mi1l","mi7l"],
+          ["mi2l","mi7l"],
+          ["mi3l","mi7l"],
+          ["mi4l","mi7l"],
+          ["mi5l","mi7l"],
+
+          ["mi1l","mi6l"],
+          ["mi2l","mi6l"],
+          ["mi3l","mi6l"],
+          ["mi4l","mi6l"],
+          ["mi5l","mi6l"],
+          ["mi1l","d10l"],
+          {"beamSpring":39198.69,"beamDamp":46.12},
+          {"breakGroupType":1},
+          ["mi2l","d8l"],
+          ["mi4l","d8l"],
+          ["mi4l","d4l"],
+          ["mi5l","d7l"],
+          ["mi5l","d4l"],
+          ["mi3l","d8l"],
+          ["mi3l","d4l"],
+          {"breakGroupType":0},
+          {"breakGroup":""},
+
+          {"beamSpring":231349.14,"beamDamp":23.06},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          ["mi6l","mi7l"],
+          ["mi6l","d10l"],
+          ["mi7l","d10l"],
+          ["mi6l","d4l"],
+          ["mi7l","d4l"],
+          ["mi6l","d7l"],
+          ["mi7l","d7l"],
+
+          ["mi6l","d8l"],
+          ["mi7l","d8l"],
+          ["mi6l","d5l"],
+          ["mi7l","d5l"],
+
+          ["mi6l","d14l"],
+          ["mi7l","d14l"],
+          {"breakGroup":""},
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //left mirror
+            {"groundModel":"plastic"},
+            {"group":"coupe_mirror_L"},
+            {"dragCoef":8},
+            ["mi1l","mi2l","mi3l"],
+            ["mi3l","mi2l","mi4l"],
+
+            ["mi2l","mi1l","mi5l"],
+            ["mi4l","mi2l","mi5l"],
+            ["mi3l","mi4l","mi5l"],
+            ["mi1l","mi3l","mi5l"],
+            {"group":""},
+    ],
+}
+"coupe_mirror_R_painted": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Mirror Painted",
+        "value":50,
+    }
+    "slotType" : "coupe_mirror_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Mirror_R_Corolla_painted", ["coupe_mirror_R"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--MIRROR--
+         {"collision":true},
+         {"selfCollision":true},
+         {"nodeWeight":0.25},
+         {"frictionCoef":1},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"coupe_mirror_R"},
+         ["mi1r", -0.78913, -0.41121, 0.99730],
+         ["mi2r", -0.91913, -0.39121, 0.99730],
+         ["mi3r", -0.80913, -0.41121, 0.88230],
+         ["mi4r", -0.93913, -0.39121, 0.89230],
+         ["mi5r", -0.84913, -0.49121, 0.94730],
+         {"collision":false}
+         {"selfCollision":false}
+         {"group":""},
+         ["mi6r", -0.78913, -0.45121, 0.89230],
+         ["mi7r", -0.74913, -0.44121, 0.97730],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //--MIRRORS--
+          {"beamSpring":231349.14,"beamDamp":23.06},
+          {"beamDeform":2000,"beamStrength":62500},
+          //mirror
+          //r
+          ["mi1r","mi2r"],
+          ["mi1r","mi3r"],
+          ["mi1r","mi4r"],
+          ["mi1r","mi5r"],
+          ["mi2r","mi3r"],
+          ["mi2r","mi4r"],
+          ["mi2r","mi5r"],
+          ["mi3r","mi4r"],
+          ["mi3r","mi5r"],
+          ["mi4r","mi5r"],
+
+          //attach
+          {"beamDeform":2000,"beamStrength":4000},
+          {"breakGroup":"mirror_R"},
+          ["mi1r","mi7r"],
+          ["mi2r","mi7r"],
+          ["mi3r","mi7r"],
+          ["mi4r","mi7r"],
+          ["mi5r","mi7r"],
+
+          ["mi1r","mi6r"],
+          ["mi2r","mi6r"],
+          ["mi3r","mi6r"],
+          ["mi4r","mi6r"],
+          ["mi5r","mi6r"],
+          {"beamSpring":39198.69,"beamDamp":46.12},
+          {"breakGroupType":1},
+          ["mi2r","d8r"],
+          ["mi4r","d8r"],
+          ["mi4r","d4r"],
+          ["mi5r","d7r"],
+          ["mi5r","d4r"],
+          ["mi3r","d8r"],
+          ["mi3r","d4r"],
+          ["mi1r","d10r"],
+          {"breakGroupType":0},
+          {"breakGroup":""},
+
+          {"beamSpring":385069.50,"beamDamp":23.06},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          ["mi6r","mi7r"],
+          ["mi6r","d10r"],
+          ["mi7r","d10r"],
+          ["mi6r","d4r"],
+          ["mi7r","d4r"],
+          ["mi6r","d7r"],
+          ["mi7r","d7r"],
+
+          ["mi6r","d8r"],
+          ["mi7r","d8r"],
+          ["mi6r","d5r"],
+          ["mi7r","d5r"],
+
+          ["mi6r","d14r"],
+          ["mi7r","d14r"],
+          {"breakGroup":""},
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //right mirror
+            {"groundModel":"plastic"},
+            {"group":"coupe_mirror_R"},
+            {"dragCoef":8},
+            ["mi1r","mi3r","mi2r"],
+            ["mi3r","mi4r","mi2r"],
+
+            ["mi2r","mi5r","mi1r"],
+            ["mi4r","mi5r","mi2r"],
+            ["mi3r","mi5r","mi4r"],
+            ["mi1r","mi5r","mi3r"],
+            {"group":""},
+    ],
+}
+}

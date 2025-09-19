@@ -1,0 +1,31 @@
+{
+  "Configuration":"Street Tune",
+  "Description":"Moderately tuned 86 with an emphasis on chassis improvements. Featuring a tuned 4A-GE, carbon fiber hood, headlights and trunk, the weight reduction along with a roll cage improves the balance of this 86.",
+  "Body Style":"Coupe/Hatchback",
+  "Drivetrain":"RWD",
+  "Fuel Type":"Gasoline",
+  "Transmission":"Manual",
+  "Weight":1220,
+  "Value":4400,
+  "Power":180,
+  "Weight/Power":6.79,
+  "PowerPeakRPM":"7350 - 7800",
+  "Torque":180,
+  "Performance Class":"5",
+  "TorquePeakRPM":"5200 - 6800",
+  "Braking G":0.748,
+  "Population":10700,
+  "Propulsion":"ICE",
+  "Off-Road Score":39,
+  "Top Speed":65,
+  "Config Type":"Custom",
+  "0-100 km/h":6.7,
+  "0-60 mph":6.3,
+  "100-0 km/h":40.3,
+  "60-0 mph":50.5,
+  "Years":{
+    "max":1987,
+    "min":1984
+  },
+  "Induction Type":"NA"
+}

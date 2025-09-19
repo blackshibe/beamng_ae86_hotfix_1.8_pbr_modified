@@ -1,0 +1,40 @@
+{
+"Gauge_turbo_lhd": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Turbo Gauge",
+        "value":180,
+    }
+    "slotType" : "gauges_lhd",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Gauge_Turbo_lhd", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		
+		
+		
+		],
+    "slots": [
+        ["type", "default", "description"]
+        ["gauges2_lhd","", "Temperature Gauge"],
+		    ],
+	}
+	
+	
+	"Gauge_temp_lhd": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Temperature Gauge",
+        "value":180,
+    }
+    "slotType" : "gauges2_lhd",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Gauge_temp_lhd", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+	
+ 
+	
+   ],	
+}
+}

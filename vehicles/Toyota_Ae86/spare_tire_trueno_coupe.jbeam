@@ -1,0 +1,45 @@
+{
+"spare_tire_corolla_coupe": {
+    "information":{
+        "authors":"cooper",
+        "name":"Spare Tire",
+        "value":180,
+    }
+    "slotType" : "spare_tire_coupe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["spare_tire", ["corolla_body"]],
+        ["spare_wheel", ["corolla_body"]],
+    ],
+    "slots": [
+        ["type", "default", "description"]
+        ["spare_tire_cover_coupe","", "Spare Tire Cover"],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"selfCollision":true},
+         {"collision":true}
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"corolla_body"},
+         {"nodeWeight":5},
+         ["r3", 0.00000, 1.84000, 0.34000],
+         {"group":""},
+    ],
+}
+"spare_tire_cover_corolla_coupe": {
+    "information":{
+        "authors":"cooper",
+        "name":"Cover",
+        "value":180,
+    }
+    "slotType" : "spare_tire_cover_coupe",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["spare_tire_cover_coupe", ["corolla_body"]],
+   ],	
+}
+}

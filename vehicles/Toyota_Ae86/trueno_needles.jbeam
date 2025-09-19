@@ -1,0 +1,40 @@
+{
+"corolla_needle_normal": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Stock Needles",
+        "value":150,
+    }
+    "slotType" : "corolla_needles",
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        //needles
+        ["wheelspeed", "Needle2_Corolla", "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-3.5}     , {"x":0, "y":0, "z":0}, 0, 63, -135, 1.2],
+        ["rpm",        "Needle3_Corolla",  "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-0.0275}     , {"x":0, "y":0, "z":0}, 0, 12000, -4150, 0.9],
+        ["fuel",       "Needle1_Corolla",   "f1l","f1r","f6l", {"x":95, "y":0, "z":180}, {"x":0, "y":0, "z":80}     , {"x":0, "y":0, "z":0}, -80, 80, 1.9, 1],
+        ["watertemp",  "Needle5_Corolla",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 60, 120, -90, 1],
+		["oiltemp",  "Needle4_Corolla",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 60, 110, -75, 0.7],
+		     ],
+}
+
+"corolla_needle_bl": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Black Limited Needles",
+        "value":150,
+    }
+    "slotType" : "corolla_needles",
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        //needles
+        ["wheelspeed", "Needle2_Corolla_bl", "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-3.5}     , {"x":0, "y":0, "z":0}, 0, 63, -135, 1.2],
+        ["rpm",        "Needle3_Corolla_bl",  "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-0.0275}     , {"x":0, "y":0, "z":0}, 0, 12000, -4150, 0.9],
+        ["fuel",       "Needle1_Corolla_bl",   "f1l","f1r","f6l", {"x":95, "y":0, "z":180}, {"x":0, "y":0, "z":80}     , {"x":0, "y":0, "z":0}, -80, 80, 1.9, 1],
+        ["watertemp",  "Needle5_Corolla_bl",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 60, 120, -90, 1],
+		["oiltemp",  "Needle4_Corolla_bl",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 60, 110, -75, 0.7],
+
+
+
+		 ],
+}
+}

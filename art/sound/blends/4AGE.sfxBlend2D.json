@@ -1,0 +1,25 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" : 
+    [
+        [
+            ["art/sound/engine/4AGE/on1.flac", 791],
+            ["art/sound/engine/4AGE/on2.flac", 1494],
+            ["art/sound/engine/4AGE/on3.flac", 3076],
+            ["art/sound/engine/4AGE/on4.flac", 4570],
+            ["art/sound/engine/4AGE/on5.flac", 6064],
+            ["art/sound/engine/4AGE/on6.flac", 7559]
+        ],
+        [
+            ["art/sound/engine/4AGE/on1.flac", 791],
+            ["art/sound/engine/4AGE/on2.flac", 1494],
+            ["art/sound/engine/4AGE/on3.flac", 3076],
+            ["art/sound/engine/4AGE/on4.flac", 4570],
+            ["art/sound/engine/4AGE/on5.flac", 6064],
+            ["art/sound/engine/4AGE/on6.flac", 7559]
+        ]
+    ]
+}

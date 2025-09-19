@@ -1,0 +1,140 @@
+{
+"coupe_glass": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Glass",
+        "value":1200,
+    }
+    "slotType" : "hatch_glass",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //glass
+         {"deformGroup":"windshield_break", "deformMaterialBase":"glass_corolla", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Windscreen_Corolla", ["coupe_windshield"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.7}],
+         {"deformGroup":"windshield_break", "deformMaterialBase":"glass_corolla_int", "deformMaterialDamaged":"glass_corolla_int"}
+         ["Windscreen_Corolla_int", ["coupe_windshield"]],
+		 
+		 {"deformGroup":"backlight_break", "deformMaterialBase":"glass_corolla", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Glass_R_Corolla", ["coupe_trunk"],[]{"deformSound":"GlassBreakSound9", "deformVolume":0.8}],
+		 
+		 {"deformGroup":"backlight_break", "deformMaterialBase":"glass_corolla_int", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Glass_R_Corolla_int", ["coupe_trunk"]],
+		 
+
+         {"deformGroup":"windshield_break", "deformMaterialBase":"glass_invisible", "deformMaterialDamaged":"glass_mirror"}
+         ["hatch_windshield_dmg", ["coupe_windshield"]],
+
+         {"deformGroup":"sideglass_R_break", "deformMaterialBase":"glass_corolla", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Glass_RR_Corolla", ["corolla_body"],[]{"deformSound":"GlassBreakSound5", "deformVolume":0.6}],
+         {"deformGroup":"sideglass_R_break", "deformMaterialBase":"glass_corolla_int", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Glass_RR_Corolla_int", ["corolla_body"]],
+
+         {"deformGroup":"sideglass_L_break", "deformMaterialBase":"glass_corolla", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Glass_RL_Corolla", ["corolla_body"],[]{"deformSound":"GlassBreakSound6", "deformVolume":0.6}],
+         {"deformGroup":"sideglass_L_break", "deformMaterialBase":"glass_corolla_int", "deformMaterialDamaged":"glass_corolla_dmg"}
+         ["Glass_RL_Corolla_int", ["corolla_body"]],
+
+         {"deformGroup":""}
+         ["coupe_wipers", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+         //["coupe_intmirror", ["corolla_body"],["coupe_interior"]],
+    ],
+    "mirrors": [
+        ["mesh", "idRef:", "id1:", "id2:"],
+        ["Int_Mirror_Corolla","mi4l","mi3l","mi2l",{"refBaseTranslation":{"x":0.7,"y":-1.7,"z":0.7},"baseRotationGlobal":{"x":-2,"y":0,"z":-10}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"selfCollision":true}
+         {"collision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_GLASS"},
+         {"nodeWeight":2.66},
+         {"group":""},
+         //windshield node
+         ["wi1", 0, -0.50, 1.11{"group":["coupe_windshield","gps"]}],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //windshield node
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          {"beamSpring":1036113.65,"beamDamp":38.43},
+          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"deformGroup":"windshield_break", "deformationTriggerRatio":0.03},
+          ["wi1","rf1r"],
+          ["wi1","rf1"],
+          ["wi1","rf1l"],
+
+          ["wi1","p1r"],
+          ["wi1","p1l"],
+          ["wi1","p2r"],
+          ["wi1","p2l"],
+
+          ["wi1","f6r"],
+          ["wi1","f6l"],
+
+          ["wi1","f6rr"],
+          ["wi1","f6ll"],
+          ["wi1","p2rr"],
+          ["wi1","p2ll"],
+
+          {"beamDeform":4050,"beamStrength":10250},
+          ["f6rr","rf1"],
+          ["f6ll","rf1"],
+
+          ["f6r","rf1"],
+          ["f6l","rf1"],
+          ["p1r","p1l"],
+
+          //brittle glass beams
+          {"beamSpring":951567.46,"beamDamp":38.43},
+          {"beamDeform":6000,"beamStrength":12000},
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          //side glass
+          {"deformGroup":"sideglass_R_break", "deformationTriggerRatio":0.03},
+          {"breakGroup":"sideglass_R"},
+          ["rf3r","q1r"],
+          ["rf3r","q2r"],
+          ["rf4r","q1r"],
+          ["rf4r","q2r"],
+          ["rf4r","q3r"],
+          ["p4r","q3r"],
+          ["p4r","p5r"],
+
+          {"deformGroup":"sideglass_L_break", "deformationTriggerRatio":0.03},
+          {"breakGroup":"sideglass_L"},
+          ["rf3l","q1l"],
+          ["rf3l","q2l"],
+          ["rf4l","q1l"],
+          ["rf4l","q2l"],
+          ["rf4l","q3l"],
+          ["p4l","q3l"],
+          ["p4l","p5l"],
+
+          //rear window
+          {"beamSpring":951567.46,"beamDamp":38.43},
+          {"beamDeform":5000,"beamStrength":10000},
+          {"deformGroup":"backlight_break", "deformationTriggerRatio":0.001}
+          {"breakGroup":"backlight"},
+          ["rf4","tb1"],
+          ["rf4","tb1l"],
+          ["rf4","tb1r"],
+          ["rf4r","tb1"],
+          ["rf4l","tb1"],
+
+          ["tb1r","rf4l"],
+          ["tb1l","rf4r"],
+          ["p6r","p6l"],
+
+          ["p6r","rf4l"],
+          ["p6r","tb1"],
+          ["p6l","rf4r"],
+          ["p6l","tb1"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+}
+}

@@ -1,0 +1,25 @@
+{
+      "name" : "jap_black_numberplate_bh",
+        "version" : 1,
+        "data" : {
+            "size" : {"x" : 512, "y": 256},
+            "text" : { "x" : 0.55, "y" : 0.7, "scale" : 1.3, "color" : "rgb(0, 0, 0)", "limit" : 6},
+            "diffuse" : {
+                "spriteImg" : "vehicles\Toyota_Ae86\licenseplates\jap_black_numberplate_bhorton\jap_black_platefont_bh.png",
+                "backgroundImg" : "vehicles\Toyota_Ae86\licenseplates\jap_black_numberplate_bhorton\jap_black_numberplate_bh.png",
+                "fillStyle" : "black"
+            },
+
+            "bump" : {
+                "spriteImg" : "vehicles\Toyota_Ae86\licenseplates\jap_black_numberplate_bhorton\jap_black_platefont_n.png",
+                "backgroundImg" : "vehicles\common\licenseplates\default\licenseplate-default_n.png",
+                "fillStyle" : "rgb(0,0,255)"
+            },
+
+            "specular" : {
+                "spriteImg" : "vehicles\common\licenseplates\default\platefont_s.png",
+                "fillStyle" : "rgb(233,233,233)"
+            }
+        }
+  }
+  

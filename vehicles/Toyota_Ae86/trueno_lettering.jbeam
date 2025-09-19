@@ -1,0 +1,187 @@
+{
+"Ae86_Trueno": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno Trunk Lettering",
+        "value":5,
+    }
+    "slotType" : "hatch_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge", ["coupe_trunk"]],
+    ],
+}
+"Ae86_Trueno_gts": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno GTS Trunk Lettering",
+        "value":5,
+    }
+    "slotType" : "hatch_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_gts", ["coupe_trunk"]],
+    ],
+}
+"Ae86_Trueno_gts_coupe": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno GTS Trunk Lettering",
+        "value":5,
+    }
+    "slotType" : "coupe_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_gts_coupe", ["coupe_trunk"]],
+    ],
+}
+"Ae86_Levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Levin Trunk Lettering",
+        "value":8,
+    }
+    "slotType" : "hatch_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge", ["coupe_trunk"]],
+
+    ],
+}
+"Ae85_coupe_Levin_base": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AE85 Levin Trunk Lettering",
+        "value":8,
+    }
+    "slotType" : "coupe_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge_levin_base", ["coupe_trunk"]],
+
+    ],
+}
+"Ae85_hatch_Levin_base": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AE85 Levin Trunk Lettering",
+        "value":8,
+    }
+    "slotType" : "hatch_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge_base", ["coupe_trunk"]],
+
+    ],
+}
+"Ae86_trueno_side": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno Side Lettering",
+        "value":8,
+    }
+    "slotType" : "hatch_lettering_side",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_side", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+
+    ],
+}
+"Ae86_Trueno_bl": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno Black Limited Trunk Lettering",
+        "value":12,
+    }
+    "slotType" : "hatch_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_bl", ["coupe_trunk"]],
+		     ],
+}
+"Ae86_Levin_Trueno": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno Trunk Lettering",
+        "value":12,
+    }
+    "slotType" : "coupe_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_levin", ["coupe_trunk"]],
+		     ],
+}
+"Ae86_Levin_Levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Levin Trunk Lettering",
+        "value":12,
+    }
+    "slotType" : "coupe_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge_levin", ["coupe_trunk"]],
+		 		     ],
+}
+"Ae86_Levin_Levin_gt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Levin GT Trunk Lettering",
+        "value":12,
+    }
+    "slotType" : "coupe_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge_levin_gt", ["coupe_trunk"]],
+		 		     ],
+}
+"Ae86_Levin_Levin_sr5": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"SR5 Trunk Lettering",
+        "value":12,
+    }
+    "slotType" : "coupe_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge_levin_sr5", ["coupe_trunk"]],
+		 		     ],
+}
+"Ae86_Levin_Trueno_sr5": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"SR5 Trunk Lettering",
+        "value":12,
+    }
+    "slotType" : "hatch_lettering_trunk",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_levin_sr5", ["coupe_trunk"]],
+		 		     ],
+}
+"Ae86_Lettering_Side2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trueno Side Lettering",
+        "value":12,
+    }
+    "slotType" : "coupe_lettering_side",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Trueno_Badge_side", ["corolla_body"]],
+		 		     ],
+}
+"Ae86_Lettering_Side3": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Levin Side Lettering",
+        "value":12,
+    }
+    "slotType" : "coupe_lettering_side",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Levin_Badge_side", ["corolla_body"]],
+
+    ],
+}
+}

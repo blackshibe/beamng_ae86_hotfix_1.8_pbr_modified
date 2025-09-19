@@ -1,0 +1,1250 @@
+{
+  "black_001": {
+    "name": "black_001",
+    "mapTo": "black.001",
+    "class": "Material",
+    "persistentId": "529aac20-20e8-432d-a667-b544df1fc0a6",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0396392792,
+          0.0396392792,
+          0.0396392792,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "black_002": {
+    "name": "black_002",
+    "mapTo": "black.002",
+    "class": "Material",
+    "persistentId": "eb16b44b-0204-4ca6-ae2c-b4b22636cb9e",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0392160006,
+          0.0392160006,
+          0.0392160006,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "black_003": {
+    "name": "black_003",
+    "mapTo": "black.003",
+    "class": "Material",
+    "persistentId": "2f137965-15b3-412a-a00a-914998c3bde8",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0392160006,
+          0.0392160006,
+          0.0392160006,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "black_004": {
+    "name": "black_004",
+    "mapTo": "black.004",
+    "class": "Material",
+    "persistentId": "6ea0aa2f-cdd0-47af-b01d-f0a98721f32b",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0392160006,
+          0.0392160006,
+          0.0392160006,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "engine_1": {
+    "name": "engine_1",
+    "mapTo": "silver.042",
+    "class": "Material",
+    "persistentId": "d50dd0a5-72f7-4f94-8f13-b632fc8fee49",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.832000017,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_10": {
+    "name": "engine_10",
+    "mapTo": "black.009",
+    "class": "Material",
+    "persistentId": "a2c5a99e-ddc3-4128-80b4-ebdb067f8979",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.149020001,
+          0.149020001,
+          0.149020001,
+          1
+        ],
+        "colorPaletteMap": "vehicles/common/commonl_n.dds",
+        "normalMap": "vehicles/common/null_n.dds",
+        "roughnessFactor": 0,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_11": {
+    "name": "engine_11",
+    "mapTo": "black.008",
+    "class": "Material",
+    "persistentId": "ed0cfb5c-7a2e-4635-be07-b9258b548f22",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.149020001,
+          0.149020001,
+          0.149020001,
+          1
+        ],
+        "colorPaletteMap": "vehicles/common/commonl_n.dds",
+        "metallicFactor": 0.819999993,
+        "roughnessFactor": 0,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_12": {
+    "name": "engine_12",
+    "mapTo": "black.007",
+    "class": "Material",
+    "persistentId": "3153839b-6fdf-48b4-8c38-e74795264f91",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.149020001,
+          0.149020001,
+          0.149020001,
+          1
+        ],
+        "colorPaletteMap": "vehicles/common/commonl_n.dds",
+        "roughnessFactor": 0.59799999
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_14": {
+    "name": "engine_14",
+    "mapTo": "silver.041",
+    "class": "Material",
+    "persistentId": "80e01de5-e2cd-4c9e-a3ea-fef14d6539a3",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_15": {
+    "name": "engine_15",
+    "mapTo": "silver.040",
+    "class": "Material",
+    "persistentId": "ae961b13-3169-4d7b-94a0-0f6cfb51d575",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_16": {
+    "name": "engine_16",
+    "mapTo": "silver.039",
+    "class": "Material",
+    "persistentId": "5bbfc581-ca00-407e-b50d-fc1a71059332",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_17": {
+    "name": "engine_17",
+    "mapTo": "silver.038",
+    "class": "Material",
+    "persistentId": "e8176b6a-be4d-4ed6-8254-b22855695fd6",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_18": {
+    "name": "engine_18",
+    "mapTo": "silver.037",
+    "class": "Material",
+    "persistentId": "9125f77e-cf8e-4883-a4e9-c56997c7004e",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessMap": "vehicles/common/null_n.dds",
+        "vertLit": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "subSurfacaae0": "0",
+    "version": 1.5
+  },
+  "engine_19": {
+    "name": "engine_19",
+    "mapTo": "black.006",
+    "class": "Material",
+    "persistentId": "e11bc211-21fc-459c-8ab0-bbbe438a8640",
+    "Stages": [
+      {
+        "ambientOcclusionMap": "vehicles/common/null_n.dds",
+        "baseColorFactor": [
+          0.149020001,
+          0.149020001,
+          0.149020001,
+          1
+        ],
+        "colorPaletteMap": "vehicles/common/null_n.dds",
+        "normalMap": "/vehicles/Toyota_Ae86/black.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_2": {
+    "name": "engine_2",
+    "mapTo": "silver.036",
+    "class": "Material",
+    "persistentId": "0c9d1261-b364-44af-8b16-412113c5b007",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_20": {
+    "name": "engine_20",
+    "mapTo": "silver.035",
+    "class": "Material",
+    "persistentId": "816344d1-3f2b-42ed-b4e4-346b78c2652b",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_21": {
+    "name": "engine_21",
+    "mapTo": "silver.034",
+    "class": "Material",
+    "persistentId": "fdb74f4e-eb75-4d85-a167-cd23de83c4c5",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_22": {
+    "name": "engine_22",
+    "mapTo": "silver.033",
+    "class": "Material",
+    "persistentId": "c0f0de0f-41d0-47ff-80af-bdd2c69a43b3",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.149020001,
+          0.149020001,
+          0.149020001,
+          1
+        ],
+        "colorPaletteMap": "vehicles/common/commonl_n.dds",
+        "metallicFactor": 0.785000026,
+        "roughnessFactor": 0.699000001
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_23": {
+    "name": "engine_23",
+    "mapTo": "silver.32",
+    "class": "Material",
+    "persistentId": "2a6f44e6-8685-4b2a-950c-76aec3ad6490",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "engine_233": {
+    "name": "engine_233",
+    "mapTo": "silver.032",
+    "class": "Material",
+    "persistentId": "84bbc154-db80-4d09-9cd0-13f6a2e1ef2d",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_24": {
+    "name": "engine_24",
+    "mapTo": "silver.031",
+    "class": "Material",
+    "persistentId": "1e5a0743-0caa-4810-9d3e-f6662183b951",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_25": {
+    "name": "engine_25",
+    "mapTo": "silver.030",
+    "class": "Material",
+    "persistentId": "43ffae01-1d97-40e7-a68e-eae9a82d8e72",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_26": {
+    "name": "engine_26",
+    "mapTo": "silver.029",
+    "class": "Material",
+    "persistentId": "3c3fa51c-480e-42c2-896c-214b9bb3363c",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_3": {
+    "name": "engine_3",
+    "mapTo": "silver.028",
+    "class": "Material",
+    "persistentId": "6086e054-141d-4931-a457-8f998ecfcc31",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_4": {
+    "name": "engine_4",
+    "mapTo": "silver.027",
+    "class": "Material",
+    "persistentId": "63f02502-d4ed-4aa0-a3b0-aed668f3d43a",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_5": {
+    "name": "engine_5",
+    "mapTo": "silver.026",
+    "class": "Material",
+    "persistentId": "827faa16-33bf-4c58-a5dc-fd96fa2896ff",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_6": {
+    "name": "engine_6",
+    "mapTo": "silver.025",
+    "class": "Material",
+    "persistentId": "337caf72-f879-4627-a0df-de9287056463",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_7": {
+    "name": "engine_7",
+    "mapTo": "silver.024",
+    "class": "Material",
+    "persistentId": "2561f779-a68e-4926-992b-fcea6ddc1422",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_8": {
+    "name": "engine_8",
+    "mapTo": "silver.023",
+    "class": "Material",
+    "persistentId": "45fbd0dd-241b-4847-bf10-6710ac26da57",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "engine_9": {
+    "name": "engine_9",
+    "mapTo": "silver.022",
+    "class": "Material",
+    "persistentId": "b86ecba1-a22b-424e-addf-e991ed26fcdf",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "detailMap": "vehicles/common/null.dds",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.836000025,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "silver_001": {
+    "name": "silver_001",
+    "mapTo": "silver.001",
+    "class": "Material",
+    "persistentId": "bc5e6d50-24d5-407f-9ee6-bb8ad2829490",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_002": {
+    "name": "silver_002",
+    "mapTo": "silver.002",
+    "class": "Material",
+    "persistentId": "3077133e-9f0e-4d4e-a876-75528c2b339f",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_003": {
+    "name": "silver_003",
+    "mapTo": "silver.003",
+    "class": "Material",
+    "persistentId": "efb86ec9-4680-4da9-ad74-68ec8745d140",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_004": {
+    "name": "silver_004",
+    "mapTo": "silver.004",
+    "class": "Material",
+    "persistentId": "95a3300c-db51-4624-a406-838641e52a24",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_005": {
+    "name": "silver_005",
+    "mapTo": "silver.005",
+    "class": "Material",
+    "persistentId": "b5506036-4805-465c-98af-0454b38006b6",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_006": {
+    "name": "silver_006",
+    "mapTo": "silver.006",
+    "class": "Material",
+    "persistentId": "bb38b926-465d-4825-903e-de794a203b56",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_007": {
+    "name": "silver_007",
+    "mapTo": "silver.007",
+    "class": "Material",
+    "persistentId": "83737407-cc44-439f-a045-fa2861f9be1d",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_008": {
+    "name": "silver_008",
+    "mapTo": "silver.008",
+    "class": "Material",
+    "persistentId": "d2fb9f3e-68f7-4c52-9924-1e6b3095f9bc",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_009": {
+    "name": "silver_009",
+    "mapTo": "silver.009",
+    "class": "Material",
+    "persistentId": "ca40fa19-be59-4e67-874f-864088c3a135",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_010": {
+    "name": "silver_010",
+    "mapTo": "silver.010",
+    "class": "Material",
+    "persistentId": "f6cafd40-968c-4084-b107-d026a400bc72",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_011": {
+    "name": "silver_011",
+    "mapTo": "silver.011",
+    "class": "Material",
+    "persistentId": "5eb74197-4497-4d35-aa48-d42756b7effc",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_012": {
+    "name": "silver_012",
+    "mapTo": "silver.012",
+    "class": "Material",
+    "persistentId": "ccac0428-8023-4055-85c4-6a14624af4de",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_013": {
+    "name": "silver_013",
+    "mapTo": "silver.013",
+    "class": "Material",
+    "persistentId": "67046bc2-2138-4550-b9bf-75afb01e726f",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_014": {
+    "name": "silver_014",
+    "mapTo": "silver.014",
+    "class": "Material",
+    "persistentId": "82392658-76d9-4d43-a074-03ea893fbe22",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "roughnessFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_015": {
+    "name": "silver_015",
+    "mapTo": "silver.015",
+    "class": "Material",
+    "persistentId": "b14b0d75-e8db-4814-bfb8-48e65ad411aa",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_016": {
+    "name": "silver_016",
+    "mapTo": "silver.016",
+    "class": "Material",
+    "persistentId": "04e937a4-768e-4945-ac05-95ac5180db82",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_017": {
+    "name": "silver_017",
+    "mapTo": "silver.017",
+    "class": "Material",
+    "persistentId": "77524d2a-fad1-4dda-a025-d63c65531c16",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0392160006,
+          0.0392160006,
+          0.0392160006,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "silver_018": {
+    "name": "silver_018",
+    "mapTo": "silver.018",
+    "class": "Material",
+    "persistentId": "4a880df7-f85a-4d39-a64c-417ea6994138",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_019": {
+    "name": "silver_019",
+    "mapTo": "silver.019",
+    "class": "Material",
+    "persistentId": "8b18783d-f276-4b78-8c9c-a256e85a054f",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_020": {
+    "name": "silver_020",
+    "mapTo": "silver.020",
+    "class": "Material",
+    "persistentId": "b9a2f32c-e80d-4343-a469-b89672a915fc",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "silver_021": {
+    "name": "silver_021",
+    "mapTo": "silver.021",
+    "class": "Material",
+    "persistentId": "15806e92-b159-406d-a127-d3c95ad68a9c",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/Toyota_Ae86/brushed-metal_albedo.png",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/Toyota_Ae86/brushed-metal_metallic.png",
+        "roughnessMap": "vehicles/common/null_n.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None",
+    "version": 1.5
+  }
+}

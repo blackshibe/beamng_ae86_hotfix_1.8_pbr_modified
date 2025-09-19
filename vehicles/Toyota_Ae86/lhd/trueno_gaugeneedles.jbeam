@@ -1,0 +1,39 @@
+{
+"needle_turbo_lhd": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Turbo Needle",
+        "value":180,
+    }
+    "slotType" : "gaugeneedles_lhd",
+        "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        //needles
+        ["turboBoost", "Needle_turbo_lhd",  "f1l","f1r","f6l", {"x":-100, "y":0, "z":200}, {"x":0, "y":0, "z":-2.5}     , {"x":0, "y":0, "z":0}, 0, 90, 117, 3],
+		
+		
+		
+		],
+    "slots": [
+        ["type", "default", "description"]
+        ["gaugeneedles2_lhd","", "Gauge Needles"],
+		    ],
+	}
+	
+	
+	"needle_temp_lhd": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Temperature Needle",
+        "value":180,
+    }
+    "slotType" : "gaugeneedles2_lhd",
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        //needles
+        ["watertemp",  "Needle_tempi_lhd",   "f1l","f1r","f6l", {"x":-95, "y":0, "z":180}, {"x":0, "y":0, "z":-1.5}     , {"x":0, "y":0, "z":0}, 30, 150, -105, 1],
+
+	
+   ],	
+}
+}

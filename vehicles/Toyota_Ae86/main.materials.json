@@ -1,0 +1,266 @@
+{
+	"Parts_corolla_reverselight_r_white": {
+		"name": "Parts_corolla_reverselight_r_white",
+		"mapTo": "corolla_reverselight_r_white",
+		"class": "Material",
+		"persistentId": "58837011-ba71-4399-872a-150b70e47ff7",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1],
+				"specular": [0.0001220699996338226, 0.0001220699996338226, 0.0001220699996338226, 1],
+				"specularPower": 128
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_reverselight_r_zenki": {
+		"name": "Parts_corolla_reverselight_r_zenki",
+		"mapTo": "corolla_reverselight_r_zenki",
+		"class": "Material",
+		"persistentId": "b0200ab1-0d66-449f-83e1-d878b881e361",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1],
+				"specular": [3.051749990845565e-5, 3.051749990845565e-5, 3.051749990845565e-5, 1],
+				"specularPower": 128
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"hatch_main": {
+		"name": "hatch_main",
+		"mapTo": "hatch",
+		"class": "Material",
+		"persistentId": "c149d182-981e-4864-8d0d-6449b0372ece",
+		"Stages": [
+			{
+				"ambientOcclusionMap": "/vehicles/hatch/hatch_main_ao.data.png",
+				"baseColorMap": "/vehicles/hatch/hatch_main_b.color.png",
+				"metallicMap": "/vehicles/hatch/hatch_main_m.data.png",
+				"metallicFactor": 1,
+				"roughnessFactor": 1,
+				"normalMap": "vehicles/hatch/hatch_main_n.normal.png",
+				"roughnessMap": "/vehicles/hatch/hatch_main_r.data.png",
+				"useAnisotropic": true
+			},
+			{
+				"ambientOcclusionMap": "/vehicles/hatch/hatch_main_ao.data.png",
+				"instanceDiffuse": true,
+				"useAnisotropic": true,
+				"colorPaletteMapUseUV": 1,
+				"clearCoatFactor": 1,
+				"clearCoatRoughnessFactor": 1,
+				"metallicFactor": 1,
+				"clearCoatMap": "/vehicles/hatch/hatch_main_cc.data.png",
+				"normalMap": "/vehicles/hatch/hatch_main_n.normal.png",
+				"opacityMap": "/vehicles/hatch/hatch_main_c.data.png",
+				"colorPaletteMap": "/vehicles/hatch/hatch_main_p.color.png"
+			},
+			{},
+			{}
+		],
+		"activeLayers": 2,
+		"dynamicCubemap": true,
+		"materialTag0": "beamng",
+		"materialTag1": "vehicle",
+		"order_simset": 0,
+		"version": 1.5
+	},
+	"Dashboard_Corolla_digital": {
+		"name": "Dashboard_Corolla_digital",
+		"mapTo": "Dashboard_Corolla_digital",
+		"class": "Material",
+		"persistentId": "9dc138ea-b11f-44aa-b16d-89a8b3c6b643",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Dashboard_Corolla_digital.dds",
+				"diffuseColor": [0.800000012, 0.800000012, 0.800000012, 1],
+				"roughnessFactor": 0.549030423,
+				"specular": [0, 0, 0, 1]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Dashboard_Corolla_digital.dds",
+				"diffuseColor": [1, 1, 1, 0.423000008]
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Dashboard_Corolla_digital.dds",
+				"diffuseColor": [1, 1, 1, 0.663999975]
+			},
+			{}
+		],
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"translucent": true
+	},
+	"Dashboard_Corolla_digital_on": {
+		"name": "Dashboard_Corolla_digital_on",
+		"mapTo": "Dashboard_Corolla_digital_on",
+		"class": "Material",
+		"persistentId": "c6dc6176-26a6-44be-a335-cc9356cc0276",
+		"Stages": [
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Dashboard_Corolla_digital.dds",
+				"diffuseColor": [1, 1, 1, 1],
+				"pixelSpecular": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{
+				"colorMap": "vehicles/Toyota_Ae86/Dashboard_Corolla_digital_on.dds",
+				"diffuseColor": [0, 0, 0, 0],
+				"emissive": true,
+				"roughnessFactor": 0.722649872,
+				"useAnisotropic": true
+			},
+			{},
+			{}
+		],
+		"alphaRef": 0,
+		"doubleSided": true,
+		"materialTag0": "Miscellaneous",
+		"materialTag1": "vehicle",
+		"translucent": true
+	},
+	"Parts_corolla_signal_l_white": {
+		"name": "Parts_corolla_signal_l_white",
+		"mapTo": "corolla_signal_l_white",
+		"class": "Material",
+		"persistentId": "a9b78be1-b65a-46b8-aa5a-6c157a38f5ab",
+		"Stages": [
+			{
+				"diffuseColor": [0.6399999856948853, 0.5138552188873291, 0.09233091026544571, 1],
+				"specular": [6.10349998169113e-5, 6.10349998169113e-5, 6.10349998169113e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_signal_l_zenki": {
+		"name": "Parts_corolla_signal_l_zenki",
+		"mapTo": "corolla_signal_l_zenki",
+		"class": "Material",
+		"persistentId": "75ef9a67-3126-4869-83cf-f903b919c048",
+		"Stages": [
+			{
+				"diffuseColor": [0.6399999856948853, 0.5138552188873291, 0.09233091026544571, 1],
+				"specular": [1.525869993201923e-5, 1.525869993201923e-5, 1.525869993201923e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_signal_r_white": {
+		"name": "Parts_corolla_signal_r_white",
+		"mapTo": "corolla_signal_r_white",
+		"class": "Material",
+		"persistentId": "c6ff721a-19e1-49f5-b0df-515cff3b4bdd",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0.2982099056243896, 0, 1],
+				"specular": [6.10349998169113e-5, 6.10349998169113e-5, 6.10349998169113e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_signal_r_zenki": {
+		"name": "Parts_corolla_signal_r_zenki",
+		"mapTo": "corolla_signal_r_zenki",
+		"class": "Material",
+		"persistentId": "fd43eac6-ca6b-4a8f-b580-f6024fc36805",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0.2982099056243896, 0, 1],
+				"specular": [1.525869993201923e-5, 1.525869993201923e-5, 1.525869993201923e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_taillight_r_white": {
+		"name": "Parts_corolla_taillight_r_white",
+		"mapTo": "corolla_taillight_r_white",
+		"class": "Material",
+		"persistentId": "f025e65a-3a8b-42cb-8aee-63cb24bec633",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0.1134883016347885, 0.1062116026878357, 1],
+				"specular": [6.10349998169113e-5, 6.10349998169113e-5, 6.10349998169113e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_taillight_r_white_brake": {
+		"name": "Parts_corolla_taillight_r_white_brake",
+		"mapTo": "corolla_taillight_r_white_brake",
+		"class": "Material",
+		"persistentId": "e3cec278-d183-4445-9b59-9a5d8133dfd7",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0, 0.01232315041124821, 1],
+				"specular": [6.10349998169113e-5, 6.10349998169113e-5, 6.10349998169113e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_taillight_r_zenki": {
+		"name": "Parts_corolla_taillight_r_zenki",
+		"mapTo": "corolla_taillight_r_zenki",
+		"class": "Material",
+		"persistentId": "6da8a2ec-719d-420e-8d54-272a5c202322",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0.1134883016347885, 0.1062116026878357, 1],
+				"specular": [1.525869993201923e-5, 1.525869993201923e-5, 1.525869993201923e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	},
+	"Parts_corolla_taillight_r_zenki_brake": {
+		"name": "Parts_corolla_taillight_r_zenki_brake",
+		"mapTo": "corolla_taillight_r_zenki_brake",
+		"class": "Material",
+		"persistentId": "130950b4-6f5d-4637-83af-4c0939a4fb6d",
+		"Stages": [
+			{
+				"diffuseColor": [0.800000011920929, 0, 0.01232315041124821, 1],
+				"specular": [1.525869993201923e-5, 1.525869993201923e-5, 1.525869993201923e-5, 1],
+				"specularPower": 50
+			},
+			{},
+			{},
+			{}
+		],
+		"translucentBlendOp": "None"
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"jap_yellow_400_numberplate_bh": {
+    "information":{
+        "authors":"bhorton",
+        "name":"Japanese Yellow Numberplate 483",
+        "value":50
+    },
+    "slotType" : "licenseplate_design_2_1",
+    "licenseplate_path" : "vehicles/Toyota_Ae86/licenseplates/jap_yellow_400_numberplate_bhorton/jap_yellow_400_numberplate_bh.json"
+	}
+}
+

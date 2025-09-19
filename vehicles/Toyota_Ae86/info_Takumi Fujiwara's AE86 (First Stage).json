@@ -1,0 +1,31 @@
+{
+  "Configuration":"Takumi Fujiwara's AE86 (First Stage)",
+  "Description":"This modified two tone Sprinter Trueno GT-APEX can be found drifting on Mt. Akina at incredible speeds.",
+  "Body Style":"Coupe/Hatchback",
+  "Drivetrain":"RWD",
+  "Fuel Type":"Gasoline",
+  "Transmission":"Manual",
+  "Weight":1210,
+  "Value":4000,
+  "Power":150,
+  "Weight/Power":8.09,
+  "PowerPeakRPM":"7150 - 8000",
+  "Torque":150,
+  "Performance Class":"4",
+  "TorquePeakRPM":"5400 - 6950",
+  "Braking G":0.647,
+  "Population":2160,
+  "Propulsion":"ICE",
+  "Off-Road Score":53,
+  "Top Speed":68,
+  "Config Type":"Custom",
+  "0-100 km/h":8.5,
+  "0-60 mph":7.9,
+  "100-0 km/h":35.4,
+  "60-0 mph":41.1,
+  "Years":{
+    "max":1987,
+    "min":1984
+  },
+  "Induction Type":"NA"
+}

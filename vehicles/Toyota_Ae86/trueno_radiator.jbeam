@@ -1,0 +1,58 @@
+{
+"coupe_radiator": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Radiator",
+        "value":90,
+    }
+    "slotType" : "coupe_radiator",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Coolant_Corolla", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+		 ["Coolantriffles_Corolla", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+    ],
+    "mainEngine":{
+        "radiatorArea":0.32,
+        "radiatorEffectiveness":9000,
+        "coolantVolume":6.5,
+        "radiatorFanType":"electric",
+        "radiatorFanTemperature":100,
+        "radiatorFanMaxAirSpeed":2,
+        "thermostatTemperature":90
+        },
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+}
+"coupe_radiator_race": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"High Performance Radiator",
+        "value":180,
+    }
+    "slotType" : "coupe_radiator",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["Coolant_Corolla", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+		 ["Coolantriffles_Corolla", ["corolla_body", "coupe_engine_bay", "coupe_rad"]],
+    ],
+    "mainEngine":{
+        "radiatorArea":0.37,
+        "radiatorEffectiveness":16000,
+        "coolantVolume":7.5,
+        "radiatorFanType":"electric",
+        "radiatorFanTemperature":100,
+        "radiatorFanMaxAirSpeed":3,
+        "thermostatTemperature":90
+        },
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+}
+}

@@ -1,0 +1,18 @@
+{
+"button_lhd": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Stock Buttons",
+        "value":180,
+    }
+    "slotType" : "button_lhd",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Buttons_Corolla_lhd", ["coupe_dash"]],
+		["wetten_lhd", ["coupe_dash"]],
+
+	
+],	
+}
+}

@@ -1,0 +1,21 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" : 
+    [
+        [
+            ["art/sound/engine/4AGE_TODA/supra_idle.wav", 800],
+            ["art/sound/engine/4AGE_TODA/supra_onlow.wav", 2000],
+            ["art/sound/engine/4AGE_TODA/supra_onmid.wav", 4625],
+            ["art/sound/engine/4AGE_TODA/supra_onhigh.wav", 7325]
+        ],
+        [
+            ["art/sound/engine/4AGE_TODA/supra_idle.wav", 800],
+            ["art/sound/engine/4AGE_TODA/supra_offlow.wav", 2000],
+            ["art/sound/engine/4AGE_TODA/supra_offmid.wav", 4625],
+            ["art/sound/engine/4AGE_TODA/supra_onhigh.wav", 7325]
+        ]
+    ]
+}

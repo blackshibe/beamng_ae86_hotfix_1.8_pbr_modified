@@ -1,0 +1,385 @@
+{
+"coupe_fenderflare_FR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Right Fender Flare",
+        "value":400,
+    }
+    "slotType" : "coupe_fenderflare_FR",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["corolla_overfender_fr", ["AE86_fender_R"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_R"},
+         {"nodeWeight":0.9},
+         ["fe2r",-0.82, -0.87, 0.32],
+         ["fe4r",-0.865, -1.00, 0.62],
+         ["fe5r",-0.86, -1.25, 0.71],
+         ["fe6r",-0.825, -1.58, 0.53],
+         {"group":""},
+    ],
+
+}
+"coupe_fenderflare_FL_levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Left Fender Flare Levin",
+        "value":400,
+    }
+    "slotType" : "coupe_fenderflare_FL",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["corolla_overfender_fl_levin", ["AE86_fender_L"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_L"},
+         {"nodeWeight":0.9},
+         ["fe2l", 0.82, -0.87, 0.32],
+         ["fe4l", 0.865, -1.00, 0.62],
+         ["fe5l", 0.86, -1.25, 0.71],
+         ["fe6l", 0.825, -1.58, 0.53],
+         {"group":""},
+    ],
+
+}
+"coupe_fenderflare_FR_levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Right Fender Flare Levin",
+        "value":400,
+    }
+    "slotType" : "coupe_fenderflare_FR",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["corolla_overfender_fr_levin", ["AE86_fender_R"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_R"},
+         {"nodeWeight":0.9},
+         ["fe2r",-0.82, -0.87, 0.32],
+         ["fe4r",-0.865, -1.00, 0.62],
+         ["fe5r",-0.86, -1.25, 0.71],
+         ["fe6r",-0.825, -1.58, 0.53],
+         {"group":""},
+    ],
+
+}
+"coupe_fenderflare_FL_levin_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"FL Fender Flare Levin N2",
+        "value":2500,
+    }
+    "slotType" : "coupe_fenderflare_FL",
+"nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_L"},
+         {"nodeWeight":1.4},
+         ["fe6l", 0.805627, -1.62673, 0.525465],
+         ["fe5l", 0.870874, -1.24199, 0.64105],
+         ["fe4l", 0.886976, -1.0756, 0.631865],
+         ["fe2l", 0.806463, -0.84989, 0.239448],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_kit_FL", ["AE86_fender_L"]],
+    ],
+
+}
+"coupe_fenderflare_FR_levin_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"FR Fender Flare Levin N2",
+        "value":2500,
+    }
+    "slotType" : "coupe_fenderflare_FR",
+"nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_R"},
+         {"nodeWeight":1.4},
+         ["fe6r", -0.805627, -1.62673, 0.525465],
+         ["fe5r", -0.870874, -1.24199, 0.64105],
+         ["fe4r", -0.886976, -1.0756, 0.631865],
+         ["fe2r", -0.806463, -0.84989, 0.239448],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_kit_FR", ["AE86_fender_R"]],
+    ],
+
+}
+"coupe_fenderflare_FL_trueno_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"FL Fender Flare Trueno N2",
+        "value":2500,
+    }
+    "slotType" : "coupe_fenderflare_FL",
+"nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_L"},
+         {"nodeWeight":1.4},
+         ["fe6l", 0.805627, -1.62673, 0.525465],
+         ["fe5l", 0.870874, -1.24199, 0.64105],
+         ["fe4l", 0.886976, -1.0756, 0.631865],
+         ["fe2l", 0.806463, -0.84989, 0.239448],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_kit_FL_trueno", ["AE86_fender_L"]],
+    ],
+
+}
+"coupe_fenderflare_FR_trueno_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"FR Fender Flare Trueno N2",
+        "value":2500,
+    }
+    "slotType" : "coupe_fenderflare_FR",
+"nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_R"},
+         {"nodeWeight":1.4},
+         ["fe6r", -0.805627, -1.62673, 0.525465],
+         ["fe5r", -0.870874, -1.24199, 0.64105],
+         ["fe4r", -0.886976, -1.0756, 0.631865],
+         ["fe2r", -0.806463, -0.84989, 0.239448],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_kit_FR_trueno", ["AE86_fender_R"]],
+    ],
+
+}
+"coupe_fenderflare_FL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Left Fender Flare",
+        "value":400,
+    }
+    "slotType" : "coupe_fenderflare_FL",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["corolla_overfender_fl", ["AE86_fender_L"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"AE86_fender_L"},
+         {"nodeWeight":0.9},
+         ["fe2l", 0.82, -0.87, 0.32],
+         ["fe4l", 0.865, -1.00, 0.62],
+         ["fe5l", 0.86, -1.25, 0.71],
+         ["fe6l", 0.825, -1.58, 0.53],
+         {"group":""},
+    ],
+
+}
+"coupe_fenderflare_R_kit": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Widebody Kit Hatch",
+        "value":1200,
+    }
+    "slotType" : "coupe_fenderflare_R",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         {"collision":true}
+         {"selfCollision":true}
+         {"group":"corolla_body"},
+         //quarter panel
+         {"nodeWeight":1.7},
+         ["q1r", -0.78, 0.54, 0.87{"group":["coupe_seats_R","coupe_seats","corolla_body"]}]
+         ["q1l", 0.78, 0.54, 0.87{"group":["coupe_seats_R","coupe_seats","corolla_body"]}]
+         ["q2r", -0.78, 0.90, 0.87{"group":["coupe_seats_R","corolla_body"]}],
+         ["q2l", 0.78, 0.90, 0.87{"group":["coupe_seats_R","corolla_body"]}],
+         ["q3r", -0.77, 1.25, 0.87{"group":["coupe_seats_R","corolla_body"]}]
+         ["q3l", 0.77, 1.25, 0.87{"group":["coupe_seats_R","corolla_body"]}]
+         ["q5r", -0.73, 1.84, 0.88],
+         ["q6r", -0.69, 2.07, 0.86],
+
+         {"group":""},
+         ["q4r", -0.745, 1.62, 0.91],
+         ["q4l", 0.745, 1.62, 0.91],
+
+         {"group":"corolla_body"},
+         ["q5l", 0.73, 1.84, 0.88],
+         ["q6l", 0.69, 2.07, 0.86],
+         ["q7r", -0.84, 0.57, 0.60{"group":["coupe_seats","corolla_body"]}],
+         ["q7l", 0.84, 0.57, 0.60{"group":["coupe_seats","corolla_body"]}],
+         ["q8r", -0.86, 0.93, 0.60{"group":["coupe_seats_R","corolla_body"]}],
+         ["q8l", 0.86, 0.93, 0.60{"group":["coupe_seats_R","corolla_body"]}],
+         ["q9r", -0.865, 1.25, 0.69],
+         ["q9l", 0.865, 1.25, 0.69],
+         ["q10r", -0.84, 1.58, 0.53],
+         ["q10l", 0.84, 1.58, 0.53],
+         ["q11r", -0.78, 1.78, 0.535],
+         ["q11l", 0.78, 1.78, 0.535],
+         ["q12r", -0.74, 1.98, 0.54],
+         ["q12l", 0.74, 1.98, 0.54],
+         ["q13r", -0.56, 2.13, 0.68],
+         ["q13l", 0.56, 2.13, 0.68],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["corolla_bodykit_R", ["corolla_body"]],
+		    ],
+
+}
+"coupe_fenderflare_R_kit_levin": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Widebody Kit Coupe",
+        "value":1200,
+    }
+    "slotType" : "coupe_fenderflare_R",
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         {"collision":true}
+         {"selfCollision":true}
+         {"group":"corolla_body"},
+         //quarter panel
+         {"nodeWeight":1.7},
+         ["q1r", -0.78, 0.54, 0.87{"group":["coupe_seats_R","coupe_seats","corolla_body"]}]
+         ["q1l", 0.78, 0.54, 0.87{"group":["coupe_seats_R","coupe_seats","corolla_body"]}]
+         ["q2r", -0.78, 0.90, 0.87{"group":["coupe_seats_R","corolla_body"]}],
+         ["q2l", 0.78, 0.90, 0.87{"group":["coupe_seats_R","corolla_body"]}],
+         ["q3r", -0.77, 1.25, 0.87{"group":["coupe_seats_R","corolla_body"]}]
+         ["q3l", 0.77, 1.25, 0.87{"group":["coupe_seats_R","corolla_body"]}]
+         ["q5r", -0.73, 1.84, 0.88],
+         ["q6r", -0.69, 2.07, 0.86],
+
+         {"group":""},
+         ["q4r", -0.745, 1.62, 0.91],
+         ["q4l", 0.745, 1.62, 0.91],
+
+         {"group":"corolla_body"},
+         ["q5l", 0.73, 1.84, 0.88],
+         ["q6l", 0.69, 2.07, 0.86],
+         ["q7r", -0.84, 0.57, 0.60{"group":["coupe_seats","corolla_body"]}],
+         ["q7l", 0.84, 0.57, 0.60{"group":["coupe_seats","corolla_body"]}],
+         ["q8r", -0.86, 0.93, 0.60{"group":["coupe_seats_R","corolla_body"]}],
+         ["q8l", 0.86, 0.93, 0.60{"group":["coupe_seats_R","corolla_body"]}],
+         ["q9r", -0.865, 1.25, 0.69],
+         ["q9l", 0.865, 1.25, 0.69],
+         ["q10r", -0.84, 1.58, 0.53],
+         ["q10l", 0.84, 1.58, 0.53],
+         ["q11r", -0.78, 1.78, 0.535],
+         ["q11l", 0.78, 1.78, 0.535],
+         ["q12r", -0.74, 1.98, 0.54],
+         ["q12l", 0.74, 1.98, 0.54],
+         ["q13r", -0.56, 2.13, 0.68],
+         ["q13l", 0.56, 2.13, 0.68],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["widel", ["corolla_body"]],
+		 ["wider", ["corolla_body"]],
+		 ["boltl", ["corolla_body"]],
+		 ["boltr", ["corolla_body"]],
+    ],
+
+}
+"coupe_fenderflare_R_kit_levin_N2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Widebody Kit N2",
+        "value":5000,
+    }
+    "slotType" : "coupe_fenderflare_R",
+"nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"corolla_body"},
+         {"nodeWeight":2.4},
+         ["q8r", -0.865747, 0.944173, 0.57296],
+         ["q8l", 0.865747, 0.944173, 0.57296],
+         ["q9r", -0.868934, 1.25000, 0.69000],
+         ["q9l", 0.868934, 1.25000, 0.69000],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["N2_kit_R", ["corolla_body"]],
+    ],
+
+}
+"coupe_fenderflare_R_kit_overfender": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Widebody Kit 2",
+        "value":5000,
+    }
+    "slotType" : "coupe_fenderflare_R",
+"nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //redefine nodes to move them and add weight
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true}
+         {"selfCollision":true},
+         {"group":"corolla_body"},
+         {"nodeWeight":2.4},
+         ["q8r", -0.865747, 0.944173, 0.57296],
+         ["q8l", 0.865747, 0.944173, 0.57296],
+         ["q9r", -0.868934, 1.25000, 0.69000],
+         ["q9l", 0.868934, 1.25000, 0.69000],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["corolla_overfender_R", ["corolla_body"]],
+
+    ],
+},
+}

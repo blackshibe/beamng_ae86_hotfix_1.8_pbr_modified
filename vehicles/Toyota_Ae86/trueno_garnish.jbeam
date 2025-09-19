@@ -1,0 +1,57 @@
+{
+"kouki_garnish_trueno": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Hatch Kouki Garnish",
+        "value":180,
+    }
+    "slotType" : "Garnish",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+		["kouki_garnish_tr", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		["scx3", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		["scx1", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+    ],
+	}
+"zenki_garnish_trueno": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Hatch Zenki Garnish",
+        "value":180,
+    }
+    "slotType" : "Garnish",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+		["_9_001", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		    ],
+	}
+"kouki_garnish_levin": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Coupe Kouki Garnish",
+        "value":180,
+    }
+    "slotType" : "Garnish",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Garnish_kouki_levin", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		    ],
+	}
+"zenki_garnish_levin": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Coupe Zenki Garnish",
+        "value":180,
+    }
+    "slotType" : "Garnish",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["Garnish_zenki_levin", ["corolla_body","coupe_uppermounts_R","coupe_shocktop_R","coupe_shocktop_F", "coupe_rad", "coupe_engine_bay"]],
+		
+],	
+}
+}

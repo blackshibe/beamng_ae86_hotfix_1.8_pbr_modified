@@ -1,0 +1,115 @@
+{
+	"sideskirt_trueno": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Sideskirt",
+        "value":180,
+    }
+    "slotType" : "sideskirts",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_tuning", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_hatch": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Sill Trueno",
+        "value":500,
+    }
+    "slotType" : "sideskirts",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_levin": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Sill Levin",
+        "value":500,
+    }
+    "slotType" : "sideskirts",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2_coupe", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_hatch_extended": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Sill Trueno Extended",
+        "value":500,
+    }
+    "slotType" : "sideskirts",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2_extended", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_2_levin_extended": {
+    "information":{
+        "authors":"schumacher",
+        "name":"Sill Levin Extended",
+        "value":500,
+    }
+    "slotType" : "sideskirts",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["sideskirt_2_coupe_extended", ["corolla_body"]],
+   ],	
+}
+	"sideskirt_Levin_N2": {
+    "information":{
+        "authors":"cooper",
+        "name":"Sideskirt N2",
+        "value":500,
+    }
+    "slotType" : "sideskirts",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        ["N2_sideskirts", ["corolla_body"]],
+   ],	
+}
+	"gtslights": {
+    "information":{
+        "authors":"schumacher",
+        "name":"GTS Lights",
+        "value":180,
+    }
+    "slotType" : "gtslights",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //body
+        //{"deformGroup":"taillight_R_break", "deformMaterialBase":"gtslights", "deformMaterialDamaged":"gtslights_dmg"},
+        ["gts_sightlights", ["corolla_body"],[]{"deformSound":"GlassBreakSound1", "deformVolume":0.3}],
+		["gts_sightlights_l", ["corolla_body"],[]{"deformSound":"GlassBreakSound2", "deformVolume":0.3}],
+		 ],
+    "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"]
+        {
+            "lightInnerAngle":0
+            "lightOuterAngle":80
+            "lightBrightness":0.1
+            "lightRange":30
+            "lightColor":{"r":255, "g":0, "b":0, "a":255}
+            "lightAttenuation":{"x":0, "y":1, "z":1}
+            "lightCastShadows":false
+            "flareName":"vehicleReverseLightFlare"
+            "flareScale":0.15
+            "cookieName":"art/special/BNG_light_cookie_headlight.png"
+            "texSize":512
+            "shadowSoftness":0.5
+        }
+		//licenselight
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11r", "q12r", "q6r", {"x":0, "y":70, "z":-180} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.5, "y":0.60, "z":0.06},"deformGroup":"taillight_R_break"}],
+		["lowhighbeam" ,         "SPOTLIGHT"        , "q11l", "q12l", "q6l", {"x":0, "y":70, "z":0} , {"x":0, "y":0, "z":0}    , {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.4, "y":0.57, "z":-0.02},"deformGroup":"taillight_L_break"}],
+		   ],	
+}
+}

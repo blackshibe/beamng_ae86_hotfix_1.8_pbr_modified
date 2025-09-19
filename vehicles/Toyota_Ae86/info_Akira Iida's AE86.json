@@ -1,0 +1,31 @@
+{
+  "Configuration":"Akira Iida's AE86",
+  "Description":"The basis for Takumi Fujiwara's 86 in later stages of Initial D, this heavily modified street racing machine is equipped with a 20V 4A-GE Silvertop engine, chassis enhancements, stiff coilovers, race tires and a carbon fiber hood.",
+  "Body Style":"Coupe/Hatchback",
+  "Drivetrain":"RWD",
+  "Fuel Type":"Gasoline",
+  "Transmission":"Manual",
+  "Weight":1240,
+  "Value":4900,
+  "Power":227,
+  "Weight/Power":5.45,
+  "PowerPeakRPM":"8850 - 9000",
+  "Torque":180,
+  "Performance Class":"6",
+  "TorquePeakRPM":8150,
+  "Braking G":1.004,
+  "Population":2320,
+  "Propulsion":"ICE",
+  "Off-Road Score":41,
+  "Top Speed":67,
+  "Config Type":"Custom",
+  "0-100 km/h":5.5,
+  "0-60 mph":5.1,
+  "100-0 km/h":43.5,
+  "60-0 mph":43.5,
+  "Years":{
+    "max":1987,
+    "min":1984
+  },
+  "Induction Type":"NA"
+}
